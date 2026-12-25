@@ -1,6 +1,6 @@
 // BUNKEY Service Worker — 移动端弱网加速与离线缓存引擎
-const CACHE_NAME = 'bunkey-static-v6';
-const IMG_CACHE = 'bunkey-media-v6';
+const CACHE_NAME = 'bunkey-static-v7';
+const IMG_CACHE = 'bunkey-media-v7';
 
 const APP_SHELL = [
   './',
