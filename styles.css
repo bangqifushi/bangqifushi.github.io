@@ -70,10 +70,8 @@ button, input, select, textarea { font: inherit; color: inherit; touch-action: m
   100% { background-position: -100% 0; }
 }
 .lazy-img {
-  opacity: 0;
-  transition: opacity 0.35s ease;
+  opacity: 1;
 }
-.lazy-img.is-loaded { opacity: 1; }
 
 .hero-poster-img {
   position: absolute;
@@ -1322,7 +1320,7 @@ button, input, select, textarea { font: inherit; color: inherit; touch-action: m
   .cat-tab, .filter-pill { flex-shrink: 0; padding: 8px 14px; font-size: 0.82rem; }
 
   .spotlight-media { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .spot-caption { font-size: 0.68rem; padding: 5px 8px; }
+  .spot-caption { font-size: 0.72rem; padding: 6px 8px; }
   .all-cats-strip { grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 32px; padding-top: 24px; }
   .mini-cat-title { font-size: 0.82rem; }
   .mini-cat-sub { font-size: 0.7rem; }
