@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>上海邦旗服饰有限公司 · BUNKEY 服装辅料源头一站式定制</title>
+  <meta name="description" content="上海邦旗服饰有限公司（BUNKEY）始于 2006 年，20 年专注服装辅料源头定制：唛头吊牌、高定绣花章标、胶章皮牌、拉头拉片、绳扣塑胶、织带松紧带、纽扣调节扣与金属四合扣全系自供。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="上海邦旗服饰有限公司 · BUNKEY 服装辅料源头定制">
+  <meta property="og:description" content="始于 2006，20 年服装辅料源头企业。8 大核心品类全系自供，350+ 现成编号电子样卡在线多视角选型。">
+  <meta property="og:image" content="assets/img/hero_whitegold.jpg">
+  <link rel="icon" type="image/png" href="assets/img/bunkey_logo_transparent.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ================= FROSTED HEADER ================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="#top" aria-label="上海邦旗服饰有限公司 BUNKEY">
+        <img src="assets/img/bunkey_logo_transparent.png" alt="BUNKEY Logo">
+        <span class="brand-names">
+          <span class="brand-cn" data-i18n="brandShort">上海邦旗服饰 · 辅料</span>
+          <span class="brand-en">SHANGHAI BANGQI · EST. 2006</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="主导航">
+        <a href="#lookbook" data-i18n="navLookbook">成衣美学</a>
+        <a href="#products" data-i18n="navProducts">八大品类</a>
+        <a href="#catalog" data-i18n="navCatalog">电子样卡库</a>
+        <a href="#process" data-i18n="navProcess">定制品控</a>
+        <a href="#about" data-i18n="navAbout">关于邦旗</a>
+        <a href="#contact" data-i18n="navContact">联系我们</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="语言切换">
+          <button type="button" id="lang-zh" aria-pressed="true">中文</button>
+          <button type="button" id="lang-en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="btn btn-primary btn-sm" id="open-drawer-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span class="btn-inquiry-label" data-i18n="btnInquiry">定制询盘</span>
+          <span class="basket-badge tabular" id="basket-count" hidden>0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="展开菜单" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= FULL-BLEED AMBIENT CINEMATIC HERO ================= -->
+    <section class="hero" aria-label="品牌首屏展示">
+      <div class="hero-video-bg">
+        <video id="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/img/hero_whitegold.jpg">
+          <source src="assets/video/hero_couture_film.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-veil" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title" id="hero-title">
+            始于 2006，把一枚辅料做精，<br>让成衣细节<span class="gold">质感自成</span>。
+          </h1>
+          <div class="hero-accent-line" aria-hidden="true">
+            <span class="l-red"></span>
+            <span class="l-gold"></span>
+          </div>
+          <p class="hero-lead" data-i18n="heroLead">
+            上海邦旗服饰有限公司（BUNKEY）深耕服装辅料 20 年，8 大核心品类全系源头自供。以上海七宝研发看样中心与松江制造基地协同，将每一枚高密织唛、立体绣章、绳扣与精密五金，精准汇成品牌成衣语言。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-ink" data-i18n="heroCta1">探索八大辅料工艺</a>
+            <a href="#catalog" class="btn btn-glass" data-i18n="heroCta2">翻阅电子样卡库</a>
+          </div>
+
+          <div class="hero-tags" id="hero-tags" aria-label="快速切换八大品类"></div>
+        </div>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <div class="container hero-bar-inner">
+          <button type="button" class="film-ctrl" id="hero-play-toggle" aria-pressed="false">
+            <span class="film-ctrl-icon" id="hero-play-icon" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            </span>
+            <span id="hero-play-label" data-i18n="heroPause">暂停背景动态</span>
+          </button>
+
+          <a href="#metrics" class="scroll-cue" data-i18n="scrollCue">向下探索 ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FROSTED FLUID-GLASS CREDIBILITY BAND ================= -->
+    <section class="fluid-band" id="metrics" aria-label="源头企业核心实力">
+      <div class="fluid-ambient" aria-hidden="true"></div>
+      <div class="container">
+        <div class="fluid-grid">
+          <div class="fluid-card">
+            <div class="cred-val tabular">20<span data-i18n="m1Unit">年</span></div>
+            <div class="cred-label" data-i18n="m1Label">始于 2006 年，深耕品牌服饰与外贸成衣辅料源头开发</div>
+          </div>
+          <div class="fluid-card">
+            <div class="cred-val tabular">8<span data-i18n="m2Unit">大品类</span></div>
+            <div class="cred-label" data-i18n="m2Label">唛头吊牌、高定绣花、胶章皮牌、拉头绳扣、织带纽扣与五金全系自供</div>
+          </div>
+          <div class="fluid-card">
+            <div class="cred-val tabular">350<span>+</span></div>
+            <div class="cred-label" data-i18n="m3Label">现成塑胶绳扣与金属四合扣模具编号，直接报号选型打样</div>
+          </div>
+          <div class="fluid-card">
+            <div class="cred-val"><span data-i18n="m4Val">上海</span><span data-i18n="m4Unit">直连</span></div>
+            <div class="cred-label" data-i18n="m4Label">万科七宝国际 511 展厅当面看样，松江制造基地协同交付</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GARMENT LOOKBOOK & CRAFT AMBIENT REEL ================= -->
+    <section class="section" id="lookbook">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="lbTitle">从一枚特写辅料，到一件高定成衣</h2>
+            <p class="section-desc" data-i18n="lbDesc">
+              把原本分散在多家作坊的领标、绣章、腰带扣、抽绳扣与金属按扣统一色系与工艺标准，让整件成衣呈现一致的成衣级交付质感。
+            </p>
+          </div>
+          <button type="button" class="btn btn-outline" id="lb-bom-btn" data-i18n="lbBomBtn">预约整套 BOM 配色</button>
+        </div>
+
+        <div class="lookbook-grid">
+          <article class="lookbook-plate">
+            <div class="lookbook-photo">
+              <img src="assets/img/lookbook_whitegold_coat.jpg" alt="羊绒风衣与精裁外套成衣辅料搭配展示">
+            </div>
+            <div class="lookbook-body">
+              <div>
+                <h3 class="lb-title" data-i18n="lbCoatTitle">精裁羊绒风衣 · 成衣辅料套装</h3>
+                <p class="lb-desc" data-i18n="lbCoatDesc">
+                  以天然牛角光泽扣、通透琥珀玳瑁风衣扣、哑光金属四合扣与领口高密象牙织唛协同定调，衬托秋冬大衣的高级垂坠感。
+                </p>
+                <div class="lb-trims">
+                  <div class="lb-trim-row">
+                    <span data-i18n="lbCoatT1K">领口主标</span>
+                    <button type="button" data-jump-cat="labels" data-i18n="lbCoatT1V">高密织唛与吊牌 →</button>
+                  </div>
+                  <div class="lb-trim-row">
+                    <span data-i18n="lbCoatT2K">门襟腰带</span>
+                    <button type="button" data-jump-cat="buttons" data-i18n="lbCoatT2V">牛角扣与玳瑁扣 →</button>
+                  </div>
+                  <div class="lb-trim-row">
+                    <span data-i18n="lbCoatT3K">暗门襟扣</span>
+                    <button type="button" data-jump-cat="hardware" data-i18n="lbCoatT3V">无镍金属四合扣 →</button>
+                  </div>
+                </div>
+              </div>
+              <div class="lb-foot">
+                <button type="button" class="btn btn-ink btn-sm" data-jump-filter="button" data-i18n="lbCoatBtn">查看风衣扣与纽扣样卡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="lookbook-plate">
+            <div class="lookbook-photo">
+              <img src="assets/img/lookbook_whitegold_shell.jpg" alt="机能派克外套辅料搭配展示">
+            </div>
+            <div class="lookbook-body">
+              <div>
+                <h3 class="lb-title" data-i18n="lbShellTitle">轻奢机能派克 · 全套功能配件</h3>
+                <p class="lb-desc" data-i18n="lbShellDesc">
+                  哑光弹簧绳扣、拉丝金属拉头与同色环保硅胶立体袖标精准对色，兼顾户外抗寒耐水洗与都市静奢审美。
+                </p>
+                <div class="lb-trims">
+                  <div class="lb-trim-row">
+                    <span data-i18n="lbShellT1K">帽檐下摆</span>
+                    <button type="button" data-jump-cat="cordlocks" data-i18n="lbShellT1V">294 款绳扣吊钟 →</button>
+                  </div>
+                  <div class="lb-trim-row">
+                    <span data-i18n="lbShellT2K">主拉链头</span>
+                    <button type="button" data-jump-cat="pullers" data-i18n="lbShellT2V">金属拉头与拉片 →</button>
+                  </div>
+                  <div class="lb-trim-row">
+                    <span data-i18n="lbShellT3K">袖臂标识</span>
+                    <button type="button" data-jump-cat="rubber" data-i18n="lbShellT3V">环保硅胶与 3D 标 →</button>
+                  </div>
+                </div>
+              </div>
+              <div class="lb-foot">
+                <button type="button" class="btn btn-ink btn-sm" data-jump-filter="cord" data-i18n="lbShellBtn">查看 294 款机能绳扣样卡</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="atelier-film-card fluid-card">
+          <div class="atelier-video-wrap">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/img/xiuhua_detail_v2.jpg">
+              <source src="assets/video/atelier_craft_film.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="atelier-film-copy">
+            <h3 data-i18n="atelierTitle">微距工艺展示 · 每一处细节都经得起放大</h3>
+            <p data-i18n="atelierDesc">
+              从 3D 立体绣花的紧密针脚、金属拉头的顺滑拉合，到天然贝壳纽扣的珠光与下三件金属四合扣的精密装配——全系品类均按确认样统一电镀色泽与纱线色号。
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <button type="button" class="btn btn-ink btn-sm" id="atelier-inquire-btn" data-i18n="atelierInquireBtn">预约来图工艺打样</button>
+              <button type="button" class="btn btn-glass btn-sm" data-open-film="barudan" data-i18n="barudanWatchBtn">查看 Barudan 产线实拍</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8-CATEGORY INTERACTIVE PRODUCT EXPLORER ================= -->
+    <section class="section section-pearl" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="prodTitle">八大核心品类 · 全系源头自供</h2>
+            <p class="section-desc" data-i18n="prodDesc">
+              每一枚品牌标与五金辅料均可按客户专属稿件定制，点击下方任意品类查看实物工艺图、核心参数与成衣适用场景。
+            </p>
+          </div>
+          <button type="button" class="btn btn-primary" id="prod-inquiry-btn" data-i18n="btnInquiry">定制询盘</button>
+        </div>
+
+        <div class="cat-tabs" id="cat-tabs" role="tablist" aria-label="辅料品类切换"></div>
+
+        <div class="cat-spotlight" id="cat-spotlight">
+          <div class="spotlight-media">
+            <div class="spot-main">
+              <img id="spot-main-img" src="assets/img/maitou.jpg" alt="唛头与吊牌主图">
+            </div>
+            <div class="spot-detail">
+              <img id="spot-detail-img" src="assets/img/maitou_detail.jpg" alt="唛头与吊牌微距细节">
+              <div class="spot-caption" id="spot-detail-cap">高密织唛纹理与哑光卡纸吊牌细节</div>
+            </div>
+          </div>
+
+          <div class="spotlight-info">
+            <h3 class="spot-heading" id="spot-heading">唛头与吊牌</h3>
+            <div class="spot-en" id="spot-en">LABELS &amp; HANG TAGS</div>
+            <p class="spot-sub" id="spot-sub"></p>
+            <p class="spot-desc" id="spot-desc"></p>
+
+            <div class="spec-table" id="spot-specs"></div>
+            <div class="spot-apps" id="spot-apps"></div>
+
+            <div class="spot-cta">
+              <button type="button" class="btn btn-ink" id="spot-inquire-cat" data-i18n="spotInquire">咨询此品类定制打样</button>
+              <button type="button" class="btn btn-glass" id="spot-jump-samples" data-i18n="spotSeeSamples">查看对应样卡选型 →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="all-cats-strip" id="all-cats-strip" aria-label="八大品类速览"></div>
+      </div>
+    </section>
+
+    <!-- ================= REALISTIC MULTI-VIEW DIGITAL SAMPLE LIBRARY ================= -->
+    <section class="section section-mist" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="catTitle">电子样卡库 · 实物与上身多视角选型</h2>
+            <p class="section-desc" data-i18n="catDesc">
+              覆盖 12 大常备辅料与成套开发系列，真实呈现哑光黑、枪灰、亮镍、古铜、天然牛角等常规及定制工艺。点击任意样卡或微缩视角图，即可切换「实拍棚拍 / 工艺微距 / 成衣应用 / 原厂实物编号样卡」，一键加入选样清单。
+            </p>
+          </div>
+          <button type="button" class="btn btn-ink" id="open-shortlist-btn">
+            <span data-i18n="openShortlist">查看已选样卡清单</span>
+            <span class="basket-badge tabular" id="shortlist-inline-count" hidden>0</span>
+          </button>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filter-pills" id="filter-pills" role="group" aria-label="样卡品类筛选">
+            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true" data-i18n="fAll">全部系列 (12)</button>
+            <button type="button" class="filter-pill" data-filter="cord" aria-pressed="false" data-i18n="fCord">绳扣与塑胶件 (294款+)</button>
+            <button type="button" class="filter-pill" data-filter="button" aria-pressed="false" data-i18n="fButton">纽扣与风衣扣</button>
+            <button type="button" class="filter-pill" data-filter="metal" aria-pressed="false" data-i18n="fMetal">金属四合扣与五金</button>
+            <button type="button" class="filter-pill" data-filter="label" aria-pressed="false" data-i18n="fLabel">织唛·绣花·织带套装</button>
+          </div>
+
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="catalog-search" placeholder="搜索编号或关键词，如 SL-001、四合扣、牛角..." aria-label="搜索样卡">
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= FROSTED FLUID-GLASS WORKFLOW & QC ================= -->
+    <section class="section section-process" id="process">
+      <div class="process-ambient" aria-hidden="true"></div>
+      <div class="container process-inner">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="procTitle">从一张设计稿，到一套成衣辅料交付</h2>
+            <p class="section-desc" data-i18n="procDesc">
+              六步标准化定制工作流配合四级品控核验，每一批大货都以客户签字确认样作为唯一执行基准。
+            </p>
+          </div>
+        </div>
+
+        <div class="process-list" id="process-list">
+          <div class="process-step fluid-card is-active" tabindex="0" data-step="01">
+            <div class="step-top">
+              <div class="step-num tabular">01</div>
+              <span class="step-stage" data-i18n="st1">需求对接</span>
+            </div>
+            <h3 class="step-title" data-i18n="p1t">来图 / 来样需求对接</h3>
+            <p class="step-desc" data-i18n="p1d">提供矢量稿（AI / PDF）、样衣照片或实物样件，明确成衣部位、配色与交期节点。</p>
+            <div class="step-glow-bar" aria-hidden="true"></div>
+          </div>
+
+          <div class="process-step fluid-card" tabindex="0" data-step="02">
+            <div class="step-top">
+              <div class="step-num tabular">02</div>
+              <span class="step-stage" data-i18n="st2">选型配色</span>
+            </div>
+            <h3 class="step-title" data-i18n="p2t">材质工艺与编号匹配</h3>
+            <p class="step-desc" data-i18n="p2d">从 350+ 现成模具编号与 Pantone 色卡中快速匹配纱线、塑胶及五金电镀方案。</p>
+            <div class="step-glow-bar" aria-hidden="true"></div>
+          </div>
+
+          <div class="process-step fluid-card" tabindex="0" data-step="03">
+            <div class="step-top">
+              <div class="step-num tabular">03</div>
+              <span class="step-stage" data-i18n="st3">实物封样</span>
+            </div>
+            <h3 class="step-title" data-i18n="p3t">打样寄样与封样确认</h3>
+            <p class="step-desc" data-i18n="p3d">安排实物打样寄送，对色泽、手感、针迹与拉合力度签字封样后再启动大货。</p>
+            <div class="step-glow-bar" aria-hidden="true"></div>
+          </div>
+
+          <div class="process-step fluid-card" tabindex="0" data-step="04">
+            <div class="step-top">
+              <div class="step-num tabular">04</div>
+              <span class="step-stage" data-i18n="st4">源头排产</span>
+            </div>
+            <h3 class="step-title" data-i18n="p4t">源头排产精密制造</h3>
+            <p class="step-desc" data-i18n="p4d">依托松江基地及专业合作产线协同生产，关键节点同步进度，保障订货会与船期。</p>
+            <div class="step-glow-bar" aria-hidden="true"></div>
+          </div>
+
+          <div class="process-step fluid-card" tabindex="0" data-step="05">
+            <div class="step-top">
+              <div class="step-num tabular">05</div>
+              <span class="step-stage" data-i18n="st5">四级质检</span>
+            </div>
+            <h3 class="step-title" data-i18n="p5t">四级品质全检核验</h3>
+            <p class="step-desc" data-i18n="p5d">严格执行来料检、产前封样、过程巡检与出货全检，严控批次色差与表面瑕疵。</p>
+            <div class="step-glow-bar" aria-hidden="true"></div>
+          </div>
+
+          <div class="process-step fluid-card" tabindex="0" data-step="06">
+            <div class="step-top">
+              <div class="step-num tabular">06</div>
+              <span class="step-stage" data-i18n="st6">分装直达</span>
+            </div>
+            <h3 class="step-title" data-i18n="p6t">分色分码精准交付</h3>
+            <p class="step-desc" data-i18n="p6d">按色号、尺码与款号清晰分装，直达国内成衣厂或外贸客户指定拼箱仓库。</p>
+            <div class="step-glow-bar" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="qc-bar fluid-card">
+          <div>
+            <h3 data-i18n="qcTitle">四级品控与品牌版权守护</h3>
+            <p data-i18n="qcDesc">可配合国内外客户目标市场要求安排环保及物理性能检测（OEKO-TEX 等国际认证持续推进中）。</p>
+          </div>
+          <div class="qc-points">
+            <div class="qc-point">
+              <strong data-i18n="q1t">同批次色差严控</strong>
+              <span data-i18n="q1d">金属电镀与纱线染色对照确认样核色，保证整衣配件色调统一</span>
+            </div>
+            <div class="qc-point">
+              <strong data-i18n="q2t">过检针与耐水洗方案</strong>
+              <span data-i18n="q2d">按出口与童装需求提供无镍黄铜、防锈电镀与抗寒耐洗材质</span>
+            </div>
+            <div class="qc-point">
+              <strong data-i18n="q3t">专属商标严格保密</strong>
+              <span data-i18n="q3d">未上市设计稿与客户品牌模具专人建档，绝不对外售卖侵权现货</span>
+            </div>
+            <div class="qc-point">
+              <strong data-i18n="q4t">小单打样与大货兼顾</strong>
+              <span data-i18n="q4d">既支持品牌首季快速开发打样，也能稳定承接外贸批量返单</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT & SHOWROOM ================= -->
+    <section class="section section-pearl" id="about">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="aboutTitle">二十年深耕，扎根上海的辅料源头伙伴</h2>
+            <p class="section-desc" data-i18n="aboutLead">
+              从 2006 年创立至今，上海邦旗服饰有限公司（BUNKEY）始终相信「完美源于细节」，用稳定交付陪伴品牌方成长。
+            </p>
+          </div>
+        </div>
+
+        <div class="about-split">
+          <div class="about-copy">
+            <p data-i18n="aboutP1">
+              上海邦旗服饰有限公司位于上海闵行万科七宝国际办公研发中心，并依托松江生产基地及多条专业辅料产线协同制造，实现从品牌领标吊牌、高定绣花章标、环保硅胶皮牌，到拉头、绳扣、织带、纽扣及金属四合扣的 8 大品类一站式源头自供。
+            </p>
+            <p data-i18n="aboutP2">
+              我们不仅备有 350+ 款现成塑胶扣具与四合扣编号样卡，助设计师高效选款配色，更擅长根据新一季成衣风格整套统筹色系与电镀质感，大幅降低品牌多头找厂带来的色差与沟通成本。
+            </p>
+
+            <div class="about-highlights">
+              <div class="hl-row">
+                <strong data-i18n="hl1k">创立与积淀</strong>
+                <span data-i18n="hl1v">始于 2006 年 · 20 年专注服装辅料源头制造与定制</span>
+              </div>
+              <div class="hl-row">
+                <strong data-i18n="hl2k">上海办公看样</strong>
+                <span data-i18n="hl2v">上海市新龙路 1333 弄万科七宝国际 9 幢 511 室（欢迎预约来访）</span>
+              </div>
+              <div class="hl-row">
+                <strong data-i18n="hl3k">制造基地</strong>
+                <span data-i18n="hl3v">上海市松江区新松路 5 号 A1 栋 · 专业辅料产线协同</span>
+              </div>
+              <div class="hl-row">
+                <strong data-i18n="hl4k">服务对象</strong>
+                <span data-i18n="hl4v">国内中高端服装品牌、独立设计师工作室与外贸成衣出口企业</span>
+              </div>
+              <div class="hl-row">
+                <strong data-i18n="hl5k">环保与合规</strong>
+                <span data-i18n="hl5v">支持环保材料选配与第三方检测（OEKO-TEX 等国际认证推进中）</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-gallery">
+            <figure class="wide">
+              <img src="assets/img/craft_atelier_whitegold.jpg" alt="BUNKEY 辅料配色与打样研发工作台">
+              <figcaption data-i18n="galCap1">研发打样台 · 织唛色卡、丝光绣线与全系五金统筹配色打样</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/shanghai_office_pro.jpg" alt="上海万科七宝国际 9 幢办公楼外景">
+              <figcaption data-i18n="galCap2">上海办公中心 · 万科七宝国际 9 幢</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/bunkey_showroom_pro.jpg" alt="BUNKEY 上海邦旗服饰有限公司 511 室展厅门牌">
+              <figcaption data-i18n="galCap3">BUNKEY 展厅与客户接洽处 · 511 室</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= COHESIVE PEARL FOOTER ================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <h2 class="footer-brand" data-i18n="footerBrand">上海邦旗服饰有限公司</h2>
+          <div class="footer-en">SHANGHAI BANGQI CLOTHING CO., LTD. · BUNKEY · PERFECTION LIES IN EVERY DETAIL</div>
+
+          <div class="footer-grid">
+            <div class="f-item">
+              <span class="fk" data-i18n="fkContact">业务负责人</span>
+              <span class="fv" data-i18n="fvPerson">施红（红姐）</span>
+            </div>
+            <div class="f-item">
+              <span class="fk" data-i18n="fkPhone">手机 / 业务直线</span>
+              <a class="fv tabular" href="tel:+8613917407775">139 1740 7775</a>
+            </div>
+            <div class="f-item">
+              <span class="fk" data-i18n="fkEmail">商务邮箱</span>
+              <a class="fv" href="mailto:shihong2315@sina.com">shihong2315@sina.com</a>
+            </div>
+            <div class="f-item">
+              <span class="fk" data-i18n="fkWeb">官方网站 / QQ</span>
+              <span class="fv">bangqifushi.cn · QQ 326161899</span>
+            </div>
+            <div class="f-item full">
+              <span class="fk" data-i18n="fkOffice">上海办公与展厅地址</span>
+              <span class="fv" data-i18n="fvOffice">上海市新龙路 1333 弄万科七宝国际 9 幢 511 室（靠中春路）</span>
+            </div>
+            <div class="f-item full">
+              <span class="fk" data-i18n="fkFactory">制造基地地址</span>
+              <span class="fv" data-i18n="fvFactory">上海市松江区新松路 5 号 A1 栋</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-qr-panel">
+          <div class="qr-frame">
+            <img src="assets/img/wechat_qr.png" alt="施红微信二维码">
+          </div>
+          <strong data-i18n="qrTitle">微信扫码 · 直连业务负责人施红</strong>
+          <span data-i18n="qrSub">发送样衣图、矢量稿或样卡编号，快速核价打样</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerCopy">© 2026 上海邦旗服饰有限公司 (BUNKEY) · 始于 2006，20 年服装辅料源头定制</span>
+        <span data-i18n="footerNote">注：展示图含商业棚拍效果图与原厂实物编号样卡，最终大货以客户签字确认样为准</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MULTI-VIEW SAMPLE DETAIL STUDIO MODAL ================= -->
+  <div class="overlay" id="sample-modal" role="dialog" aria-modal="true" aria-labelledby="studio-title">
+    <div class="studio-modal">
+      <div class="studio-head">
+        <div>
+          <span id="studio-code">SB-01 · SL-001SF – SL-065SF</span>
+          <h3 id="studio-title">弹簧绳扣与双孔抽绳扣系列</h3>
+        </div>
+        <button type="button" class="icon-close" id="close-sample-modal" aria-label="关闭看样台">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="studio-grid">
+        <div class="studio-viewer">
+          <div class="studio-main-img">
+            <img id="studio-active-img" src="assets/samples/sb01_cover.jpg" alt="样卡高清大图预览">
+          </div>
+          <div class="studio-thumbs" id="studio-thumbs" role="tablist" aria-label="切换样卡视角"></div>
+        </div>
+
+        <div class="studio-info">
+          <div>
+            <p class="studio-summary" id="studio-summary"></p>
+            <div class="studio-specs" id="studio-specs"></div>
+          </div>
+
+          <div class="studio-actions">
+            <button type="button" class="btn btn-ink" id="studio-pick-btn" data-i18n="addShortlist">加入选样清单</button>
+            <button type="button" class="btn btn-primary" id="studio-inquire-btn" data-i18n="studioInquireNow">携带此样卡立即询盘</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= WORKSHOP REAL-SHOT VIDEO MODAL ================= -->
+  <div class="overlay" id="film-modal" role="dialog" aria-modal="true" aria-labelledby="film-modal-title">
+    <div class="film-modal-box">
+      <div class="studio-head">
+        <div>
+          <span data-i18n="filmSub">产线现场实拍</span>
+          <h3 id="film-modal-title" data-i18n="filmTitle">Barudan 巴鲁丹多头绣花产线作业实拍</h3>
+        </div>
+        <button type="button" class="icon-close" id="close-film-modal" aria-label="关闭产线视频">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="film-modal-video">
+        <video id="theater-video" controls playsinline preload="metadata" poster="assets/img/barudan_wide.jpg">
+          <source src="assets/video/barudan_hero.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= RFQ INQUIRY DRAWER ================= -->
+  <div class="drawer-overlay" id="drawer-overlay" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer">
+      <div class="drawer-head">
+        <h3 id="drawer-title" data-i18n="drawerTitle">定制询盘与选样清单</h3>
+        <button type="button" class="icon-close" id="close-drawer" aria-label="关闭询盘抽屉">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="field">
+          <label data-i18n="pickedLabel">已选样卡与关注品类</label>
+          <div class="picked-chips" id="picked-chips"></div>
+        </div>
+
+        <div class="field">
+          <label for="rfq-company" data-i18n="fCompany">公司 / 品牌名称</label>
+          <input type="text" id="rfq-company" placeholder="如：XX 服饰有限公司 / 独立设计师品牌">
+        </div>
+
+        <div class="field">
+          <label for="rfq-contact" data-i18n="fContact">联系人与手机 / 微信</label>
+          <input type="text" id="rfq-contact" placeholder="如：王经理 138-xxxx-xxxx">
+        </div>
+
+        <div class="field">
+          <label for="rfq-qty" data-i18n="fQty">预计打样 / 采购量级</label>
+          <select id="rfq-qty">
+            <option value="首季打样开发（100–500件成衣配套）">首季打样开发（100–500件成衣配套）</option>
+            <option value="中小批量定制（500–3,000套）">中小批量定制（500–3,000套）</option>
+            <option value="品牌大货 / 外贸批量（3,000套以上）">品牌大货 / 外贸批量（3,000套以上）</option>
+            <option value="预约到上海七宝展厅当面看样">预约到上海七宝展厅当面看样</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="rfq-note" data-i18n="fNote">款式、配色或交期补充说明</label>
+          <textarea id="rfq-note" placeholder="可填写成衣品类、Pantone 色号、希望寄送的样卡编号或期望打样时间..."></textarea>
+        </div>
+
+        <div class="drawer-qr-mini">
+          <img src="assets/img/wechat_qr.png" alt="施红微信二维码">
+          <div>
+            <strong style="display:block; font-size:0.88rem;" data-i18n="drawerQrTitle">复制清单后，微信扫码直发施红</strong>
+            <span style="font-size:0.78rem; color:var(--muted);" data-i18n="drawerQrSub">电话 139 1740 7775 · 邮箱 shihong2315@sina.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="drawer-foot">
+        <button type="button" class="btn btn-ink" style="flex:1;" id="copy-rfq-btn" data-i18n="copyRfq">一键复制微信询盘单</button>
+        <button type="button" class="btn btn-glass" id="email-rfq-btn" data-i18n="emailRfq">发送邮件</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
