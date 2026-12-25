@@ -23,6 +23,31 @@ window.BUNKEY_DATA = {
     },
   },
 
+  // 21 Representative Collaborating & Supply-Chain Brands (7x3 balanced desktop grid)
+  brands: [
+    { id: 'supreme', name: 'Supreme', cat: 'street', tagCn: '纽约潮流标杆', tagEn: 'NYC Streetwear', img: 'assets/brands/supreme.webp' },
+    { id: 'stussy', name: 'Stüssy', cat: 'street', tagCn: '美式街头先锋', tagEn: 'Streetwear Heritage', img: 'assets/brands/stussy.webp' },
+    { id: 'palace', name: 'PALACE', cat: 'street', tagCn: '伦敦滑板潮牌', tagEn: 'London Skate Label', img: 'assets/brands/palace.webp' },
+    { id: 'human_made', name: 'HUMAN MADE', cat: 'street', tagCn: '日本复古潮流', tagEn: 'Japanese Streetwear', img: 'assets/brands/human_made.webp' },
+    { id: 'neighborhood', name: 'NEIGHBORHOOD', cat: 'street', tagCn: '东京机车工装', tagEn: 'Tokyo Craft Street', img: 'assets/brands/neighborhood.webp' },
+    { id: 'acne_studios', name: 'Acne Studios', cat: 'designer', tagCn: '北欧极简时装', tagEn: 'Stockholm Fashion', img: 'assets/brands/acne_studios.webp' },
+    { id: 'mhl', name: 'MHL.', cat: 'designer', tagCn: '英伦实用美学', tagEn: 'British Tailoring', img: 'assets/brands/mhl.webp' },
+    { id: 'cdg', name: 'COMME des GARÇONS', cat: 'designer', tagCn: '日本先锋时装', tagEn: 'Avant-Garde Couture', img: 'assets/brands/cdg.webp' },
+    { id: 'y3', name: 'Y-3', cat: 'designer', tagCn: '山本耀司运动奢华', tagEn: 'Yohji Sportswear', img: 'assets/brands/y3.webp' },
+    { id: 'mihara_yasuhiro', name: 'MIHARA YASUHIRO', cat: 'designer', tagCn: '东京解构设计', tagEn: 'Tokyo Designer', img: 'assets/brands/mihara_yasuhiro.webp' },
+    { id: 'descente', name: 'DESCENTE', cat: 'outdoor', tagCn: '专业滑雪运动', tagEn: 'Alpine Performance', img: 'assets/brands/descente.webp' },
+    { id: 'fila', name: 'FILA', cat: 'outdoor', tagCn: '意式百年运动', tagEn: 'Italian Sport Heritage', img: 'assets/brands/fila.webp' },
+    { id: 'white_mountaineering', name: 'White Mountaineering', cat: 'outdoor', tagCn: '日本机能户外', tagEn: 'Technical Outdoor', img: 'assets/brands/white_mountaineering.webp' },
+    { id: 'woolrich', name: 'WOOLRICH', cat: 'outdoor', tagCn: '百年户外羽绒', tagEn: 'Heritage Outerwear', img: 'assets/brands/woolrich.webp' },
+    { id: 'universal', name: 'Universal Beijing Resort', cat: 'ip', tagCn: '北京环球影城', tagEn: 'Universal Resort IP', img: 'assets/brands/universal.webp' },
+    { id: 'minions', name: 'MINIONS', cat: 'ip', tagCn: '环球影城 · 小黄人', tagEn: 'Illumination IP', img: 'assets/brands/minions.svg' },
+    { id: 'dsp', name: 'DSP · Dangerous People', cat: 'ip', tagCn: '薛之谦主理潮牌', tagEn: 'Joker Xue Label', img: 'assets/brands/dsp.svg' },
+    { id: 'madhappy', name: 'madhappy', cat: 'street', tagCn: '洛杉矶轻奢休闲', tagEn: 'LA Contemporary', img: 'assets/brands/madhappy.webp' },
+    { id: 'apee', name: 'APEE', cat: 'street', tagCn: 'BAPE 旗下女装线', tagEn: 'by A Bathing Ape', img: 'assets/brands/apee.webp' },
+    { id: 'expensive_taste', name: 'EXPENSIVE TASTE', cat: 'ip', tagCn: '先锋街头主理', tagEn: 'Independent Street', img: 'assets/brands/expensive_taste.webp' },
+    { id: 'kyal', name: 'KYAL', cat: 'ip', tagCn: '轻奢设计师品牌', tagEn: 'Know You Are Loved', img: 'assets/brands/kyal.webp' },
+  ],
+
   categories: [
     {
       id: 'labels',

@@ -64,6 +64,7 @@
   const I18N = {
     zh: {
       brandShort: '上海邦旗服饰 · 辅料',
+      navBrands: '合作品牌',
       navLookbook: '成衣美学',
       navProducts: '八大品类',
       navCatalog: '电子样卡库',
@@ -86,6 +87,14 @@
       m4Val: '上海',
       m4Unit: '直连',
       m4Label: '万科七宝国际 511 展厅当面看样，松江制造基地协同交付',
+      brandsTitle: '服务与配套合作品牌',
+      brandsDesc: '二十年来，通过品牌直供及授权成衣供应链，持续为国际一线潮牌、先锋设计师时装、专业户外运动与知名文娱 IP 提供高品质辅料打样与批量交付。',
+      bfAll: '全部品牌 (21)',
+      bfStreet: '国际潮牌',
+      bfDesigner: '先锋时装',
+      bfOutdoor: '运动机能',
+      bfIp: '文娱 IP 与主理',
+      brandsDisclaimer: '注：以上展示为本公司过往通过直接合作或授权成衣工厂 / 贸易供应链参与辅料配套与打样服务的代表品牌；相关商标版权归原品牌方所有，本公司严格承接正规授权定制，绝不对外售卖任何品牌现货。',
       lbTitle: '从一枚特写辅料，到一件高定成衣',
       lbDesc: '把原本分散在多家作坊的领标、绣章、腰带扣、抽绳扣与金属按扣统一色系与工艺标准，让整件成衣呈现一致的成衣级交付质感。',
       lbBomBtn: '预约整套 BOM 配色',
@@ -215,6 +224,7 @@
     },
     en: {
       brandShort: 'BUNKEY · Garment Trims',
+      navBrands: 'Clients',
       navLookbook: 'Lookbook',
       navProducts: '8 Categories',
       navCatalog: 'Sample Library',
@@ -237,6 +247,14 @@
       m4Val: 'Shanghai',
       m4Unit: ' Direct',
       m4Label: 'Showroom consultation at Vanke Qibao Room 511 backed by Songjiang production base',
+      brandsTitle: 'Selected Brands & Supply Experience',
+      brandsDesc: 'Over two decades supplying precision garment trims via direct partnerships and authorized apparel supply chains across global streetwear, designer fashion, technical outdoor, and entertainment IP labels.',
+      bfAll: 'All Brands (21)',
+      bfStreet: 'Streetwear',
+      bfDesigner: 'Designer',
+      bfOutdoor: 'Outdoor & Sport',
+      bfIp: 'IP & Independent',
+      brandsDisclaimer: 'Note: Brands displayed represent past trim sampling and production engagements via direct or authorized garment supply chains. All trademarks belong to their respective owners; BUNKEY strictly produces authorized custom orders only.',
       lbTitle: 'From Single Macro Details to Complete Runway Garments',
       lbDesc: 'Unify your neckline labels, embroidery crests, trench buckles, cord locks, and metal snaps under one source—eliminating plating drift and color mismatch across suppliers.',
       lbBomBtn: 'Request Full Trim BOM',
@@ -368,6 +386,7 @@
 
   let lang = 'zh';
   let activeCatId = DATA.categories[0].id;
+  let activeBrandCat = 'all';
   let activeFilter = 'all';
   let searchQuery = '';
   let picked = new Map();
@@ -632,6 +651,47 @@
     activeCatId = id;
     renderCategoryTabs();
     renderCategorySpotlight();
+  }
+
+  /* ================= SELECTED BRANDS WALL ================= */
+  function renderBrandWall() {
+    const grid = $('#brand-wall-grid');
+    if (!grid || !DATA.brands) return;
+    const list =
+      activeBrandCat === 'all'
+        ? DATA.brands
+        : DATA.brands.filter((b) => b.cat === activeBrandCat);
+
+    grid.innerHTML = list
+      .map(
+        (b) => `
+      <div class="brand-tile fluid-card" tabindex="0" role="group" aria-label="${b.name}">
+        <div class="brand-logo-box">
+          <img src="${b.img}" alt="${b.name}" loading="lazy" decoding="async">
+        </div>
+        <span class="brand-tile-meta">${lang === 'zh' ? b.tagCn : b.tagEn}</span>
+      </div>`
+      )
+      .join('');
+
+    if (window.matchMedia('(hover: hover)').matches) {
+      $$('.brand-tile', grid).forEach((card) => {
+        card.addEventListener('pointermove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${((e.clientX - rect.left) / rect.width) * 100}%`);
+          card.style.setProperty('--my', `${((e.clientY - rect.top) / rect.height) * 100}%`);
+        });
+      });
+    }
+
+    // Mobile tap toggles crisp color reveal cleanly
+    $$('.brand-tile', grid).forEach((card) => {
+      card.addEventListener('click', () => {
+        const wasLit = card.classList.contains('is-lit');
+        $$('.brand-tile.is-lit', grid).forEach((c) => c.classList.remove('is-lit'));
+        if (!wasLit) card.classList.add('is-lit');
+      });
+    });
   }
 
   /* ================= REALISTIC MULTI-VIEW DIGITAL SAMPLE LIBRARY ================= */
@@ -958,6 +1018,7 @@
     $('#hero-play-label').textContent = heroVideo.paused ? t('heroPlay') : t('heroPause');
 
     renderHeroTags();
+    renderBrandWall();
     renderCategoryTabs();
     renderCategorySpotlight();
     syncPickedUI();
@@ -1030,6 +1091,16 @@
 
     $$('.filter-pill', $('#filter-pills')).forEach((btn) => {
       btn.addEventListener('click', () => setCatalogFilter(btn.dataset.filter));
+    });
+
+    $$('[data-brand-cat]', $('#brand-filters')).forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeBrandCat = btn.dataset.brandCat;
+        $$('[data-brand-cat]', $('#brand-filters')).forEach((b) =>
+          b.setAttribute('aria-pressed', String(b.dataset.brandCat === activeBrandCat))
+        );
+        renderBrandWall();
+      });
     });
 
     $('#catalog-search').addEventListener('input', (e) => {
