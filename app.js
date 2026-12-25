@@ -1,7 +1,65 @@
-// 上海邦旗服饰有限公司 (BUNKEY) — 官网交互与雾态流体玻璃动效引擎
+// 上海邦旗服饰有限公司 (BUNKEY) — 官网交互、移动端弱网加速、微信视频适配与缓存引擎
 (function () {
   const DATA = window.BUNKEY_DATA;
   if (!DATA) return;
+
+  const isMobileViewport = () => window.innerWidth <= 900;
+  const isSlowConnection = () => {
+    const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    if (!conn) return false;
+    return Boolean(conn.saveData || /(2g|3g|slow-2g)/i.test(conn.effectiveType || ''));
+  };
+
+  /* ================= SMART MULTI-TIER WEBP ASSET RESOLVER ================= */
+  // Maps assets/(img|samples|catalog)/foo.jpg -> assets/opt/{thumb|card|hd}/{dir}__{foo}.webp
+  function imgTier(path, tier = 'card') {
+    if (!path || !path.startsWith('assets/') || path.endsWith('.png') || path.includes('assets/opt/')) {
+      return path;
+    }
+    const m = path.match(/^assets\/(img|samples|catalog)\/(.+)\.(jpe?g|webp)$/i);
+    if (!m) return path;
+    return `assets/opt/${tier}/${m[1]}__${m[2]}.webp`;
+  }
+
+  function enhanceImages(root = document) {
+    root.querySelectorAll('img.lazy-img, .img-shell img').forEach((img) => {
+      if (img.dataset.bound === '1') return;
+      img.dataset.bound = '1';
+      const shell = img.closest('.img-shell');
+
+      const markLoaded = () => {
+        img.classList.add('is-loaded');
+        if (shell) shell.classList.add('has-loaded');
+      };
+
+      if (img.complete && img.naturalWidth > 0) {
+        markLoaded();
+      } else {
+        img.addEventListener('load', markLoaded, { once: true });
+        img.addEventListener('error', () => {
+          // One-shot resilient retry for flaky WeChat mobile networks, fallback to original jpg
+          if (!img.dataset.retried) {
+            img.dataset.retried = '1';
+            const orig = img.dataset.fallback;
+            if (orig && img.src !== orig) {
+              img.src = orig;
+            } else {
+              img.src = `${img.src.split('?')[0]}?r=1`;
+            }
+          } else {
+            markLoaded();
+          }
+        });
+      }
+    });
+  }
+
+  /* ================= REGISTER SERVICE WORKER FOR INSTANT REPEAT LOADS ================= */
+  if ('serviceWorker' in navigator && /^https?:$/i.test(location.protocol)) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
 
   const I18N = {
     zh: {
@@ -71,6 +129,7 @@
       addShortlist: '加入选样',
       pickedShortlist: '已加入选样 ✓',
       studioInquireNow: '携带此样卡立即询盘',
+      swipeHint: '左右滑动切换视角',
       emptySearch: '没有找到匹配的样卡编号，请尝试清空搜索词或切换上方分类。',
       specCodes: '原厂编号与归档',
       specMaterial: '基础材质',
@@ -221,6 +280,7 @@
       addShortlist: 'Shortlist',
       pickedShortlist: 'Shortlisted ✓',
       studioInquireNow: 'Inquire with This Collection',
+      swipeHint: 'Swipe left or right',
       emptySearch: 'No matching sample collections found. Try clearing the search or switching filters.',
       specCodes: 'Factory Mold Codes',
       specMaterial: 'Base Materials',
@@ -313,6 +373,7 @@
   let picked = new Map();
   let currentModalSample = null;
   let currentModalAngleIdx = 0;
+  let heroUserPaused = false;
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
@@ -327,15 +388,83 @@
     showToast._timer = setTimeout(() => el.classList.remove('show'), 2600);
   }
 
+  /* ================= ADAPTIVE VIDEO ENGINE (WECHAT + MOBILE + VIEWPORT PAUSE) ================= */
+  function attachAdaptiveVideo(videoEl) {
+    if (!videoEl || videoEl.dataset.attached === '1') return;
+    videoEl.dataset.attached = '1';
+    const useMobile = isMobileViewport() || isSlowConnection();
+    const src = useMobile ? videoEl.dataset.srcMobile : videoEl.dataset.srcDesktop;
+    if (!src) return;
+    videoEl.muted = true;
+    videoEl.playsInline = true;
+    videoEl.src = src;
+    videoEl.load();
+    videoEl.addEventListener('playing', () => videoEl.classList.add('is-playing'), { once: true });
+    videoEl.play().catch(() => {});
+  }
+
+  function initAdaptiveVideos() {
+    const heroVideo = $('#hero-video');
+    const atelierVideo = $('#atelier-video');
+
+    // Defer hero video slightly so above-the-fold WebP poster & first cards get immediate priority
+    const loadHero = () => attachAdaptiveVideo(heroVideo);
+    if ('requestIdleCallback' in window) {
+      requestIdleCallback(loadHero, { timeout: 900 });
+    } else {
+      setTimeout(loadHero, 450);
+    }
+
+    // Viewport-aware pause/resume + lazy attach for Atelier video (saves phone battery & bandwidth)
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            const vid = entry.target;
+            if (entry.isIntersecting) {
+              if (vid.dataset.attached !== '1') attachAdaptiveVideo(vid);
+              if (vid === heroVideo && heroUserPaused) return;
+              vid.play().catch(() => {});
+            } else if (vid.dataset.attached === '1' && !vid.paused) {
+              vid.pause();
+            }
+          });
+        },
+        { rootMargin: '220px 0px', threshold: 0.05 }
+      );
+      if (heroVideo) io.observe(heroVideo);
+      if (atelierVideo) io.observe(atelierVideo);
+    } else if (atelierVideo) {
+      setTimeout(() => attachAdaptiveVideo(atelierVideo), 1600);
+    }
+
+    // WeChat iOS / Android inline autoplay unlock
+    const tryPlayAllVisible = () => {
+      if (heroVideo && heroVideo.dataset.attached === '1' && !heroUserPaused) {
+        heroVideo.play().catch(() => {});
+      }
+      if (atelierVideo && atelierVideo.dataset.attached === '1') {
+        const rect = atelierVideo.getBoundingClientRect();
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+          atelierVideo.play().catch(() => {});
+        }
+      }
+    };
+    document.addEventListener('WeixinJSBridgeReady', tryPlayAllVisible, false);
+    document.addEventListener('touchstart', tryPlayAllVisible, { once: true, passive: true });
+  }
+
   /* ================= DAWNUI POINTER-TRACKING FLUID GLASS GLOW & STEP INTERACTION ================= */
   function bindFluidGlow() {
-    $$('.fluid-card').forEach((card) => {
-      card.addEventListener('pointermove', (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mx', `${((e.clientX - rect.left) / rect.width) * 100}%`);
-        card.style.setProperty('--my', `${((e.clientY - rect.top) / rect.height) * 100}%`);
+    if (window.matchMedia('(hover: hover)').matches) {
+      $$('.fluid-card').forEach((card) => {
+        card.addEventListener('pointermove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${((e.clientX - rect.left) / rect.width) * 100}%`);
+          card.style.setProperty('--my', `${((e.clientY - rect.top) / rect.height) * 100}%`);
+        });
       });
-    });
+    }
 
     const stepCards = $$('.process-step');
     const activateStep = (target) => {
@@ -385,9 +514,12 @@
     };
 
     playToggle.addEventListener('click', () => {
+      if (heroVideo.dataset.attached !== '1') attachAdaptiveVideo(heroVideo);
       if (heroVideo.paused) {
+        heroUserPaused = false;
         heroVideo.play().catch(() => {});
       } else {
+        heroUserPaused = true;
         heroVideo.pause();
       }
       updatePlayUi();
@@ -434,13 +566,16 @@
       .map(
         (c) => `
       <button type="button" class="mini-cat ${c.id === activeCatId ? 'is-active' : ''}" data-cat="${c.id}">
-        <div class="mini-cat-img"><img src="${c.mainImg}" alt="${lang === 'zh' ? c.nameCn : c.nameEn}" loading="lazy"></div>
+        <div class="mini-cat-img img-shell">
+          <img class="lazy-img" src="${imgTier(c.mainImg, 'card')}" data-fallback="${c.mainImg}" alt="${lang === 'zh' ? c.nameCn : c.nameEn}" loading="lazy" decoding="async">
+        </div>
         <div class="mini-cat-title"><span>${lang === 'zh' ? c.nameCn : c.nameEn}</span><span class="tabular" style="color:var(--gold);">${c.code}</span></div>
         <div class="mini-cat-sub">${c.nameEn}</div>
       </button>`
       )
       .join('');
 
+    enhanceImages(strip);
     $$('.mini-cat', strip).forEach((btn) => {
       btn.addEventListener('click', () => {
         selectCategory(btn.dataset.cat);
@@ -451,10 +586,28 @@
 
   function renderCategorySpotlight() {
     const cat = DATA.categories.find((c) => c.id === activeCatId) || DATA.categories[0];
-    $('#spot-main-img').src = cat.mainImg;
-    $('#spot-main-img').alt = lang === 'zh' ? cat.nameCn : cat.nameEn;
-    $('#spot-detail-img').src = cat.detailImg;
-    $('#spot-detail-img').alt = lang === 'zh' ? cat.detailCaptionCn : cat.detailCaptionEn;
+    const tier = isMobileViewport() ? 'card' : 'hd';
+    const mainImg = $('#spot-main-img');
+    const detailImg = $('#spot-detail-img');
+
+    [
+      [mainImg, cat.mainImg, lang === 'zh' ? cat.nameCn : cat.nameEn],
+      [detailImg, cat.detailImg, lang === 'zh' ? cat.detailCaptionCn : cat.detailCaptionEn],
+    ].forEach(([el, orig, alt]) => {
+      const nextSrc = imgTier(orig, tier);
+      if (el.getAttribute('src') !== nextSrc) {
+        el.dataset.bound = '0';
+        el.dataset.retried = '';
+        el.dataset.fallback = orig;
+        el.classList.remove('is-loaded');
+        const shell = el.closest('.img-shell');
+        if (shell) shell.classList.remove('has-loaded');
+        el.src = nextSrc;
+      }
+      el.alt = alt;
+    });
+    enhanceImages($('#cat-spotlight'));
+
     $('#spot-detail-cap').textContent = lang === 'zh' ? cat.detailCaptionCn : cat.detailCaptionEn;
     $('#spot-heading').textContent = lang === 'zh' ? cat.nameCn : cat.nameEn;
     $('#spot-en').textContent = lang === 'zh' ? cat.nameEn : `${cat.code} · ${cat.nameCn}`;
@@ -518,22 +671,24 @@
         const isPicked = picked.has(item.id);
         const title = lang === 'zh' ? item.titleCn : item.titleEn;
         const summary = lang === 'zh' ? item.summaryCn : item.summaryEn;
+
+        // Ultra-tiny 160px WebP thumbs (~2.5KB each!) so 48 mini thumbs never choke mobile bandwidth
         const miniThumbs = item.gallery
           .slice(0, 4)
           .map(
             (g, idx) => `
-          <button type="button" class="mini-angle-thumb" data-open-sample="${item.id}" data-angle="${idx}" title="${
+          <button type="button" class="mini-angle-thumb img-shell" data-open-sample="${item.id}" data-angle="${idx}" title="${
               lang === 'zh' ? g.tabCn : g.tabEn
             }">
-            <img src="${g.img}" alt="${lang === 'zh' ? g.tabCn : g.tabEn}" loading="lazy">
+            <img class="lazy-img" src="${imgTier(g.img, 'thumb')}" data-fallback="${g.img}" alt="${lang === 'zh' ? g.tabCn : g.tabEn}" loading="lazy" decoding="async">
           </button>`
           )
           .join('');
 
         return `
         <article class="sample-card">
-          <button type="button" class="sample-thumb" data-open-sample="${item.id}" data-angle="0" aria-label="${title}">
-            <img src="${item.cover}" alt="${title}" loading="lazy">
+          <button type="button" class="sample-thumb img-shell" data-open-sample="${item.id}" data-angle="0" aria-label="${title}">
+            <img class="lazy-img" src="${imgTier(item.cover, 'card')}" data-fallback="${item.cover}" alt="${title}" loading="lazy" decoding="async">
             <div class="sample-top-pills">
               <span class="pill-code tabular">${item.id}</span>
               <span class="pill-views tabular">${item.gallery.length}${t('viewsUnit')}</span>
@@ -559,6 +714,8 @@
       })
       .join('');
 
+    enhanceImages(grid);
+
     $$('[data-open-sample]', grid).forEach((btn) => {
       btn.addEventListener('click', () => {
         openSampleModal(btn.dataset.openSample, Number(btn.dataset.angle || 0));
@@ -570,7 +727,7 @@
     });
   }
 
-  /* ================= MULTI-VIEW SAMPLE DETAIL STUDIO MODAL ================= */
+  /* ================= MULTI-VIEW SAMPLE DETAIL STUDIO MODAL (WITH MOBILE SWIPE) ================= */
   function openSampleModal(sampleId, angleIdx = 0) {
     const item = DATA.samples.find((s) => s.id === sampleId);
     if (!item) return;
@@ -588,17 +745,35 @@
 
     $('#studio-code').textContent = `${item.id} · ${item.codes}`;
     $('#studio-title').textContent = lang === 'zh' ? item.titleCn : item.titleEn;
-    $('#studio-active-img').src = angle.img;
-    $('#studio-active-img').alt = `${lang === 'zh' ? item.titleCn : item.titleEn} - ${
+
+    const activeImg = $('#studio-active-img');
+    const hdUrl = imgTier(angle.img, 'hd');
+    activeImg.dataset.bound = '0';
+    activeImg.dataset.retried = '';
+    activeImg.dataset.fallback = angle.img;
+    activeImg.classList.remove('is-loaded');
+    const shell = activeImg.closest('.img-shell');
+    if (shell) shell.classList.remove('has-loaded');
+    activeImg.src = hdUrl;
+    activeImg.alt = `${lang === 'zh' ? item.titleCn : item.titleEn} - ${
       lang === 'zh' ? angle.tabCn : angle.tabEn
     }`;
+    enhanceImages($('#studio-swipe-area'));
+
+    // Preload next angle in background for instant switching
+    const nextAngle = item.gallery[(currentModalAngleIdx + 1) % item.gallery.length];
+    if (nextAngle) {
+      const pre = new Image();
+      pre.src = imgTier(nextAngle.img, 'hd');
+    }
+
     $('#studio-summary').textContent = lang === 'zh' ? item.summaryCn : item.summaryEn;
 
     $('#studio-thumbs').innerHTML = item.gallery
       .map(
         (g, i) => `
       <button type="button" class="studio-thumb-btn ${i === currentModalAngleIdx ? 'active' : ''}" data-studio-idx="${i}">
-        <img src="${g.img}" alt="${lang === 'zh' ? g.tabCn : g.tabEn}">
+        <img src="${imgTier(g.img, 'thumb')}" alt="${lang === 'zh' ? g.tabCn : g.tabEn}" decoding="async">
         <span>${lang === 'zh' ? g.tabCn : g.tabEn}</span>
       </button>`
       )
@@ -625,6 +800,36 @@
     pickBtn.classList.toggle('btn-ink', !isPicked);
   }
 
+  function bindModalSwipe() {
+    const area = $('#studio-swipe-area');
+    if (!area) return;
+    let startX = 0;
+    let startY = 0;
+    area.addEventListener(
+      'touchstart',
+      (e) => {
+        if (!e.touches || !e.touches.length) return;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+      },
+      { passive: true }
+    );
+    area.addEventListener(
+      'touchend',
+      (e) => {
+        if (!currentModalSample || !e.changedTouches || !e.changedTouches.length) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+          const total = currentModalSample.gallery.length;
+          currentModalAngleIdx = dx < 0 ? (currentModalAngleIdx + 1) % total : (currentModalAngleIdx - 1 + total) % total;
+          renderSampleModal();
+        }
+      },
+      { passive: true }
+    );
+  }
+
   function closeSampleModal() {
     $('#sample-modal').classList.remove('open');
     document.body.style.overflow = '';
@@ -634,6 +839,11 @@
   function openWorkshopModal() {
     const modal = $('#film-modal');
     const vid = $('#theater-video');
+    if (vid.dataset.loaded !== '1' && vid.dataset.src) {
+      vid.dataset.loaded = '1';
+      vid.src = vid.dataset.src;
+      vid.load();
+    }
     modal.classList.add('open');
     document.body.style.overflow = 'hidden';
     vid.currentTime = 0;
@@ -872,6 +1082,9 @@
 
   initChromeAndHero();
   bindFluidGlow();
+  bindModalSwipe();
   bindEvents();
+  enhanceImages(document);
   applyLanguage('zh');
+  initAdaptiveVideos();
 })();

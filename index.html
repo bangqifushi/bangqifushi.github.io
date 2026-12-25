@@ -2,13 +2,14 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>上海邦旗服饰有限公司 · BUNKEY 服装辅料源头一站式定制</title>
   <meta name="description" content="上海邦旗服饰有限公司（BUNKEY）始于 2006 年，20 年专注服装辅料源头定制：唛头吊牌、高定绣花章标、胶章皮牌、拉头拉片、绳扣塑胶、织带松紧带、纽扣调节扣与金属四合扣全系自供。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="上海邦旗服饰有限公司 · BUNKEY 服装辅料源头定制">
   <meta property="og:description" content="始于 2006，20 年服装辅料源头企业。8 大核心品类全系自供，350+ 现成编号电子样卡在线多视角选型。">
-  <meta property="og:image" content="assets/img/hero_whitegold.jpg">
+  <meta property="og:image" content="assets/opt/card/img__hero_whitegold.webp">
+  <link rel="preload" as="image" href="assets/opt/card/img__hero_whitegold.webp">
   <link rel="icon" type="image/png" href="assets/img/bunkey_logo_transparent.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -18,7 +19,7 @@
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a class="brand-lockup" href="#top" aria-label="上海邦旗服饰有限公司 BUNKEY">
-        <img src="assets/img/bunkey_logo_transparent.png" alt="BUNKEY Logo">
+        <img src="assets/img/bunkey_logo_transparent.png" alt="BUNKEY Logo" width="34" height="34">
         <span class="brand-names">
           <span class="brand-cn" data-i18n="brandShort">上海邦旗服饰 · 辅料</span>
           <span class="brand-en">SHANGHAI BANGQI · EST. 2006</span>
@@ -57,9 +58,21 @@
     <!-- ================= FULL-BLEED AMBIENT CINEMATIC HERO ================= -->
     <section class="hero" aria-label="品牌首屏展示">
       <div class="hero-video-bg">
-        <video id="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/img/hero_whitegold.jpg">
-          <source src="assets/video/hero_couture_film.mp4" type="video/mp4">
-        </video>
+        <img class="hero-poster-img" src="assets/opt/card/img__hero_whitegold.webp" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
+        <video
+          id="hero-video"
+          class="ambient-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          webkit-playsinline="true"
+          x5-playsinline="true"
+          x5-video-player-type="h5"
+          preload="none"
+          data-src-desktop="assets/video/hero_couture_film.mp4"
+          data-src-mobile="assets/video/hero_couture_mobile.mp4"
+        ></video>
       </div>
       <div class="hero-veil" aria-hidden="true"></div>
 
@@ -139,8 +152,8 @@
 
         <div class="lookbook-grid">
           <article class="lookbook-plate">
-            <div class="lookbook-photo">
-              <img src="assets/img/lookbook_whitegold_coat.jpg" alt="羊绒风衣与精裁外套成衣辅料搭配展示">
+            <div class="lookbook-photo img-shell">
+              <img class="lazy-img" src="assets/opt/card/img__lookbook_whitegold_coat.webp" alt="羊绒风衣与精裁外套成衣辅料搭配展示" loading="lazy" decoding="async">
             </div>
             <div class="lookbook-body">
               <div>
@@ -170,8 +183,8 @@
           </article>
 
           <article class="lookbook-plate">
-            <div class="lookbook-photo">
-              <img src="assets/img/lookbook_whitegold_shell.jpg" alt="机能派克外套辅料搭配展示">
+            <div class="lookbook-photo img-shell">
+              <img class="lazy-img" src="assets/opt/card/img__lookbook_whitegold_shell.webp" alt="机能派克外套辅料搭配展示" loading="lazy" decoding="async">
             </div>
             <div class="lookbook-body">
               <div>
@@ -202,10 +215,22 @@
         </div>
 
         <div class="atelier-film-card fluid-card">
-          <div class="atelier-video-wrap">
-            <video autoplay muted loop playsinline preload="metadata" poster="assets/img/xiuhua_detail_v2.jpg">
-              <source src="assets/video/atelier_craft_film.mp4" type="video/mp4">
-            </video>
+          <div class="atelier-video-wrap img-shell">
+            <img class="video-poster-bg lazy-img" src="assets/opt/card/img__xiuhua_detail_v2.webp" alt="3D 立体绣花微距工艺封面" loading="lazy" decoding="async">
+            <video
+              id="atelier-video"
+              class="ambient-video"
+              autoplay
+              muted
+              loop
+              playsinline
+              webkit-playsinline="true"
+              x5-playsinline="true"
+              x5-video-player-type="h5"
+              preload="none"
+              data-src-desktop="assets/video/atelier_craft_film.mp4"
+              data-src-mobile="assets/video/atelier_craft_mobile.mp4"
+            ></video>
           </div>
           <div class="atelier-film-copy">
             <h3 data-i18n="atelierTitle">微距工艺展示 · 每一处细节都经得起放大</h3>
@@ -238,11 +263,11 @@
 
         <div class="cat-spotlight" id="cat-spotlight">
           <div class="spotlight-media">
-            <div class="spot-main">
-              <img id="spot-main-img" src="assets/img/maitou.jpg" alt="唛头与吊牌主图">
+            <div class="spot-main img-shell">
+              <img class="lazy-img" id="spot-main-img" src="assets/opt/card/img__maitou.webp" alt="唛头与吊牌主图" loading="lazy" decoding="async">
             </div>
-            <div class="spot-detail">
-              <img id="spot-detail-img" src="assets/img/maitou_detail.jpg" alt="唛头与吊牌微距细节">
+            <div class="spot-detail img-shell">
+              <img class="lazy-img" id="spot-detail-img" src="assets/opt/card/img__maitou_detail.webp" alt="唛头与吊牌微距细节" loading="lazy" decoding="async">
               <div class="spot-caption" id="spot-detail-cap">高密织唛纹理与哑光卡纸吊牌细节</div>
             </div>
           </div>
@@ -450,16 +475,16 @@
           </div>
 
           <div class="about-gallery">
-            <figure class="wide">
-              <img src="assets/img/craft_atelier_whitegold.jpg" alt="BUNKEY 辅料配色与打样研发工作台">
+            <figure class="wide img-shell">
+              <img class="lazy-img" src="assets/opt/card/img__craft_atelier_whitegold.webp" alt="BUNKEY 辅料配色与打样研发工作台" loading="lazy" decoding="async">
               <figcaption data-i18n="galCap1">研发打样台 · 织唛色卡、丝光绣线与全系五金统筹配色打样</figcaption>
             </figure>
-            <figure>
-              <img src="assets/img/shanghai_office_pro.jpg" alt="上海万科七宝国际 9 幢办公楼外景">
+            <figure class="img-shell">
+              <img class="lazy-img" src="assets/opt/card/img__shanghai_office_pro.webp" alt="上海万科七宝国际 9 幢办公楼外景" loading="lazy" decoding="async">
               <figcaption data-i18n="galCap2">上海办公中心 · 万科七宝国际 9 幢</figcaption>
             </figure>
-            <figure>
-              <img src="assets/img/bunkey_showroom_pro.jpg" alt="BUNKEY 上海邦旗服饰有限公司 511 室展厅门牌">
+            <figure class="img-shell">
+              <img class="lazy-img" src="assets/opt/card/img__bunkey_showroom_pro.webp" alt="BUNKEY 上海邦旗服饰有限公司 511 室展厅门牌" loading="lazy" decoding="async">
               <figcaption data-i18n="galCap3">BUNKEY 展厅与客户接洽处 · 511 室</figcaption>
             </figure>
           </div>
@@ -506,7 +531,7 @@
 
         <div class="footer-qr-panel">
           <div class="qr-frame">
-            <img src="assets/img/wechat_qr.png" alt="施红微信二维码">
+            <img src="assets/img/wechat_qr.png" alt="施红微信二维码" loading="lazy" decoding="async">
           </div>
           <strong data-i18n="qrTitle">微信扫码 · 直连业务负责人施红</strong>
           <span data-i18n="qrSub">发送样衣图、矢量稿或样卡编号，快速核价打样</span>
@@ -535,8 +560,9 @@
 
       <div class="studio-grid">
         <div class="studio-viewer">
-          <div class="studio-main-img">
-            <img id="studio-active-img" src="assets/samples/sb01_cover.jpg" alt="样卡高清大图预览">
+          <div class="studio-main-img img-shell" id="studio-swipe-area">
+            <img id="studio-active-img" src="assets/opt/hd/samples__sb01_cover.webp" alt="样卡高清大图预览" decoding="async">
+            <span class="swipe-hint" data-i18n="swipeHint">左右滑动切换视角</span>
           </div>
           <div class="studio-thumbs" id="studio-thumbs" role="tablist" aria-label="切换样卡视角"></div>
         </div>
@@ -569,9 +595,16 @@
         </button>
       </div>
       <div class="film-modal-video">
-        <video id="theater-video" controls playsinline preload="metadata" poster="assets/img/barudan_wide.jpg">
-          <source src="assets/video/barudan_hero.mp4" type="video/mp4">
-        </video>
+        <video
+          id="theater-video"
+          controls
+          playsinline
+          webkit-playsinline="true"
+          x5-playsinline="true"
+          preload="none"
+          poster="assets/opt/card/img__barudan_wide.webp"
+          data-src="assets/video/barudan_hero.mp4"
+        ></video>
       </div>
     </div>
   </div>
@@ -618,7 +651,7 @@
         </div>
 
         <div class="drawer-qr-mini">
-          <img src="assets/img/wechat_qr.png" alt="施红微信二维码">
+          <img src="assets/img/wechat_qr.png" alt="施红微信二维码" loading="lazy" decoding="async">
           <div>
             <strong style="display:block; font-size:0.88rem;" data-i18n="drawerQrTitle">复制清单后，微信扫码直发施红</strong>
             <span style="font-size:0.78rem; color:var(--muted);" data-i18n="drawerQrSub">电话 139 1740 7775 · 邮箱 shihong2315@sina.com</span>
