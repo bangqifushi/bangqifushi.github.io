@@ -88,7 +88,8 @@ button, input, select, textarea { font: inherit; color: inherit; touch-action: m
   height: 100%;
   object-fit: cover;
   opacity: 0;
-  transition: opacity 0.65s ease;
+  filter: contrast(1.03) saturate(1.03);
+  transition: opacity 0.5s ease;
 }
 .ambient-video.is-playing { opacity: 1; }
 .video-poster-bg {
@@ -290,14 +291,14 @@ button, input, select, textarea { font: inherit; color: inherit; touch-action: m
   object-position: center center;
 }
 
-/* Soft luminous pearl-ivory directional veil keeping text crisp while film gleams on the right */
+/* Surgical left-edge text scrim only — keeps right side of 1080p film 100% crystal clear */
 .hero-veil {
   position: absolute;
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(96deg, rgba(255, 255, 255, 0.92) 0%, rgba(250, 248, 244, 0.78) 42%, rgba(250, 248, 244, 0.24) 74%, rgba(250, 248, 244, 0.08) 100%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.56) 0%, rgba(255, 255, 255, 0) 24%, rgba(255, 255, 255, 0) 76%, rgba(250, 248, 244, 0.94) 100%);
+    linear-gradient(94deg, rgba(252, 250, 246, 0.90) 0%, rgba(252, 250, 246, 0.72) 34%, rgba(252, 250, 246, 0.16) 52%, rgba(252, 250, 246, 0) 64%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0) 16%, rgba(255, 255, 255, 0) 86%, rgba(250, 248, 244, 0.88) 100%);
   pointer-events: none;
 }
 

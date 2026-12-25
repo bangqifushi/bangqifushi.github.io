@@ -1,6 +1,6 @@
 // BUNKEY Service Worker — 移动端弱网加速与离线缓存引擎
-const CACHE_NAME = 'bunkey-static-v7';
-const IMG_CACHE = 'bunkey-media-v7';
+const CACHE_NAME = 'bunkey-static-v8';
+const IMG_CACHE = 'bunkey-media-v8';
 
 const APP_SHELL = [
   './',
@@ -10,7 +10,7 @@ const APP_SHELL = [
   './app.js',
   './assets/img/bunkey_logo_transparent.png',
   './assets/img/wechat_qr.png',
-  './assets/opt/card/img__hero_whitegold.webp',
+  './assets/opt/hd/img__hero_whitegold.webp',
 ];
 
 self.addEventListener('install', (event) => {

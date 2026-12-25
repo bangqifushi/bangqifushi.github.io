@@ -3,7 +3,7 @@
   const DATA = window.BUNKEY_DATA;
   if (!DATA) return;
 
-  const isMobileViewport = () => window.innerWidth <= 900;
+  const isMobileViewport = () => window.innerWidth <= 768;
   const isSlowConnection = () => {
     const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
     if (!conn) return false;
@@ -407,11 +407,12 @@
     showToast._timer = setTimeout(() => el.classList.remove('show'), 2600);
   }
 
-  /* ================= ADAPTIVE VIDEO ENGINE (WECHAT + MOBILE + VIEWPORT PAUSE) ================= */
+  /* ================= ADAPTIVE VIDEO ENGINE (DESKTOP 1080P FIRST + MOBILE 720P + WECHAT) ================= */
   function attachAdaptiveVideo(videoEl) {
     if (!videoEl || videoEl.dataset.attached === '1') return;
     videoEl.dataset.attached = '1';
-    const useMobile = isMobileViewport() || isSlowConnection();
+    // Desktop ALWAYS plays full crisp 1080p master; only narrow phones use 720p mobile stream
+    const useMobile = isMobileViewport();
     const src = useMobile ? videoEl.dataset.srcMobile : videoEl.dataset.srcDesktop;
     if (!src) return;
     videoEl.muted = true;
@@ -426,12 +427,13 @@
     const heroVideo = $('#hero-video');
     const atelierVideo = $('#atelier-video');
 
-    // Defer hero video slightly so above-the-fold WebP poster & first cards get immediate priority
-    const loadHero = () => attachAdaptiveVideo(heroVideo);
-    if ('requestIdleCallback' in window) {
-      requestIdleCallback(loadHero, { timeout: 900 });
+    // Desktop starts 1080p hero film immediately; mobile defers slightly behind poster
+    if (!isMobileViewport()) {
+      attachAdaptiveVideo(heroVideo);
+    } else if ('requestIdleCallback' in window) {
+      requestIdleCallback(() => attachAdaptiveVideo(heroVideo), { timeout: 600 });
     } else {
-      setTimeout(loadHero, 450);
+      setTimeout(() => attachAdaptiveVideo(heroVideo), 350);
     }
 
     // Viewport-aware pause/resume + lazy attach for Atelier video (saves phone battery & bandwidth)
@@ -748,7 +750,7 @@
         return `
         <article class="sample-card">
           <button type="button" class="sample-thumb img-shell" data-open-sample="${item.id}" data-angle="0" aria-label="${title}">
-            <img class="lazy-img" src="${imgTier(item.cover, 'card')}" data-fallback="${item.cover}" alt="${title}" loading="lazy" decoding="async">
+            <img class="lazy-img" src="${imgTier(item.cover, isMobileViewport() ? 'card' : 'hd')}" data-fallback="${item.cover}" alt="${title}" loading="lazy" decoding="async">
             <div class="sample-top-pills">
               <span class="pill-code tabular">${item.id}</span>
               <span class="pill-views tabular">${item.gallery.length}${t('viewsUnit')}</span>
