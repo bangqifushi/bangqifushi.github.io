@@ -1,6 +1,6 @@
-// BUNKEY Service Worker v13 — 范围2全量交互升级（3D翻转/弧形轮播/物理挂件/速查清单/流水线/微音效）
-const CACHE_NAME = 'bunkey-static-v13';
-const IMG_CACHE = 'bunkey-media-v13';
+// BUNKEY Service Worker v14 — 首屏中文三行舒展排版 & 「世界级」主标题升级
+const CACHE_NAME = 'bunkey-static-v14';
+const IMG_CACHE = 'bunkey-media-v14';
 
 const APP_SHELL = [
   './',

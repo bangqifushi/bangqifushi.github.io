@@ -334,8 +334,8 @@ button, input, select, textarea { font: inherit; color: inherit; touch-action: m
 .hero-scrim {
   position: absolute; inset: 0; z-index: 2; pointer-events: none;
   background:
-    linear-gradient(96deg, rgba(14, 16, 20, 0.88) 0%, rgba(14, 16, 20, 0.62) 42%, rgba(14, 16, 20, 0.14) 72%, rgba(14, 16, 20, 0.08) 100%),
-    linear-gradient(180deg, rgba(14, 16, 20, 0.34) 0%, rgba(14, 16, 20, 0) 30%, rgba(14, 16, 20, 0.72) 100%);
+    linear-gradient(96deg, rgba(14, 16, 20, 0.92) 0%, rgba(14, 16, 20, 0.72) 44%, rgba(14, 16, 20, 0.18) 72%, rgba(14, 16, 20, 0.08) 100%),
+    linear-gradient(180deg, rgba(14, 16, 20, 0.36) 0%, rgba(14, 16, 20, 0) 28%, rgba(14, 16, 20, 0.76) 100%);
 }
 .hero-scrim::after {
   content: "";
@@ -351,22 +351,48 @@ button, input, select, textarea { font: inherit; color: inherit; touch-action: m
   will-change: transform, opacity;
 }
 
-.hero-copy { max-width: 780px; }
+.hero-copy { max-width: 720px; }
 
 .hero-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2.25rem, 5.2vw, 4.4rem);
+  font-size: clamp(2.35rem, 5vw, 4.35rem);
   font-weight: 800;
-  line-height: 1.12;
-  letter-spacing: -0.03em;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
   color: #FFFFFF;
+}
+
+/* Tailored airy Chinese editorial typography (prevents cramped square glyph crowding) */
+html[lang="zh-CN"] .hero-title {
+  font-family: "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans SC", "Microsoft YaHei UI", sans-serif;
+  font-size: clamp(2.3rem, 4.6vw, 4.05rem);
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: 0.025em;
+}
+html[lang="zh-CN"] .hero-lead {
+  max-width: 34em;
+  font-size: 0.98rem;
+  line-height: 1.92;
+  letter-spacing: 0.015em;
+}
+html[lang="zh-CN"] .hero-stat strong {
+  font-family: "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Microsoft YaHei UI", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+html[lang="zh-CN"] .section-title {
+  font-family: "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans SC", "Microsoft YaHei UI", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.01em;
 }
 
 .hero-title .accent-line {
   display: inline-block;
   overflow: hidden;
   vertical-align: bottom;
+  padding-bottom: 0.06em;
 }
 .accent-inner {
   display: inline-block;
@@ -380,15 +406,15 @@ button, input, select, textarea { font: inherit; color: inherit; touch-action: m
 }
 
 .hero-lead {
-  margin: 22px 0 0;
-  max-width: 58ch;
-  font-size: 1.02rem;
-  line-height: 1.78;
+  margin: 26px 0 0;
+  max-width: 54ch;
+  font-size: 1rem;
+  line-height: 1.82;
   color: #D8DDE6;
 }
 
 .hero-actions {
-  margin-top: 30px;
+  margin-top: 34px;
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
@@ -396,11 +422,11 @@ button, input, select, textarea { font: inherit; color: inherit; touch-action: m
 }
 
 .hero-meta-row {
-  margin-top: 34px;
+  margin-top: 40px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  justify-content: flex-start;
+  gap: 24px 56px;
   flex-wrap: wrap;
 }
 

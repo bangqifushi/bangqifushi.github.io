@@ -55,8 +55,9 @@
       btnInquiry: '询盘打样',
       btnInquiryPicked: '已选 {n} 项 · 询盘',
       heroTitleHtml:
-        '<span class="accent-line"><span class="accent-inner">把一枚织唛与绣花，</span></span><br>' +
-        '<span class="accent-line"><span class="accent-inner" style="animation-delay:0.1s">做到<span class="accent-blue">潮牌级</span>。</span></span>',
+        '<span class="accent-line"><span class="accent-inner">一枚织唛</span></span><br>' +
+        '<span class="accent-line"><span class="accent-inner" style="animation-delay:0.08s">与精密绣花</span></span><br>' +
+        '<span class="accent-line"><span class="accent-inner" style="animation-delay:0.16s">做到<span class="accent-blue">世界级</span>。</span></span>',
       heroLead: '上海邦旗服饰（BUNKEY）始于 2006 年，核心生产力聚焦「织唛牌 / 织章」与「绣花标 / 裁片直绣」两大拳头板块，深度服务潮牌、青年服饰与正版 IP 联名；拉头、绳扣、织带、胶章皮牌与金属四合扣同步配套配齐。',
       heroCta1: '直看织唛 & 绣花核心',
       heroCta2: '配套辅料电子样卡库',
@@ -258,8 +259,9 @@
       btnInquiry: 'Inquire',
       btnInquiryPicked: '{n} Selected · RFQ',
       heroTitleHtml:
-        '<span class="accent-line"><span class="accent-inner">Woven Labels &amp; Embroidery</span></span><br>' +
-        '<span class="accent-line"><span class="accent-inner" style="animation-delay:0.1s">Built for <span class="accent-blue">Streetwear</span>.</span></span>',
+        '<span class="accent-line"><span class="accent-inner">Woven Labels &amp;</span></span><br>' +
+        '<span class="accent-line"><span class="accent-inner" style="animation-delay:0.08s">Embroidery</span></span><br>' +
+        '<span class="accent-line"><span class="accent-inner" style="animation-delay:0.16s">Built to <span class="accent-blue">World-Class</span>.</span></span>',
       heroLead: 'Founded in Shanghai in 2006, BUNKEY focuses core production on high-density woven labels and multi-head embroidery for streetwear, youth labels, and licensed IP collabs—backed by turnkey cord locks, webbing, badges, and metal hardware.',
       heroCta1: 'Explore Labels & Embroidery',
       heroCta2: 'Supporting Trim Archive',
