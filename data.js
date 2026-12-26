@@ -270,7 +270,7 @@ window.BUNKEY_DATA = {
       cover: 'assets/samples/sb12_cover.jpg',
       gallery: [
         { img: 'assets/samples/sb12_cover.jpg', tabCn: '潮牌章标全景', tabEn: 'Badge Flat-Lay' },
-        { img: 'assets/samples/sb12_emb_grid.jpg', tabCn: '8 款绣章矩阵', tabEn: '8-Patch Matrix' },
+        { img: 'assets/samples/sb12_emb_grid.jpg', tabCn: '6 款潮流绣章', tabEn: '6-Patch Grid' },
         { img: 'assets/samples/sb12_emb_macro.jpg', tabCn: '3D 针脚微距', tabEn: '3D Stitch Macro' },
         { img: 'assets/samples/sb12_garment.jpg', tabCn: '夹克上身实景', tabEn: 'On Bomber' },
       ],

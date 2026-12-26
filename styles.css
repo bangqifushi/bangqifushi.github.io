@@ -1448,6 +1448,7 @@ section[id], footer[id] { scroll-margin-top: 76px; }
   background: var(--ink);
   box-shadow: 0 0 0 4px rgba(18, 20, 24, 0.09);
 }
+.kpi-dot.is-silver { background: #E4E8F0; box-shadow: 0 0 0 4px rgba(228, 232, 240, 0.18); }
 .kpi-dot.is-blue { background: #6AA7FF; box-shadow: 0 0 0 4px rgba(106, 167, 255, 0.22); }
 .kpi-dot.is-red { background: var(--red); box-shadow: 0 0 0 4px rgba(217, 35, 46, 0.18); }
 
