@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" role="img" aria-label="IVY HOUSE">
+  <g transform="translate(170,60)" text-anchor="middle">
+    <path d="M-26 -42 L-16 -26 L0 -46 L16 -26 L26 -42 L22 -18 L-22 -18 Z" fill="#B68B3C"/>
+    <rect x="-24" y="-14" width="48" height="3.2" fill="#B68B3C"/>
+    <text x="0" y="21" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="4.5" fill="#2B2118">IVY HOUSE</text>
+    <rect x="-78" y="31" width="156" height="1.6" fill="#A62B28"/>
+    <text x="0" y="47" font-family="'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="5.5" fill="#A62B28">SINCE 1986</text>
+  </g>
+</svg>
