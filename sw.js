@@ -1,13 +1,13 @@
-// BUNKEY Service Worker v14 — 首屏中文三行舒展排版 & 「世界级」主标题升级
-const CACHE_NAME = 'bunkey-static-v14';
-const IMG_CACHE = 'bunkey-media-v14';
+// BUNKEY Service Worker v15 — HTML/CSS/JS 网络优先，杜绝线上显示旧版缓存
+const CACHE_NAME = 'bunkey-static-v15';
+const IMG_CACHE = 'bunkey-media-v15';
 
 const APP_SHELL = [
   './',
   './index.html',
-  './styles.css',
-  './data.js',
-  './app.js',
+  './styles.css?v=15',
+  './data.js?v=15',
+  './app.js?v=15',
   './assets/img/bunkey_logo_transparent.png',
   './assets/img/wechat_qr.png',
 ];
@@ -21,9 +21,8 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(keys.filter((k) => k !== CACHE_NAME && k !== IMG_CACHE).map((k) => caches.delete(k)))
-    )
+    ).then(() => self.clients.claim())
   );
-  self.clients.claim();
 });
 
 self.addEventListener('fetch', (event) => {
@@ -33,32 +32,31 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
   if (req.headers.has('range') || url.pathname.endsWith('.mp4')) return;
 
+  // Images: fast cached paint + silent background refresh so overwritten images never stay stale
   if (/\.(webp|jpg|jpeg|png|svg)$/i.test(url.pathname)) {
     event.respondWith(
       caches.open(IMG_CACHE).then((cache) =>
         cache.match(req).then((cached) => {
-          if (cached) return cached;
-          return fetch(req).then((resp) => {
+          const net = fetch(req).then((resp) => {
             if (resp && resp.status === 200) cache.put(req, resp.clone());
             return resp;
-          });
+          }).catch(() => cached);
+          return cached || net;
         })
       )
     );
     return;
   }
 
+  // HTML / CSS / JS: ALWAYS network-first so live deployments appear immediately on visit #1
   event.respondWith(
     caches.open(CACHE_NAME).then((cache) =>
-      cache.match(req).then((cached) => {
-        const net = fetch(req)
-          .then((resp) => {
-            if (resp && resp.status === 200) cache.put(req, resp.clone());
-            return resp;
-          })
-          .catch(() => cached);
-        return cached || net;
-      })
+      fetch(req, { cache: 'no-cache' })
+        .then((resp) => {
+          if (resp && resp.status === 200) cache.put(req, resp.clone());
+          return resp;
+        })
+        .catch(() => cache.match(req))
     )
   );
 });

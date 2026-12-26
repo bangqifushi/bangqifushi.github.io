@@ -29,10 +29,12 @@
     el.src = imgTier(rawPath, tier);
   }
 
-  // Register Service Worker for fast repeat mobile visits
+  // Register Service Worker & always check for latest release on load
   if ('serviceWorker' in navigator && /^https?:$/i.test(location.protocol)) {
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      navigator.serviceWorker.register('./sw.js?v=15', { updateViaCache: 'none' }).then((reg) => {
+        reg.update().catch(() => {});
+      }).catch(() => {});
     });
   }
 
