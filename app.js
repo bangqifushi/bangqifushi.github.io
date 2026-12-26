@@ -93,18 +93,37 @@
       wsDesc: '稳定支撑高密平绣、多色渐变人物大幅直绣与批次返单一致性',
       barudanWatchBtn: '观看车间作业实拍',
       anatTitle: '潮牌整衣 6 大核心部位拆解',
-      anatDesc: '向下滚动自动横移（手机端左右滑动），一次看懂一件年轻潮牌如何用织唛与绣花做出层次溢价，点击任意部位可直接加入询盘清单。',
-      anatScrollCue: '滚动横滑查看全部 6 部位 →',
+      anatDesc: '自动平滑循环横滚，一次看懂一件年轻潮牌如何用织唛与绣花做出层次溢价；悬停或轻触即可停下来查看详情并加入询盘清单。',
+      anatPause: '暂停滚动',
+      anatResume: '继续滚动',
       anatPickBtn: '加入此部位方案',
       anatPickedBtn: '已加入清单 ✓',
-      catTitle: '配套辅料电子样卡库',
-      catDesc: '除主打自产的织唛与绣花外，为品牌客户一站式配齐胶章皮牌、织带压条、拉头拉片、绳扣塑胶（294 款）、金属四合扣（含炫彩电镀）与纽扣调节扣。点击任意样卡多视角看样并报号询盘。',
+      catTitle: '电子样卡库 & 原厂电子档案',
+      catDesc: '主营织唛绣花成套方案领衔，完整开放 34 张合作方授权原厂电子档案板卡（SL-001SF–294SF 绳扣、四合扣、五金撞钉、纽扣与腰带扣）；悬停卡片缩略图即可即时切换多视角，点击板卡支持高清放大对号报样。',
       openShortlist: '查看已选清单',
-      fAll: '全部配套 (12)',
-      fLabel: '织唛·绣花·织带套装',
-      fCord: '绳扣与塑胶件 (294款+)',
-      fMetal: '四合扣与金属五金',
+      modeSuites: '精选潮牌套卡',
+      modeBoards: '原厂电子档案板卡',
+      coreBadge: '核心主打',
+      teaserTitle: '直翻 34 张合作方原厂电子档案实物板卡',
+      teaserDesc: '涵盖绳扣 SL-001SF–294SF 全 12 板、四合扣 4 板、五金撞钉 3 板、塑胶配件 2 板、天然纽扣 6 板与腰带/牛角扣 7 板，点击任意板卡即可高清缩放核对编号。',
+      teaserBtn: '打开全部 34 张原厂电子档案 →',
+      fAll: '全部套卡 (12)',
+      fLabel: '织唛·绣花·织带',
+      fCord: '绳扣塑胶 (294款+)',
+      fMetal: '四合扣与五金',
       fButton: '纽扣与风衣扣',
+      bfBAll: '全部板卡 (34)',
+      bfBCord: '绳扣 SL-001–294 (12)',
+      bfBSnap: '四合扣 (4)',
+      bfBMetal: '五金撞钉 (3)',
+      bfBPlastic: '塑胶配件 (2)',
+      bfBButton: '纽扣 (6)',
+      bfBBuckle: '腰带/牛角扣 (7)',
+      viewBoard: '放大看板卡',
+      addBoard: '选此板卡',
+      pickedBoard: '已选 ✓',
+      lbZoom: '放大 2×',
+      lbZoomReset: '还原 1×',
       searchPlaceholder: '搜编号或品类，如 SL-001、四合扣',
       viewsUnit: '个视角',
       viewDetails: '多视角看样',
@@ -161,12 +180,12 @@
       hl4v: '潮牌与街头服饰、青年潮流品牌、IP 联名及外贸成衣企业',
       hl5k: '环保与合规',
       hl5v: '支持环保材料与第三方检测（OEKO-TEX 等国际认证推进中）',
-      galCap1: '研发打样台 · 织唛色卡、丝光绣线与全系五金统筹配色打样',
+      galCap1: '研发打样台 · 潮牌织唛标、3D 绣花章与丝光绣线配色打样',
       galCap2: '上海办公中心 · 万科七宝国际 9 幢',
       galCap3: 'BUNKEY 展厅与客户接洽处 · 511 室',
       footerBrand: '上海邦旗服饰有限公司',
       fkContact: '业务负责人',
-      fvPerson: '施红（红姐）',
+      fvPerson: '施红',
       fkPhone: '手机 / 业务直线',
       fkEmail: '商务邮箱',
       fkWeb: '官方网站 / QQ',
@@ -251,18 +270,37 @@
       wsDesc: 'Built for dense satin stitch, multi-color gradient backs, and consistent repeat drops',
       barudanWatchBtn: 'Watch Workshop Clip',
       anatTitle: '6-Point Streetwear Garment Anatomy',
-      anatDesc: 'Scroll to glide horizontally (swipe on mobile) and see how woven labels & embroidery elevate every zone of a youth garment. Tap any card to shortlist.',
-      anatScrollCue: 'Scroll horizontally to explore all 6 zones →',
+      anatDesc: 'Glides smoothly in an endless loop so every placement stands out; hover or tap any card to pause and shortlist it.',
+      anatPause: 'Pause Loop',
+      anatResume: 'Resume Loop',
       anatPickBtn: 'Add to Brief',
       anatPickedBtn: 'Shortlisted ✓',
-      catTitle: 'Supporting Trim Archive',
-      catDesc: 'Beyond our core woven label & embroidery lines, we supply matching silicone/leather badges, webbing, pullers, 294 cord locks, 4-part snaps, and tailoring buttons from one source.',
+      catTitle: 'Sample Archive & 34 Real Factory Boards',
+      catDesc: 'Flagship streetwear woven & embroidery suites paired with all 34 authorized factory archive boards (SL-001SF–294SF cord locks, snaps, rivets, buttons & buckles). Hover thumbnails for instant angle previews.',
       openShortlist: 'Shortlist',
-      fAll: 'All (12)',
+      modeSuites: 'Streetwear Suites',
+      modeBoards: 'Real Factory Boards',
+      coreBadge: 'Core Pillar',
+      teaserTitle: 'Browse All 34 Real Partner Electronic Archive Boards',
+      teaserDesc: 'Includes 12 SL-001SF–294SF cord-lock boards, 4 snap boards, 3 rivet/hardware boards, 2 plastic cards, 6 button boards & 7 buckle/toggle boards—tap any sheet to zoom 2× and cite exact codes.',
+      teaserBtn: 'Open All 34 Factory Boards →',
+      fAll: 'All Suites (12)',
       fLabel: 'Labels, Emb & Webbing',
       fCord: 'Cord Locks (294+)',
-      fMetal: 'Metal Snaps & Rivets',
+      fMetal: 'Snaps & Hardware',
       fButton: 'Buttons & Buckles',
+      bfBAll: 'All Boards (34)',
+      bfBCord: 'Cord Locks (12)',
+      bfBSnap: 'Snaps (4)',
+      bfBMetal: 'Rivets & Metal (3)',
+      bfBPlastic: 'Plastic (2)',
+      bfBButton: 'Buttons (6)',
+      bfBBuckle: 'Buckles & Toggles (7)',
+      viewBoard: 'Zoom Board',
+      addBoard: 'Add Board',
+      pickedBoard: 'Added ✓',
+      lbZoom: 'Zoom 2×',
+      lbZoomReset: 'Fit 1×',
       searchPlaceholder: 'Search code or trim, e.g. SL-001, snap...',
       viewsUnit: ' Views',
       viewDetails: 'Inspect Angles',
@@ -319,12 +357,12 @@
       hl4v: 'Streetwear labels, youth apparel, licensed IP collabs & exporters',
       hl5k: 'Compliance',
       hl5v: 'Eco materials & 3rd-party testing supported (OEKO-TEX in progress)',
-      galCap1: 'Sampling Desk · Color matching across yarns, threads & hardware',
+      galCap1: 'Sampling Desk · Streetwear woven labels, 3D patches & embroidery threads',
       galCap2: 'Shanghai Office · Vanke Qibao International Bldg. 9',
       galCap3: 'BUNKEY Client Showroom · Room 511',
       footerBrand: 'Shanghai Bangqi Clothing Co., Ltd.',
       fkContact: 'Sales Director',
-      fvPerson: 'Shi Hong (Hong)',
+      fvPerson: 'Shi Hong',
       fkPhone: 'Direct Phone / WeChat',
       fkEmail: 'Email',
       fkWeb: 'Website / QQ',
@@ -358,6 +396,9 @@
   let lang = 'zh';
   let activeBrandCat = 'all';
   let activeFilter = 'all';
+  let activeCatMode = 'suites';
+  let activeBoardFilter = 'all';
+  let currentBoardIdx = 0;
   let searchQuery = '';
   let picked = new Map();
   let currentModalSample = null;
@@ -366,6 +407,7 @@
   let flashOn = false;
   let embDeckIdx = 0;
   let heroUserPaused = false;
+  let anatPaused = false;
   let frostCleared = false;
 
   const $ = (s, r = document) => r.querySelector(s);
@@ -715,13 +757,13 @@
     }
   }
 
-  /* ================= 6. HORIZONTAL SCROLL GARMENT ANATOMY (UI LAYOUTS) ================= */
+  /* ================= 6. AUTO-SCROLLING GARMENT ANATOMY MARQUEE ================= */
   function renderAnatomy() {
     const track = $('#anatomy-track');
-    track.innerHTML = DATA.anatomy
+    const buildCards = (dupSuffix) => DATA.anatomy
       .map((a) => {
         const isPicked = picked.has(a.id);
-        return `<article class="anat-card">
+        return `<article class="anat-card" data-dup="${dupSuffix}">
           <div class="anat-img img-shell">
             <img src="${imgTier(a.img, isMobileViewport() ? 'card' : 'hd')}" alt="${lang === 'zh' ? a.titleCn : a.titleEn}" loading="lazy" decoding="async">
             <span class="anat-zone">${lang === 'zh' ? a.zoneCn : a.zoneEn}</span>
@@ -738,6 +780,8 @@
         </article>`;
       })
       .join('');
+    // Duplicate seamlessly so the loop glides forever with zero jump
+    track.innerHTML = buildCards('a') + buildCards('b');
 
     $$('[data-pick-anat]', track).forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -756,34 +800,32 @@
   }
 
   function initHorizontalScrollAnatomy() {
-    const section = $('#anatomy');
-    const track = $('#anatomy-track');
-    const viewport = $('#anatomy-viewport');
-    const fill = $('#anat-progress');
-
-    const onScroll = () => {
-      if (!isDesktopTrack()) {
-        track.style.transform = '';
-        return;
-      }
-      const rect = section.getBoundingClientRect();
-      const scrollRange = Math.max(1, section.offsetHeight - window.innerHeight);
-      const progress = Math.max(0, Math.min(1, -rect.top / scrollRange));
-      const maxShift = Math.max(0, track.scrollWidth - viewport.clientWidth + 48);
-      track.style.transform = `translate3d(${-progress * maxShift}px, 0, 0)`;
-      fill.style.width = `${Math.max(16, progress * 100)}%`;
-    };
-    viewport.addEventListener('scroll', () => {
-      if (isDesktopTrack()) return;
-      const maxS = Math.max(1, viewport.scrollWidth - viewport.clientWidth);
-      fill.style.width = `${Math.max(16, (viewport.scrollLeft / maxS) * 100)}%`;
-    }, { passive: true });
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
-    onScroll();
+    const vp = $('#anatomy-viewport');
+    const pauseBtn = $('#anat-pause-btn');
+    if (pauseBtn) {
+      pauseBtn.addEventListener('click', () => {
+        anatPaused = !anatPaused;
+        vp.classList.toggle('is-paused', anatPaused);
+        pauseBtn.setAttribute('aria-pressed', String(anatPaused));
+        pauseBtn.textContent = anatPaused ? t('anatResume') : t('anatPause');
+      });
+    }
+    vp.addEventListener('touchstart', () => vp.classList.add('is-paused'), { passive: true });
+    vp.addEventListener('touchend', () => { if (!anatPaused) vp.classList.remove('is-paused'); }, { passive: true });
   }
 
-  /* ================= 7. SUPPORTING SAMPLE ARCHIVE & MODAL ================= */
+  /* ================= 7. SPOTLIGHT BENTO SAMPLE ARCHIVE + 34 REAL BOARDS ================= */
+  function bindCardSpotlight(container) {
+    if (!window.matchMedia('(hover: hover)').matches) return;
+    $$('.sample-card', container).forEach((card) => {
+      card.addEventListener('pointermove', (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--cx', `${((e.clientX - r.left) / r.width) * 100}%`);
+        card.style.setProperty('--cy', `${((e.clientY - r.top) / r.height) * 100}%`);
+      });
+    });
+  }
+
   function getFilteredSamples() {
     const q = searchQuery.trim().toLowerCase();
     return DATA.samples.filter((item) => {
@@ -805,21 +847,24 @@
     grid.innerHTML = items
       .map((item) => {
         const isPicked = picked.has(item.id);
+        const isFeat = Boolean(item.featured && activeFilter === 'all' && !searchQuery.trim());
         const title = lang === 'zh' ? item.titleCn : item.titleEn;
         const summary = lang === 'zh' ? item.summaryCn : item.summaryEn;
+        const firstTab = lang === 'zh' ? item.gallery[0].tabCn : item.gallery[0].tabEn;
         const mini = item.gallery
-          .slice(0, 4)
-          .map((g, idx) => `<button type="button" class="mini-angle-thumb" data-open-sample="${item.id}" data-angle="${idx}" title="${lang === 'zh' ? g.tabCn : g.tabEn}">
+          .slice(0, 5)
+          .map((g, idx) => `<button type="button" class="mini-angle-thumb ${idx === 0 ? 'is-previewing' : ''}" data-open-sample="${item.id}" data-angle="${idx}" data-preview-src="${imgTier(g.img, isMobileViewport() ? 'card' : 'hd')}" data-preview-label="${lang === 'zh' ? g.tabCn : g.tabEn}" title="${lang === 'zh' ? g.tabCn : g.tabEn}">
             <img src="${imgTier(g.img, 'thumb')}" alt="${lang === 'zh' ? g.tabCn : g.tabEn}" loading="lazy" decoding="async">
           </button>`)
           .join('');
-        return `<article class="sample-card">
-          <button type="button" class="sample-thumb img-shell" data-open-sample="${item.id}" data-angle="0" aria-label="${title}">
-            <img src="${imgTier(item.cover, isMobileViewport() ? 'card' : 'hd')}" alt="${title}" loading="lazy" decoding="async">
+        return `<article class="sample-card ${isFeat ? 'is-featured' : ''}" data-card-id="${item.id}">
+          <button type="button" class="sample-thumb img-shell ${isFeat ? 'dark-shell' : ''}" data-open-sample="${item.id}" data-angle="0" aria-label="${title}">
+            <img class="card-main-img" src="${imgTier(item.cover, isMobileViewport() ? 'card' : 'hd')}" alt="${title}" loading="lazy" decoding="async">
             <div class="sample-top-pills">
-              <span class="pill-code tabular">${item.id}</span>
+              <span class="pill-code tabular ${isFeat ? 'is-core' : ''}">${isFeat ? t('coreBadge') + ' · ' + item.id : item.id}</span>
               <span class="pill-views tabular">${item.gallery.length}${t('viewsUnit')}</span>
             </div>
+            <span class="sample-angle-caption">${firstTab}</span>
           </button>
           <div class="sample-mini-strip">${mini}</div>
           <div class="sample-body">
@@ -835,8 +880,116 @@
       })
       .join('');
 
+    bindCardSpotlight(grid);
+    // Live multi-angle hover preview right on the card!
+    $$('.mini-angle-thumb', grid).forEach((tb) => {
+      tb.addEventListener('pointerenter', () => {
+        if (isMobileViewport()) return;
+        const card = tb.closest('.sample-card');
+        const mainImg = $('.card-main-img', card);
+        const cap = $('.sample-angle-caption', card);
+        if (mainImg) mainImg.src = tb.dataset.previewSrc;
+        if (cap) cap.textContent = tb.dataset.previewLabel;
+        $$('.mini-angle-thumb', card).forEach((x) => x.classList.toggle('is-previewing', x === tb));
+      });
+    });
     $$('[data-open-sample]', grid).forEach((b) => b.addEventListener('click', () => openSampleModal(b.dataset.openSample, Number(b.dataset.angle || 0))));
     $$('[data-pick-id]', grid).forEach((b) => b.addEventListener('click', () => togglePickSample(b.dataset.pickId)));
+  }
+
+  function renderArchiveFan() {
+    const fan = $('#archive-fan');
+    if (!fan || !DATA.archiveBoards) return;
+    const picks = ['AR-601-01', 'AR-601-03', 'AR-601-08', 'AR-SNAP-01', 'AR-MTL-02'];
+    fan.innerHTML = picks
+      .map((id) => {
+        const b = DATA.archiveBoards.find((x) => x.id === id);
+        if (!b) return '';
+        return `<button type="button" class="fan-card" data-open-board="${b.id}" title="${b.code} ${lang === 'zh' ? b.titleCn : b.titleEn}">
+          <img src="${imgTier(b.img, 'card')}" alt="${b.code}" loading="lazy" decoding="async">
+        </button>`;
+      })
+      .join('');
+    $$('[data-open-board]', fan).forEach((btn) => btn.addEventListener('click', () => openBoardLightbox(btn.dataset.openBoard)));
+  }
+
+  function renderBoardsGrid() {
+    const grid = $('#boards-grid');
+    if (!grid || !DATA.archiveBoards) return;
+    const list = activeBoardFilter === 'all' ? DATA.archiveBoards : DATA.archiveBoards.filter((b) => b.cat === activeBoardFilter);
+    grid.innerHTML = list
+      .map((b) => {
+        const isPicked = picked.has(b.id);
+        return `<article class="board-card">
+          <button type="button" class="board-thumb" data-open-board="${b.id}" aria-label="${b.code} ${lang === 'zh' ? b.titleCn : b.titleEn}">
+            <img src="${imgTier(b.img, 'card')}" alt="${b.code}" loading="lazy" decoding="async">
+            <span class="board-badge tabular">${b.code}</span>
+          </button>
+          <div class="board-body">
+            <div class="board-title">${lang === 'zh' ? b.titleCn : b.titleEn}</div>
+            <div class="board-sub tabular">${lang === 'zh' ? b.subCn : b.subEn}</div>
+            <div class="board-actions">
+              <button type="button" class="btn btn-outline btn-sm" data-open-board="${b.id}">${t('viewBoard')}</button>
+              <button type="button" class="sample-pick-btn ${isPicked ? 'picked' : ''}" data-pick-board="${b.id}">${isPicked ? t('pickedBoard') : t('addBoard')}</button>
+            </div>
+          </div>
+        </article>`;
+      })
+      .join('');
+    $$('[data-open-board]', grid).forEach((btn) => btn.addEventListener('click', () => openBoardLightbox(btn.dataset.openBoard)));
+    $$('[data-pick-board]', grid).forEach((btn) => btn.addEventListener('click', () => togglePickBoard(btn.dataset.pickBoard)));
+  }
+
+  function togglePickBoard(id) {
+    const b = (DATA.archiveBoards || []).find((x) => x.id === id);
+    if (!b) return;
+    if (picked.has(id)) {
+      picked.delete(id);
+      showToast(`${t('toastRemoved')} (${b.code})`);
+    } else {
+      picked.set(id, `原厂板卡 ${b.code} ${lang === 'zh' ? b.titleCn : b.titleEn}`);
+      showToast(`${t('toastAdded')} (${b.code})`);
+    }
+    syncPickedUI();
+  }
+
+  function openBoardLightbox(id) {
+    const list = DATA.archiveBoards || [];
+    const idx = list.findIndex((b) => b.id === id);
+    if (idx < 0) return;
+    currentBoardIdx = idx;
+    renderBoardLightbox();
+    $('#board-lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function renderBoardLightbox() {
+    const list = DATA.archiveBoards || [];
+    const b = list[currentBoardIdx];
+    if (!b) return;
+    const stage = $('#lb-stage');
+    stage.classList.remove('is-zoomed');
+    $('#lb-zoom-btn').textContent = t('lbZoom');
+    $('#lb-code').textContent = `${b.code} · ${lang === 'zh' ? b.subCn : b.subEn}`;
+    $('#lb-title').textContent = lang === 'zh' ? b.titleCn : b.titleEn;
+    applyImgSrc($('#lb-img'), b.img, 'hd');
+    $('#lb-counter').textContent = `${currentBoardIdx + 1} / ${list.length}`;
+    $('#lb-pick-btn').textContent = picked.has(b.id) ? t('pickedBoard') : t('addBoard');
+  }
+
+  function closeBoardLightbox() {
+    $('#board-lightbox').classList.remove('open');
+    $('#lb-stage').classList.remove('is-zoomed');
+    document.body.style.overflow = '';
+  }
+
+  function setCatalogMode(mode) {
+    activeCatMode = mode;
+    $('#mode-suites-btn').setAttribute('aria-selected', String(mode === 'suites'));
+    $('#mode-boards-btn').setAttribute('aria-selected', String(mode === 'boards'));
+    $('#catalog-suites-pane').hidden = mode !== 'suites';
+    $('#catalog-boards-pane').hidden = mode !== 'boards';
+    if (mode === 'boards') renderBoardsGrid();
   }
 
   function openSampleModal(id, angleIdx = 0) {
@@ -932,7 +1085,10 @@
 
     renderAnatomy();
     renderCatalog();
+    renderArchiveFan();
+    if (activeCatMode === 'boards') renderBoardsGrid();
     if (currentModalSample && $('#sample-modal').classList.contains('open')) renderSampleModal();
+    if ($('#board-lightbox').classList.contains('open')) renderBoardLightbox();
   }
 
   function openDrawer() { syncPickedUI(); $('#drawer-overlay').classList.add('open'); document.body.style.overflow = 'hidden'; }
@@ -985,6 +1141,8 @@
     const expanded = $('#toggle-brand-view').getAttribute('aria-expanded') === 'true';
     $('#toggle-brand-view').textContent = expanded ? t('collapseBrands') : t('expandBrands');
     $('#hero-play-label').textContent = $('#hero-video').paused ? t('heroPlay') : t('heroPause');
+    const ap = $('#anat-pause-btn');
+    if (ap) ap.textContent = anatPaused ? t('anatResume') : t('anatPause');
 
     renderHeroMarquee();
     renderBrands();
@@ -1039,6 +1197,33 @@
     $('#close-film-modal').addEventListener('click', closeFilm);
     $('#film-modal').addEventListener('click', (e) => { if (e.target.id === 'film-modal') closeFilm(); });
 
+    // Catalog dual-mode & 34-board lightbox
+    $('#mode-suites-btn').addEventListener('click', () => setCatalogMode('suites'));
+    $('#mode-boards-btn').addEventListener('click', () => setCatalogMode('boards'));
+    $('#jump-boards-btn').addEventListener('click', () => {
+      setCatalogMode('boards');
+      $('#catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    $$('.filter-pill', $('#board-filter-pills')).forEach((b) => b.addEventListener('click', () => {
+      activeBoardFilter = b.dataset.bfilter;
+      $$('.filter-pill', $('#board-filter-pills')).forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.bfilter === activeBoardFilter)));
+      renderBoardsGrid();
+    }));
+    $('#close-lb-modal').addEventListener('click', closeBoardLightbox);
+    $('#board-lightbox').addEventListener('click', (e) => { if (e.target.id === 'board-lightbox') closeBoardLightbox(); });
+    const toggleZoom = () => {
+      const z = $('#lb-stage').classList.toggle('is-zoomed');
+      $('#lb-zoom-btn').textContent = z ? t('lbZoomReset') : t('lbZoom');
+    };
+    $('#lb-zoom-btn').addEventListener('click', toggleZoom);
+    $('#lb-stage').addEventListener('click', toggleZoom);
+    $('#lb-prev').addEventListener('click', () => { currentBoardIdx = (currentBoardIdx - 1 + DATA.archiveBoards.length) % DATA.archiveBoards.length; renderBoardLightbox(); });
+    $('#lb-next').addEventListener('click', () => { currentBoardIdx = (currentBoardIdx + 1) % DATA.archiveBoards.length; renderBoardLightbox(); });
+    $('#lb-pick-btn').addEventListener('click', () => {
+      const b = DATA.archiveBoards[currentBoardIdx];
+      if (b) togglePickBoard(b.id);
+    });
+
     // Sample Archive filters & modal
     $$('.filter-pill', $('#filter-pills')).forEach((b) => b.addEventListener('click', () => {
       activeFilter = b.dataset.filter;
@@ -1072,7 +1257,11 @@
     });
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') { closeSampleModal(); closeFilm(); closeDrawer(); }
+      if (e.key === 'Escape') { closeSampleModal(); closeBoardLightbox(); closeFilm(); closeDrawer(); }
+      if ($('#board-lightbox').classList.contains('open')) {
+        if (e.key === 'ArrowLeft') { currentBoardIdx = (currentBoardIdx - 1 + DATA.archiveBoards.length) % DATA.archiveBoards.length; renderBoardLightbox(); }
+        if (e.key === 'ArrowRight') { currentBoardIdx = (currentBoardIdx + 1) % DATA.archiveBoards.length; renderBoardLightbox(); }
+      }
     });
   }
 

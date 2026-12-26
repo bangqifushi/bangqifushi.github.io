@@ -254,38 +254,35 @@
       </div>
     </section>
 
-    <!-- ================= HORIZONTAL SCROLL GARMENT ANATOMY (UI LAYOUTS) ================= -->
-    <section class="anatomy-section anatomy-scroll-section" id="anatomy" data-theme="light" aria-label="潮牌整衣六大部位辅料拆解">
-      <div class="anatomy-sticky-box">
-        <div class="container">
-          <div class="section-head" style="margin-bottom:26px;">
-            <div>
-              <h2 class="section-title" data-i18n="anatTitle">潮牌整衣 6 大核心部位拆解</h2>
-              <p class="section-desc" data-i18n="anatDesc">
-                向下滚动自动横移（手机端左右滑动），一次看懂一件年轻潮牌如何用织唛与绣花做出层次溢价，点击任意部位可直接加入询盘清单。
-              </p>
-            </div>
-            <div class="anat-progress-wrap" style="min-width:160px;">
-              <span style="font-size:0.76rem; font-weight:700; color:var(--muted);" id="anat-label" data-i18n="anatScrollCue">滚动横滑查看全部 6 部位 →</span>
-              <div class="anat-progress-bar"><div class="anat-progress-fill" id="anat-progress"></div></div>
-            </div>
+    <!-- ================= AUTO-SCROLLING GARMENT ANATOMY (MARQUEE) ================= -->
+    <section class="section anatomy-section" id="anatomy" data-theme="light" aria-label="潮牌整衣六大部位辅料拆解">
+      <div class="container">
+        <div class="section-head" style="margin-bottom:28px;">
+          <div>
+            <h2 class="section-title" data-i18n="anatTitle">潮牌整衣 6 大核心部位拆解</h2>
+            <p class="section-desc" data-i18n="anatDesc">
+              自动平滑循环横滚，一次看懂一件年轻潮牌如何用织唛与绣花做出层次溢价；悬停或轻触即可停下来查看详情并加入询盘清单。
+            </p>
+          </div>
+          <div class="anat-ctrls">
+            <button type="button" class="btn btn-outline btn-sm" id="anat-pause-btn" aria-pressed="false" data-i18n="anatPause">暂停滚动</button>
           </div>
         </div>
+      </div>
 
-        <div class="anatomy-scroll-viewport" id="anatomy-viewport">
-          <div class="anatomy-track" id="anatomy-track"></div>
-        </div>
+      <div class="anatomy-marquee-wrap" id="anatomy-viewport">
+        <div class="anatomy-track" id="anatomy-track"></div>
       </div>
     </section>
 
-    <!-- ================= SUPPORTING AUXILIARY SAMPLE ARCHIVE ================= -->
-    <section class="section section-light" id="catalog" data-theme="light" aria-label="配套辅料电子样卡库">
+    <!-- ================= SUPPORTING AUXILIARY SAMPLE ARCHIVE + 34 REAL BOARDS ================= -->
+    <section class="section section-light" id="catalog" data-theme="light" aria-label="电子样卡库与原厂电子档案">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title" data-i18n="catTitle">配套辅料电子样卡库</h2>
+            <h2 class="section-title" data-i18n="catTitle">电子样卡库 &amp; 原厂电子档案</h2>
             <p class="section-desc" data-i18n="catDesc">
-              除主打自产的织唛与绣花外，为品牌客户一站式配齐胶章皮牌、织带压条、拉头拉片、绳扣塑胶（294 款）、金属四合扣（含炫彩电镀）与纽扣调节扣。点击任意样卡多视角看样并报号询盘。
+              主营织唛绣花成套方案领衔，完整开放 34 张合作方授权原厂电子档案板卡（SL-001SF–294SF 绳扣、四合扣、五金撞钉、纽扣与腰带扣）；悬停卡片缩略图即可即时切换多视角，点击板卡支持高清放大对号报样。
             </p>
           </div>
           <button type="button" class="btn btn-ink btn-sm" id="open-shortlist-btn">
@@ -294,22 +291,64 @@
           </button>
         </div>
 
-        <div class="catalog-toolbar">
-          <div class="filter-pills" id="filter-pills" role="group" aria-label="配套样卡筛选">
-            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true" data-i18n="fAll">全部配套 (12)</button>
-            <button type="button" class="filter-pill" data-filter="label" aria-pressed="false" data-i18n="fLabel">织唛·绣花·织带套装</button>
-            <button type="button" class="filter-pill" data-filter="cord" aria-pressed="false" data-i18n="fCord">绳扣与塑胶件 (294款+)</button>
-            <button type="button" class="filter-pill" data-filter="metal" aria-pressed="false" data-i18n="fMetal">四合扣与金属五金</button>
-            <button type="button" class="filter-pill" data-filter="button" aria-pressed="false" data-i18n="fButton">纽扣与风衣扣</button>
+        <!-- Dual-Mode Switcher: Curated Streetwear Suites vs 34 Real Archive Boards -->
+        <div class="catalog-mode-bar" role="tablist" aria-label="样卡库浏览模式">
+          <button type="button" class="mode-tab" role="tab" data-cat-mode="suites" aria-selected="true" id="mode-suites-btn">
+            <span data-i18n="modeSuites">精选潮牌套卡</span>
+            <em class="mode-count tabular">12</em>
+          </button>
+          <button type="button" class="mode-tab" role="tab" data-cat-mode="boards" aria-selected="false" id="mode-boards-btn">
+            <span data-i18n="modeBoards">原厂电子档案板卡</span>
+            <em class="mode-count tabular">34</em>
+          </button>
+        </div>
+
+        <!-- Mode A: Curated Suites -->
+        <div id="catalog-suites-pane">
+          <div class="catalog-toolbar">
+            <div class="filter-pills" id="filter-pills" role="group" aria-label="配套样卡筛选">
+              <button type="button" class="filter-pill" data-filter="all" aria-pressed="true" data-i18n="fAll">全部套卡 (12)</button>
+              <button type="button" class="filter-pill" data-filter="label" aria-pressed="false" data-i18n="fLabel">织唛·绣花·织带</button>
+              <button type="button" class="filter-pill" data-filter="cord" aria-pressed="false" data-i18n="fCord">绳扣塑胶 (294款+)</button>
+              <button type="button" class="filter-pill" data-filter="metal" aria-pressed="false" data-i18n="fMetal">四合扣与五金</button>
+              <button type="button" class="filter-pill" data-filter="button" aria-pressed="false" data-i18n="fButton">纽扣与风衣扣</button>
+            </div>
+
+            <div class="search-box">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="search" id="catalog-search" placeholder="搜编号或品类，如 SL-001、四合扣" aria-label="搜索样卡">
+            </div>
           </div>
 
-          <div class="search-box">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-            <input type="search" id="catalog-search" placeholder="搜编号或品类，如 SL-001、四合扣" aria-label="搜索样卡">
+          <div class="catalog-grid" id="catalog-grid"></div>
+
+          <!-- Tactile Real Electronic Archive Teaser Banner (Fan Stack) -->
+          <div class="archive-teaser" id="archive-teaser">
+            <div class="archive-teaser-copy">
+              <span class="teaser-eyebrow tabular">ARCHIVE · 34 BOARDS</span>
+              <h3 data-i18n="teaserTitle">直翻 34 张合作方原厂电子档案实物板卡</h3>
+              <p data-i18n="teaserDesc">涵盖绳扣 SL-001SF–294SF 全 12 板、四合扣 4 板、五金撞钉 3 板、塑胶配件 2 板、天然纽扣 6 板与腰带/牛角扣 7 板，点击任意板卡即可高清缩放核对编号。</p>
+              <button type="button" class="btn btn-white btn-sm" id="jump-boards-btn" data-i18n="teaserBtn">打开全部 34 张原厂电子档案 →</button>
+            </div>
+            <div class="archive-fan" id="archive-fan" aria-label="原厂电子档案板卡预览"></div>
           </div>
         </div>
 
-        <div class="catalog-grid" id="catalog-grid"></div>
+        <!-- Mode B: 34 Real Electronic Archive Boards -->
+        <div id="catalog-boards-pane" hidden>
+          <div class="catalog-toolbar">
+            <div class="filter-pills" id="board-filter-pills" role="group" aria-label="电子档案分类">
+              <button type="button" class="filter-pill" data-bfilter="all" aria-pressed="true" data-i18n="bfBAll">全部板卡 (34)</button>
+              <button type="button" class="filter-pill" data-bfilter="cord" aria-pressed="false" data-i18n="bfBCord">绳扣 SL-001–294 (12)</button>
+              <button type="button" class="filter-pill" data-bfilter="snap" aria-pressed="false" data-i18n="bfBSnap">四合扣 (4)</button>
+              <button type="button" class="filter-pill" data-bfilter="metal" aria-pressed="false" data-i18n="bfBMetal">五金撞钉 (3)</button>
+              <button type="button" class="filter-pill" data-bfilter="plastic" aria-pressed="false" data-i18n="bfBPlastic">塑胶配件 (2)</button>
+              <button type="button" class="filter-pill" data-bfilter="button" aria-pressed="false" data-i18n="bfBButton">纽扣 (6)</button>
+              <button type="button" class="filter-pill" data-bfilter="buckle" aria-pressed="false" data-i18n="bfBBuckle">腰带/牛角扣 (7)</button>
+            </div>
+          </div>
+          <div class="boards-grid" id="boards-grid"></div>
+        </div>
       </div>
     </section>
 
@@ -412,8 +451,8 @@
 
           <div class="about-gallery">
             <figure class="wide img-shell">
-              <img class="lazy-img" src="assets/img/craft_atelier_whitegold.jpg" alt="BUNKEY 上海辅料配色与打样工作台" loading="lazy" decoding="async">
-              <figcaption data-i18n="galCap1">研发打样台 · 织唛色卡、丝光绣线与全系五金统筹配色打样</figcaption>
+              <img class="lazy-img" src="assets/img/craft_atelier_street.jpg" alt="BUNKEY 上海潮牌织唛与绣花研发打样工作台" loading="lazy" decoding="async">
+              <figcaption data-i18n="galCap1">研发打样台 · 潮牌织唛标、3D 绣花章与丝光绣线配色打样</figcaption>
             </figure>
             <figure class="img-shell">
               <img class="lazy-img" src="assets/img/shanghai_office_pro.jpg" alt="上海万科七宝国际 9 幢办公楼外景" loading="lazy" decoding="async">
@@ -438,7 +477,7 @@
           <div class="footer-en">SHANGHAI BANGQI CLOTHING CO., LTD. · BUNKEY · WOVEN LABELS &amp; EMBROIDERY</div>
 
           <div class="footer-grid">
-            <div class="f-item"><span class="fk" data-i18n="fkContact">业务负责人</span><span class="fv" data-i18n="fvPerson">施红（红姐）</span></div>
+            <div class="f-item"><span class="fk" data-i18n="fkContact">业务负责人</span><span class="fv" data-i18n="fvPerson">施红</span></div>
             <div class="f-item"><span class="fk" data-i18n="fkPhone">手机 / 业务直线</span><a class="fv tabular" href="tel:+8613917407775">139 1740 7775</a></div>
             <div class="f-item"><span class="fk" data-i18n="fkEmail">商务邮箱</span><a class="fv" href="mailto:shihong2315@sina.com">shihong2315@sina.com</a></div>
             <div class="f-item"><span class="fk" data-i18n="fkWeb">官方网站 / QQ</span><span class="fv">bangqifushi.cn · QQ 326161899</span></div>
@@ -493,6 +532,35 @@
             <button type="button" class="btn btn-blue" id="studio-inquire-btn" data-i18n="studioInquireNow">携带此样卡立即询盘</button>
           </div>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= ELECTRONIC ARCHIVE BOARD LIGHTBOX (ZOOMABLE) ================= -->
+  <div class="overlay" id="board-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="studio-modal board-lb-modal">
+      <div class="studio-head">
+        <div>
+          <span id="lb-code">601-01 · SL-001SF – 032SF</span>
+          <h3 id="lb-title">单孔/双孔弹簧绳扣</h3>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button type="button" class="btn btn-outline btn-sm" id="lb-zoom-btn" data-i18n="lbZoom">放大 2×</button>
+          <button type="button" class="icon-close" id="close-lb-modal" aria-label="关闭板卡预览">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="board-lb-stage" id="lb-stage">
+        <img id="lb-img" src="assets/catalog/cord_01.jpg" alt="原厂电子档案板卡高清预览" decoding="async">
+      </div>
+      <div class="board-lb-foot">
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button type="button" class="deck-arrow lb-arrow" id="lb-prev" aria-label="上一张板卡">←</button>
+          <span class="tabular" id="lb-counter" style="font-size:0.82rem; font-weight:700; color:var(--muted);">1 / 34</span>
+          <button type="button" class="deck-arrow lb-arrow" id="lb-next" aria-label="下一张板卡">→</button>
+        </div>
+        <button type="button" class="btn btn-blue btn-sm" id="lb-pick-btn" data-i18n="addBoard">加入此板卡询盘</button>
       </div>
     </div>
   </div>
