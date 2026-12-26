@@ -166,20 +166,36 @@
       q3d: '未发售联名稿件与品牌模具专人建档，绝不对外售卖侵权现货',
       q4t: '支持小单快返与大货',
       q4d: '兼顾新锐主理人小批打样首发与成熟品牌批量返单',
-      aboutTitle: '二十年深耕，扎根上海的潮牌辅料源头',
+      aboutTitle: '二十年深耕，专注潮牌辅料源头',
       aboutLead: '从 2006 年创立至今，上海邦旗服饰有限公司（BUNKEY）始终相信「完美源于细节」，用稳定交付陪伴年轻品牌成长。',
-      aboutP1: '上海邦旗服饰有限公司以上海万科七宝国际为研发接洽中心，依托松江基地及专业织唛、绣花产线协同制造，把「高密织唛牌 / 织章」与「精密绣花标 / 裁片直绣」打磨成最核心的生产力。',
-      aboutP2: '围绕潮牌、街头与正版 IP 联名服饰的快节奏开发需求，我们还为长期合作方一站配齐胶章皮牌、领口压条织带、拉头拉片、绳扣塑胶及炫彩/常规四合扣，减少多头找厂带来的色差与沟通损耗。',
-      hl1k: '创立与积淀',
-      hl1v: '始于 2006 年 · 20 年专注服装辅料源头定制',
-      hl2k: '上海办公看样',
-      hl2v: '上海市新龙路 1333 弄万科七宝国际 9 幢 511 室（欢迎预约来访）',
-      hl3k: '制造基地',
+      aboutBookBtn: '预约上海七宝展厅看样 →',
+      kpi1Unit: '年',
+      kpi1Title: '2006 创立 · 源头积淀',
+      kpi1Sub: '专注潮牌与青年服饰辅料定制交付',
+      kpi2Big: '织唛 × 绣花',
+      kpi2Title: '两大核心主打生产力',
+      kpi2Sub: '高密提花织唛机台 + Barudan 多头绣花产线',
+      kpi3Big: '展厅 × 基地',
+      kpi3Title: '研发看样与制造协同',
+      kpi3Sub: '七宝国际 511 展厅对接 · 松江 A1 栋生产',
+      atTab1: '01 品牌基因',
+      atTab2: '02 潮牌配套',
+      atTab3: '03 合规保密',
+      at1Head: '把「织唛牌」与「绣花标」做到潮牌级锐度',
+      at1Body: '上海邦旗服饰有限公司以上海万科七宝国际为研发接洽中心，依托松江基地及专业织唛、绣花产线协同制造，把「高密织唛牌 / 织章」与「精密绣花标 / 裁片直绣」打磨成最核心的生产力。',
+      at2Head: '一站式同步配齐整衣辅料，告别多头找厂色差',
+      at2Body: '围绕潮牌、街头与正版 IP 联名服饰的快节奏开发需求，我们为合作方一站配齐胶章皮牌、领口压条织带、拉头拉片、294 款绳扣塑胶及炫彩/常规四合扣，同批次统筹配色大幅压缩打样周期。',
+      at3Head: '四级品控、环保合规与未发售联名严密保密',
+      at3Body: '支持目标市场环保与物理性能第三方检测（OEKO-TEX 等国际认证推进中）；对所有未发售 IP 联名稿件与品牌专属模具专人建档，严格承接正规授权定制，绝不对外售卖侵权现货。',
+      copyAddr: '复制地址',
+      toastAddrCopied: '地址已复制，可直接粘贴导航或发送同事',
+      hl2k: '上海办公与展厅看样',
+      hl2v: '上海市新龙路 1333 弄万科七宝国际 9 幢 511 室（靠中春路）',
+      hl3k: '松江制造基地',
       hl3v: '上海市松江区新松路 5 号 A1 栋 · 专业产线协同',
-      hl4k: '核心服务对象',
-      hl4v: '潮牌与街头服饰、青年潮流品牌、IP 联名及外贸成衣企业',
-      hl5k: '环保与合规',
-      hl5v: '支持环保材料与第三方检测（OEKO-TEX 等国际认证推进中）',
+      sc1Short: '打样台',
+      sc2Short: '办公中心',
+      sc3Short: '511 展厅',
       galCap1: '研发打样台 · 潮牌织唛标、3D 绣花章与丝光绣线配色打样',
       galCap2: '上海办公中心 · 万科七宝国际 9 幢',
       galCap3: 'BUNKEY 展厅与客户接洽处 · 511 室',
@@ -345,18 +361,34 @@
       q4d: 'Flexible for debut drops and reliable for repeat bulk replenishment',
       aboutTitle: '20 Years of Streetwear Trim Craft in Shanghai',
       aboutLead: 'Since 2006, BUNKEY has delivered on one promise: "Perfection Lies in Every Detail."',
-      aboutP1: 'Headquartered at Vanke Qibao International in Shanghai with our Songjiang base and dedicated looms, we focus core production on woven labels/patches and precision multi-head embroidery.',
-      aboutP2: 'To streamline fast-moving streetwear & IP collab drops, we also coordinate matching badges, neck tapes, zipper pullers, cord locks, and metal snaps under one roof.',
-      hl1k: 'Heritage',
-      hl1v: 'Est. 2006 · 20 years of garment trim customization',
+      aboutBookBtn: 'Book a Showroom Visit →',
+      kpi1Unit: ' Yrs',
+      kpi1Title: 'Est. 2006 · Direct Source',
+      kpi1Sub: 'Focused on streetwear & youth apparel trims',
+      kpi2Big: 'Labels × Emb',
+      kpi2Title: 'Dual Core Production',
+      kpi2Sub: 'HD damask looms + Barudan multi-head lines',
+      kpi3Big: 'Studio × Plant',
+      kpi3Title: 'Sampling & Manufacturing Sync',
+      kpi3Sub: 'Qibao Showroom 511 · Songjiang Bldg. A1',
+      atTab1: '01 DNA',
+      atTab2: '02 Full BOM',
+      atTab3: '03 Compliance',
+      at1Head: 'Streetwear-Grade Precision in Woven Labels & Embroidery',
+      at1Body: 'Headquartered at Vanke Qibao International in Shanghai with our Songjiang production base, BUNKEY sharpens core manufacturing around high-density woven labels/patches and multi-head embroidery.',
+      at2Head: 'One-Stop Trim Matching Without Multi-Vendor Drift',
+      at2Body: 'To match fast-moving streetwear & IP collab drops, we coordinate silicone/leather badges, herringbone neck tapes, pullers, 294 cord locks, and metal snaps under unified color matching.',
+      at3Head: '4-Stage QC, Eco Materials & Strict IP Confidentiality',
+      at3Body: 'Third-party lab testing supported on request (OEKO-TEX certification in progress). Unreleased IP collabs and brand molds are strictly archived—authorized custom runs only, zero stock resold.',
+      copyAddr: 'Copy',
+      toastAddrCopied: 'Address copied to clipboard',
       hl2k: 'Shanghai Showroom',
       hl2v: 'Room 511, Bldg. 9, Vanke Qibao International, Lane 1333 Xinlong Rd.',
-      hl3k: 'Production Base',
+      hl3k: 'Songjiang Production Base',
       hl3v: 'Bldg. A1, No. 5 Xinsong Rd., Songjiang District, Shanghai',
-      hl4k: 'Core Focus',
-      hl4v: 'Streetwear labels, youth apparel, licensed IP collabs & exporters',
-      hl5k: 'Compliance',
-      hl5v: 'Eco materials & 3rd-party testing supported (OEKO-TEX in progress)',
+      sc1Short: 'Atelier',
+      sc2Short: 'HQ',
+      sc3Short: 'Room 511',
       galCap1: 'Sampling Desk · Streetwear woven labels, 3D patches & embroidery threads',
       galCap2: 'Shanghai Office · Vanke Qibao International Bldg. 9',
       galCap3: 'BUNKEY Client Showroom · Room 511',
@@ -1125,6 +1157,174 @@
     });
   }
 
+  let activeAboutTab = 'story';
+  let activeAboutScene = 0;
+  let aboutCycleTimer = null;
+  let aboutHoverPaused = false;
+
+  const ABOUT_SCENES = [
+    { img: 'assets/img/craft_atelier_street.jpg', capKey: 'galCap1' },
+    { img: 'assets/img/shanghai_office_pro.jpg', capKey: 'galCap2' },
+    { img: 'assets/img/bunkey_showroom_pro.jpg', capKey: 'galCap3' },
+  ];
+
+  function renderAboutTab() {
+    const stage = $('#about-tab-stage');
+    if (!stage) return;
+    const map = {
+      story: {
+        h: t('at1Head'),
+        b: t('at1Body'),
+        tags: lang === 'zh' ? ['高密提花织唛', 'Barudan 多头绣花', '潮牌 & 青年服饰', '源头直连打样'] : ['HD Damask', 'Barudan Multi-Head', 'Streetwear & Youth', 'Direct Sampling'],
+      },
+      cap: {
+        h: t('at2Head'),
+        b: t('at2Body'),
+        tags: lang === 'zh' ? ['294+ 绳扣电子档案', '炫彩四合扣', '提花领口压条', '同槽配色无色差'] : ['294+ Cord Locks', 'Iridescent Snaps', 'Neck Tapes', 'Unified Color Match'],
+      },
+      comp: {
+        h: t('at3Head'),
+        b: t('at3Body'),
+        tags: lang === 'zh' ? ['四级品控全检', 'OEKO-TEX 推进中', '正版 IP 严密保密', '小单快返与大货'] : ['4-Stage QC', 'OEKO-TEX In Progress', 'Strict IP NDA', 'Drop-Agile MOQs'],
+      },
+    };
+    const item = map[activeAboutTab] || map.story;
+    $('#about-tab-heading').textContent = item.h;
+    $('#about-tab-body').textContent = item.b;
+    $('#about-tab-tags').innerHTML = item.tags.map((x) => `<span class="about-spec-chip">${x}</span>`).join('');
+    stage.style.animation = 'none';
+    void stage.offsetWidth;
+    stage.style.animation = '';
+  }
+
+  function setAboutScene(idx) {
+    activeAboutScene = ((idx % ABOUT_SCENES.length) + ABOUT_SCENES.length) % ABOUT_SCENES.length;
+    const sc = ABOUT_SCENES[activeAboutScene];
+    const img = $('#about-stage-img');
+    if (img) applyImgSrc(img, sc.img, isMobileViewport() ? 'card' : 'hd');
+    const hudIdx = $('#about-hud-idx');
+    if (hudIdx) hudIdx.textContent = `SCENE 0${activeAboutScene + 1} / 0${ABOUT_SCENES.length}`;
+    const hudCap = $('#about-hud-cap');
+    if (hudCap) hudCap.textContent = t(sc.capKey);
+    $$('.scene-thumb-btn', $('#about-scene-selectors')).forEach((b) => {
+      const active = Number(b.dataset.sceneIdx) === activeAboutScene;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-selected', String(active));
+    });
+    const bar = $('#about-stage-progress');
+    if (bar) {
+      bar.classList.remove('is-running');
+      void bar.offsetWidth;
+      if (!aboutHoverPaused) bar.classList.add('is-running');
+    }
+  }
+
+  function initAboutInteractive() {
+    const aboutSec = $('#about');
+    if (!aboutSec) return;
+
+    // Spotlight cursor tracking
+    if (window.matchMedia('(hover: hover)').matches) {
+      $$('.spotlight-box', aboutSec).forEach((box) => {
+        box.addEventListener('pointermove', (e) => {
+          const r = box.getBoundingClientRect();
+          box.style.setProperty('--sx', `${((e.clientX - r.left) / r.width) * 100}%`);
+          box.style.setProperty('--sy', `${((e.clientY - r.top) / r.height) * 100}%`);
+        });
+      });
+    }
+
+    // Stagger scroll-reveal + 20-year count-up
+    const staggers = $$('.about-stagger', aboutSec);
+    let counted = false;
+    const triggerCountUp = () => {
+      if (counted) return;
+      counted = true;
+      const numEl = $('#about-years-num');
+      if (!numEl) return;
+      const target = Number(numEl.dataset.target || 20);
+      const t0 = performance.now();
+      const step = (now) => {
+        const p = Math.min(1, (now - t0) / 850);
+        const eased = 1 - Math.pow(1 - p, 3);
+        numEl.textContent = String(Math.max(1, Math.round(target * eased)));
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((en) => {
+            if (en.isIntersecting) {
+              staggers.forEach((el, i) => {
+                el.style.transitionDelay = `${i * 85}ms`;
+                el.classList.add('is-visible');
+              });
+              triggerCountUp();
+              io.disconnect();
+            }
+          });
+        },
+        { threshold: 0.14 }
+      );
+      io.observe(aboutSec);
+    } else {
+      staggers.forEach((el) => el.classList.add('is-visible'));
+    }
+
+    // Story tabs
+    $$('.about-tab', $('#about-tabs')).forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeAboutTab = btn.dataset.aboutTab;
+        $$('.about-tab', $('#about-tabs')).forEach((x) => x.setAttribute('aria-selected', String(x === btn)));
+        renderAboutTab();
+      });
+    });
+
+    // Copy address buttons
+    $$('[data-copy-addr]', aboutSec).forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const addr = btn.dataset.copyAddr === 'office' ? DATA.brand.contact.officeCn : DATA.brand.contact.factoryCn;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(addr).then(() => showToast(t('toastAddrCopied')));
+        } else {
+          const ta = document.createElement('textarea'); ta.value = addr; document.body.appendChild(ta); ta.select();
+          document.execCommand('copy'); ta.remove(); showToast(t('toastAddrCopied'));
+        }
+      });
+    });
+
+    // Interactive 3-scene switcher + gentle auto-cycle
+    const stageCol = $('.about-stage-col', aboutSec);
+    const startCycle = () => {
+      clearInterval(aboutCycleTimer);
+      aboutCycleTimer = setInterval(() => {
+        if (!aboutHoverPaused) setAboutScene(activeAboutScene + 1);
+      }, 4800);
+    };
+    $$('.scene-thumb-btn', $('#about-scene-selectors')).forEach((btn) => {
+      const go = () => { setAboutScene(Number(btn.dataset.sceneIdx)); startCycle(); };
+      btn.addEventListener('click', go);
+      btn.addEventListener('pointerenter', () => { if (!isMobileViewport()) go(); });
+    });
+    if (stageCol) {
+      stageCol.addEventListener('pointerenter', () => {
+        aboutHoverPaused = true;
+        const bar = $('#about-stage-progress');
+        if (bar) bar.classList.remove('is-running');
+      });
+      stageCol.addEventListener('pointerleave', () => {
+        aboutHoverPaused = false;
+        setAboutScene(activeAboutScene);
+        startCycle();
+      });
+    }
+    setAboutScene(0);
+    startCycle();
+  }
+
   function applyLanguage(next) {
     lang = next;
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
@@ -1148,6 +1348,8 @@
     renderBrands();
     renderWovenStack();
     renderEmbDeck();
+    renderAboutTab();
+    setAboutScene(activeAboutScene);
     if (!frostCleared) paintFrostOverlay();
     syncPickedUI();
   }
@@ -1271,6 +1473,7 @@
   bindFluidGlow();
   bindModalSwipe();
   bindEvents();
+  initAboutInteractive();
   applyLanguage('zh');
   initHorizontalScrollAnatomy();
   initHeroVideo();

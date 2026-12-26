@@ -1,6 +1,6 @@
-// BUNKEY Service Worker v10 — 潮牌双核 & 电子档案板卡极速缓存
-const CACHE_NAME = 'bunkey-static-v10';
-const IMG_CACHE = 'bunkey-media-v10';
+// BUNKEY Service Worker v11 — 潮牌双核、互动关于板块 & 导演剪辑版首屏视频
+const CACHE_NAME = 'bunkey-static-v11';
+const IMG_CACHE = 'bunkey-media-v11';
 
 const APP_SHELL = [
   './',

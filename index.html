@@ -419,49 +419,115 @@
       </div>
     </section>
 
-    <!-- ================= ABOUT & DOCUMENTARY GALLERY ================= -->
-    <section class="section section-white" id="about" data-theme="light" aria-label="关于上海邦旗">
-      <div class="container">
-        <div class="section-head">
+    <!-- ================= ABOUT: STREETWEAR KINETIC BENTO & INTERACTIVE STUDIO STAGE ================= -->
+    <section class="section section-about-street" id="about" data-theme="light" aria-label="关于上海邦旗">
+      <div class="about-grid-bg" aria-hidden="true"></div>
+      <div class="container about-inner">
+        <div class="section-head about-stagger">
           <div>
-            <h2 class="section-title" data-i18n="aboutTitle">二十年深耕，扎根上海的潮牌辅料源头</h2>
+            <span class="about-spec-eyebrow tabular">BUNKEY STUDIO · EST. 2006 · SHANGHAI</span>
+            <h2 class="section-title" data-i18n="aboutTitle">二十年深耕，专注潮牌辅料源头</h2>
             <p class="section-desc" data-i18n="aboutLead">
               从 2006 年创立至今，上海邦旗服饰有限公司（BUNKEY）始终相信「完美源于细节」，用稳定交付陪伴年轻品牌成长。
             </p>
           </div>
+          <a href="#contact" class="btn btn-ink btn-sm" data-i18n="aboutBookBtn">预约上海七宝展厅看样 →</a>
         </div>
 
-        <div class="about-split">
-          <div class="about-copy">
-            <p data-i18n="aboutP1">
-              上海邦旗服饰有限公司以上海万科七宝国际为研发接洽中心，依托松江基地及专业织唛、绣花产线协同制造，把「高密织唛牌 / 织章」与「精密绣花标 / 裁片直绣」打磨成最核心的生产力。
-            </p>
-            <p data-i18n="aboutP2">
-              围绕潮牌、街头与正版 IP 联名服饰的快节奏开发需求，我们还为长期合作方一站配齐胶章皮牌、领口压条织带、拉头拉片、绳扣塑胶及炫彩/常规四合扣，减少多头找厂带来的色差与沟通损耗。
-            </p>
+        <!-- Kinetic 3-Card Bento KPI Strip -->
+        <div class="about-kpi-bento about-stagger" id="about-kpi-bento">
+          <div class="about-kpi-card spotlight-box">
+            <div class="kpi-top">
+              <span class="kpi-tag tabular">HERITAGE // 01</span>
+              <span class="kpi-dot"></span>
+            </div>
+            <div class="kpi-big tabular"><span id="about-years-num" data-target="20">20</span><em data-i18n="kpi1Unit">年</em></div>
+            <strong data-i18n="kpi1Title">2006 创立 · 源头积淀</strong>
+            <span data-i18n="kpi1Sub">专注潮牌与青年服饰辅料定制交付</span>
+          </div>
 
-            <div class="about-highlights">
-              <div class="hl-row"><strong data-i18n="hl1k">创立与积淀</strong><span data-i18n="hl1v">始于 2006 年 · 20 年专注服装辅料源头定制</span></div>
-              <div class="hl-row"><strong data-i18n="hl2k">上海办公看样</strong><span data-i18n="hl2v">上海市新龙路 1333 弄万科七宝国际 9 幢 511 室（欢迎预约来访）</span></div>
-              <div class="hl-row"><strong data-i18n="hl3k">制造基地</strong><span data-i18n="hl3v">上海市松江区新松路 5 号 A1 栋 · 专业产线协同</span></div>
-              <div class="hl-row"><strong data-i18n="hl4k">核心服务对象</strong><span data-i18n="hl4v">潮牌与街头服饰、青年潮流品牌、IP 联名及外贸成衣企业</span></div>
-              <div class="hl-row"><strong data-i18n="hl5k">环保与合规</strong><span data-i18n="hl5v">支持环保材料与第三方检测（OEKO-TEX 等国际认证推进中）</span></div>
+          <div class="about-kpi-card is-obsidian spotlight-box">
+            <div class="kpi-top">
+              <span class="kpi-tag tabular">DUAL CORE // 02</span>
+              <span class="kpi-dot is-blue"></span>
+            </div>
+            <div class="kpi-big" data-i18n="kpi2Big">织唛 × 绣花</div>
+            <strong data-i18n="kpi2Title">两大核心主打生产力</strong>
+            <span data-i18n="kpi2Sub">高密提花织唛机台 + Barudan 多头绣花产线</span>
+          </div>
+
+          <div class="about-kpi-card spotlight-box">
+            <div class="kpi-top">
+              <span class="kpi-tag tabular">NETWORK // 03</span>
+              <span class="kpi-dot is-red"></span>
+            </div>
+            <div class="kpi-big" data-i18n="kpi3Big">展厅 × 基地</div>
+            <strong data-i18n="kpi3Title">研发看样与制造协同</strong>
+            <span data-i18n="kpi3Sub">七宝国际 511 展厅对接 · 松江 A1 栋生产</span>
+          </div>
+        </div>
+
+        <!-- Interactive Split Stage: Left Tabbed Manifesto + Copyable Address Cards | Right Auto-Cycling 3-Scene Studio Stage -->
+        <div class="about-split-v2">
+          <div class="about-left-deck about-stagger">
+            <div class="about-story-card spotlight-box">
+              <div class="about-tabs" id="about-tabs" role="tablist" aria-label="关于邦旗核心维度">
+                <button type="button" class="about-tab" role="tab" data-about-tab="story" aria-selected="true" data-i18n="atTab1">01 品牌基因</button>
+                <button type="button" class="about-tab" role="tab" data-about-tab="cap" aria-selected="false" data-i18n="atTab2">02 潮牌配套</button>
+                <button type="button" class="about-tab" role="tab" data-about-tab="comp" aria-selected="false" data-i18n="atTab3">03 合规保密</button>
+              </div>
+              <div class="about-tab-stage" id="about-tab-stage">
+                <h3 id="about-tab-heading" data-i18n="at1Head">把「织唛牌」与「绣花标」做到潮牌级锐度</h3>
+                <p id="about-tab-body" data-i18n="at1Body">上海邦旗服饰有限公司以上海万科七宝国际为研发接洽中心，依托松江基地及专业织唛、绣花产线协同制造，把「高密织唛牌 / 织章」与「精密绣花标 / 裁片直绣」打磨成最核心的生产力。</p>
+                <div class="about-tag-row" id="about-tab-tags"></div>
+              </div>
+            </div>
+
+            <div class="about-loc-grid">
+              <div class="about-loc-card spotlight-box">
+                <div class="loc-head">
+                  <span class="loc-badge tabular">SHOWROOM · 511</span>
+                  <button type="button" class="loc-copy-btn" data-copy-addr="office" data-i18n="copyAddr">复制地址</button>
+                </div>
+                <strong data-i18n="hl2k">上海办公与展厅看样</strong>
+                <p data-i18n="hl2v">上海市新龙路 1333 弄万科七宝国际 9 幢 511 室（靠中春路）</p>
+              </div>
+
+              <div class="about-loc-card spotlight-box">
+                <div class="loc-head">
+                  <span class="loc-badge tabular">FACTORY · A1</span>
+                  <button type="button" class="loc-copy-btn" data-copy-addr="factory" data-i18n="copyAddr">复制地址</button>
+                </div>
+                <strong data-i18n="hl3k">松江制造基地</strong>
+                <p data-i18n="hl3v">上海市松江区新松路 5 号 A1 栋 · 专业产线协同</p>
+              </div>
             </div>
           </div>
 
-          <div class="about-gallery">
-            <figure class="wide img-shell">
-              <img class="lazy-img" src="assets/img/craft_atelier_street.jpg" alt="BUNKEY 上海潮牌织唛与绣花研发打样工作台" loading="lazy" decoding="async">
-              <figcaption data-i18n="galCap1">研发打样台 · 潮牌织唛标、3D 绣花章与丝光绣线配色打样</figcaption>
-            </figure>
-            <figure class="img-shell">
-              <img class="lazy-img" src="assets/img/shanghai_office_pro.jpg" alt="上海万科七宝国际 9 幢办公楼外景" loading="lazy" decoding="async">
-              <figcaption data-i18n="galCap2">上海办公中心 · 万科七宝国际 9 幢</figcaption>
-            </figure>
-            <figure class="img-shell">
-              <img class="lazy-img" src="assets/img/bunkey_showroom_pro.jpg" alt="BUNKEY 上海邦旗服饰有限公司 511 室展厅门牌" loading="lazy" decoding="async">
-              <figcaption data-i18n="galCap3">BUNKEY 展厅与客户接洽处 · 511 室</figcaption>
-            </figure>
+          <div class="about-stage-col about-stagger">
+            <div class="studio-stage-box img-shell dark-shell" id="about-studio-stage">
+              <img id="about-stage-img" src="assets/img/craft_atelier_street.jpg" alt="BUNKEY 研发打样台" decoding="async">
+              <div class="studio-stage-hud">
+                <span class="hud-index tabular" id="about-hud-idx">SCENE 01 / 03</span>
+                <p id="about-hud-cap" data-i18n="galCap1">研发打样台 · 潮牌织唛标、3D 绣花章与丝光绣线配色打样</p>
+              </div>
+              <div class="studio-progress-rail" aria-hidden="true"><div class="studio-progress-bar" id="about-stage-progress"></div></div>
+            </div>
+
+            <div class="studio-selector-row" id="about-scene-selectors" role="tablist" aria-label="切换企业实景">
+              <button type="button" class="scene-thumb-btn is-active" data-scene-idx="0" role="tab" aria-selected="true">
+                <img src="assets/img/craft_atelier_street.jpg" alt="研发打样台" loading="lazy" decoding="async">
+                <span><em class="tabular">01</em> <i data-i18n="sc1Short">打样台</i></span>
+              </button>
+              <button type="button" class="scene-thumb-btn" data-scene-idx="1" role="tab" aria-selected="false">
+                <img src="assets/img/shanghai_office_pro.jpg" alt="万科七宝国际 9 幢" loading="lazy" decoding="async">
+                <span><em class="tabular">02</em> <i data-i18n="sc2Short">办公中心</i></span>
+              </button>
+              <button type="button" class="scene-thumb-btn" data-scene-idx="2" role="tab" aria-selected="false">
+                <img src="assets/img/bunkey_showroom_pro.jpg" alt="BUNKEY 511 展厅" loading="lazy" decoding="async">
+                <span><em class="tabular">03</em> <i data-i18n="sc3Short">511 展厅</i></span>
+              </button>
+            </div>
           </div>
         </div>
       </div>
