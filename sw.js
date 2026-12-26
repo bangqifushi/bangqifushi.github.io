@@ -1,6 +1,6 @@
-// BUNKEY Service Worker v12 — 统一黑曜石指标卡 & 潮流高审美绣花章升级
-const CACHE_NAME = 'bunkey-static-v12';
-const IMG_CACHE = 'bunkey-media-v12';
+// BUNKEY Service Worker v13 — 范围2全量交互升级（3D翻转/弧形轮播/物理挂件/速查清单/流水线/微音效）
+const CACHE_NAME = 'bunkey-static-v13';
+const IMG_CACHE = 'bunkey-media-v13';
 
 const APP_SHELL = [
   './',

@@ -32,6 +32,12 @@
       </nav>
 
       <div class="island-actions">
+        <button type="button" class="sfx-toggle" id="sfx-toggle" aria-pressed="false" aria-label="开启交互微音效" title="交互微音效（默认静音）">
+          <svg class="sfx-off-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+          <svg class="sfx-on-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <span class="sfx-label">SFX</span>
+        </button>
+
         <div class="lang-switch" role="group" aria-label="语言切换">
           <button type="button" id="lang-zh" aria-pressed="true">中文</button>
           <button type="button" id="lang-en" aria-pressed="false">EN</button>
@@ -169,77 +175,128 @@
       </div>
     </section>
 
-    <!-- ================= CORE PILLAR 01: WOVEN LABELS (GLASS LOUPE + FLASH + STACKING CARDS) ================= -->
+    <!-- ================= CORE PILLAR 01: WOVEN LABELS (3D FLIP + WIPE + LOUPE + HOVER INDEX) ================= -->
     <section class="section section-obsidian" id="woven" data-theme="dark" aria-label="织唛牌与织章核心工艺">
       <div class="container">
         <div class="section-head">
           <div>
+            <span class="pillar-eyebrow tabular">CORE PILLAR 01 // WOVEN LAB</span>
             <h2 class="section-title" data-i18n="wovenTitle">主打核心一 · 织唛牌与织章中心</h2>
             <p class="section-desc" data-i18n="wovenDesc">
-              从领口暗花提花主唛、梯形斜角折边、外露大背标到分体双段旗标与反光丝织唛——把光标或手指移到大图上即可用玻璃放大镜逐根查验纱线密度。
+              精密材质检视台：右侧扫过工艺目录触发斜切转场，左侧支持 3D 正反翻转（查验背面锁底织线与热熔/魔术贴背衬）、2.4× 玻璃放大镜与闪光灯反光丝测试。
             </p>
           </div>
           <button type="button" class="btn btn-white btn-sm" id="inquire-woven-btn" data-i18n="wovenCta">咨询织唛牌定制打样</button>
         </div>
 
-        <div class="pillar-grid">
-          <div class="sticky-stage">
-            <div class="loupe-stage img-shell dark-shell" id="loupe-stage" aria-label="织唛微距光学放大镜检视区">
-              <img id="loupe-base-img" src="assets/street/woven_macro_damask.jpg" alt="高密提花织唛微距纹理" decoding="async">
-              <div class="flash-sweep" aria-hidden="true"></div>
-              <div class="loupe-lens" id="loupe-lens" aria-hidden="true"></div>
+        <div class="pillar-grid woven-lab-grid">
+          <div class="woven-stage-col">
+            <div class="flip-scene" id="woven-flip-scene">
+              <div class="flip-card" id="woven-flip-card">
+                <!-- FRONT: 2.4x Optical Glass Loupe + Diagonal Clip-Path Wipe + Flash Test -->
+                <div class="flip-face flip-front">
+                  <div class="loupe-stage img-shell dark-shell" id="loupe-stage" aria-label="织唛微距光学放大镜检视区">
+                    <img id="loupe-base-img" class="wipe-img" src="assets/street/woven_macro_damask.jpg" alt="高密提花织唛微距纹理" decoding="async">
+                    <img id="loupe-wipe-img" class="wipe-overlay-img" src="assets/street/woven_macro_damask.jpg" alt="" aria-hidden="true" decoding="async">
+                    <div class="flash-sweep" aria-hidden="true"></div>
+                    <div class="loupe-lens" id="loupe-lens" aria-hidden="true"></div>
+                    <span class="stage-side-badge tabular" id="woven-side-badge">FRONT · WV-01</span>
+                  </div>
+                </div>
+                <!-- BACK: Authentic Reverse Bobbin Weave & Backing Construction -->
+                <div class="flip-face flip-back">
+                  <div class="woven-back-stage img-shell dark-shell">
+                    <img src="assets/street/woven_back_construct.jpg" alt="高密织唛背面锁底织线与魔术贴热熔背衬" loading="lazy" decoding="async">
+                    <span class="stage-side-badge is-back tabular">BACK · CONSTRUCTION</span>
+                    <div class="back-spec-overlay">
+                      <strong data-i18n="backSpecTitle">背面锁底 &amp; 背衬结构</strong>
+                      <div class="back-spec-pills">
+                        <span data-i18n="bs1">细密锁底防松脱</span>
+                        <span data-i18n="bs2">热熔熨烫背胶</span>
+                        <span data-i18n="bs3">魔术贴公母贴</span>
+                        <span data-i18n="bs4">超声波软边不扎颈</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
 
             <div class="stage-toolbar">
-              <span class="stage-hint" id="loupe-hint" data-i18n="loupeHint">移动光标 / 手指按住拖动，开启 2.4× 玻璃放大镜看纱线</span>
-              <button type="button" class="flash-toggle" id="flash-toggle" aria-pressed="false">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                <span data-i18n="flashBtn">闪光灯看反光丝</span>
-              </button>
+              <span class="stage-hint" id="loupe-hint" data-i18n="loupeHint">移动光标 / 手指拖动开启 2.4× 放大镜看纱线</span>
+              <div class="woven-ctrl-group">
+                <button type="button" class="flash-toggle" id="woven-flip-btn" aria-pressed="false">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 2v6h-6"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 22v-6h6"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/></svg>
+                  <span data-i18n="flipBackBtn">翻转看背面</span>
+                </button>
+                <button type="button" class="flash-toggle" id="flash-toggle" aria-pressed="false">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                  <span data-i18n="flashBtn">闪光灯看反光丝</span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <div class="stack-list" id="woven-stack-list"></div>
+          <!-- Editorial #10 Hover Preview Index List -->
+          <div class="woven-index-list" id="woven-index-list" role="listbox" aria-label="织唛工艺索引目录"></div>
         </div>
+      </div>
+
+      <!-- Subtle cursor-following micro preview badge (desktop hover on index rows) -->
+      <div class="hover-peek-card" id="woven-hover-peek" aria-hidden="true">
+        <img id="woven-peek-img" src="assets/street/woven_macro_damask.jpg" alt="">
+        <span id="woven-peek-code" class="tabular">WV-01</span>
       </div>
     </section>
 
-    <!-- ================= CORE PILLAR 02: EMBROIDERY (FROST WIPE + CARD STACK) ================= -->
-    <section class="section section-charcoal" id="embroidery" data-theme="dark" aria-label="绣花标与裁片直绣核心工艺">
-      <div class="container">
-        <div class="section-head">
+    <!-- ================= CORE PILLAR 02: EMBROIDERY (3D CURVED CAROUSEL + PHYSICS HANGING CHARM) ================= -->
+    <section class="section section-charcoal section-emb-v10" id="embroidery" data-theme="dark" aria-label="绣花标与裁片直绣核心工艺">
+      <!-- Signature #9 Physics Drag Hanging Patch Charm (single playful streetwear centerpiece) -->
+      <div class="charm-anchor" id="charm-anchor" aria-label="可拖拽摇摆的织章挂件">
+        <div class="charm-mount" aria-hidden="true"></div>
+        <div class="charm-swing" id="charm-swing">
+          <div class="charm-cord" id="charm-cord" aria-hidden="true"></div>
+          <button type="button" class="charm-body" id="charm-body" title="按住拖曳甩动，体验物理惯性回摆">
+            <img src="assets/street/patch_hangtag_charm.png" alt="BUNKEY 潮牌立体织章挂件" draggable="false" loading="lazy" decoding="async">
+            <span class="charm-hint tabular" data-i18n="charmHint">DRAG 拽一拽</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="container emb-inner">
+        <div class="section-head emb-head">
           <div>
+            <span class="pillar-eyebrow is-red tabular">CORE PILLAR 02 // EMBROIDERY ARCHIVE</span>
             <h2 class="section-title" data-i18n="embTitle">主打核心二 · 绣花标与裁片直绣中心</h2>
             <p class="section-desc" data-i18n="embDesc">
-              覆盖多色渐变动漫人物满针直绣、3D 发泡立体绣、毛巾雪尼尔、锁链盘带、印绣结合与魔术贴可拆卸异形章。划过左侧雾面玻璃亲手拭开看针脚细节。
+              潮流绣章陈列馆：全彩立体原图无遮挡弧形排开——左右拖拽或点击两侧卡片即可转正放大查看细节；右上角织章挂件也支持直接抓拽甩动。
             </p>
           </div>
           <button type="button" class="btn btn-white btn-sm" id="inquire-emb-btn" data-i18n="embCta">咨询绣花章 / 直绣打版</button>
         </div>
 
-        <div class="pillar-grid">
-          <div class="sticky-stage">
-            <div class="frost-stage img-shell dark-shell" id="frost-stage" aria-label="雾面玻璃刮开查看绣花微距">
-              <img id="frost-base-img" src="assets/street/emb_macro_hero.jpg" alt="3D 多色渐变绣花微距针脚" decoding="async">
-              <canvas class="frost-canvas" id="frost-canvas"></canvas>
+        <!-- Full-Width #6 3D Curved Patch Carousel -->
+        <div class="carousel3d-stage" id="emb-carousel-stage" aria-label="绣花核心工艺 3D 弧形轮播">
+          <div class="carousel3d-track" id="emb-carousel-track"></div>
+        </div>
+
+        <!-- Active Patch Caption & Controls -->
+        <div class="carousel3d-meta" id="emb-carousel-meta">
+          <div class="c3d-copy">
+            <div class="c3d-title-row">
+              <span class="c3d-code tabular" id="c3d-code">EM-01</span>
+              <h3 id="c3d-title">高密平绣 &amp; 渐变人物直绣</h3>
             </div>
-            <div class="stage-toolbar">
-              <span class="stage-hint" data-i18n="frostHint">在雾面玻璃上滑动擦除，实时揭示底层立体针脚</span>
-              <div style="display:flex; gap:8px;">
-                <button type="button" class="flash-toggle" id="frost-clear-btn" data-i18n="frostClear">全部揭开</button>
-                <button type="button" class="flash-toggle" id="frost-reset-btn" data-i18n="frostReset">重新起雾</button>
-              </div>
-            </div>
+            <p id="c3d-desc"></p>
+            <div class="c3d-spec" id="c3d-spec"></div>
           </div>
 
-          <div class="deck-wrapper">
-            <div class="card-deck" id="emb-card-deck" aria-label="绣花核心工艺层叠卡"></div>
-            <div class="deck-controls">
+          <div class="c3d-actions">
+            <button type="button" class="btn btn-blue btn-sm" id="c3d-pick-btn" data-i18n="c3dPick">加入此绣花工艺打版</button>
+            <div class="c3d-nav">
+              <button type="button" class="deck-arrow" id="emb-prev" aria-label="上一张工艺卡">←</button>
               <div class="deck-pills" id="emb-deck-pills"></div>
-              <div class="deck-arrows">
-                <button type="button" class="deck-arrow" id="emb-prev" aria-label="上一张工艺卡">←</button>
-                <button type="button" class="deck-arrow" id="emb-next" aria-label="下一张工艺卡">→</button>
-              </div>
+              <button type="button" class="deck-arrow" id="emb-next" aria-label="下一张工艺卡">→</button>
             </div>
           </div>
         </div>
@@ -334,7 +391,7 @@
           </div>
         </div>
 
-        <!-- Mode B: 34 Real Electronic Archive Boards -->
+        <!-- Mode B: 34 Real Electronic Archive Boards (Grid OR Hover-Preview Lookup List) -->
         <div id="catalog-boards-pane" hidden>
           <div class="catalog-toolbar">
             <div class="filter-pills" id="board-filter-pills" role="group" aria-label="电子档案分类">
@@ -346,8 +403,31 @@
               <button type="button" class="filter-pill" data-bfilter="button" aria-pressed="false" data-i18n="bfBButton">纽扣 (6)</button>
               <button type="button" class="filter-pill" data-bfilter="buckle" aria-pressed="false" data-i18n="bfBBuckle">腰带/牛角扣 (7)</button>
             </div>
+            <div class="board-view-switch" role="group" aria-label="板卡视图切换">
+              <button type="button" class="bview-btn" data-bview="grid" aria-pressed="true" data-i18n="bvGrid">网格视图</button>
+              <button type="button" class="bview-btn" data-bview="list" aria-pressed="false" data-i18n="bvList">清单速查</button>
+            </div>
           </div>
           <div class="boards-grid" id="boards-grid"></div>
+          <div class="boards-list-layout" id="boards-list-layout" hidden>
+            <div class="boards-index-col" id="boards-index-col"></div>
+            <aside class="boards-preview-col" id="boards-preview-col" aria-label="原厂板卡即时预览">
+              <div class="bp-frame">
+                <span class="board-badge tabular" id="bp-code">601-01</span>
+                <img id="bp-img" src="assets/catalog/cord_01.jpg" alt="板卡预览" decoding="async">
+              </div>
+              <div class="bp-meta">
+                <div>
+                  <strong id="bp-title">单孔/双孔弹簧绳扣</strong>
+                  <span id="bp-sub" class="tabular">SL-001SF – 033SF</span>
+                </div>
+                <div style="display:flex; gap:8px;">
+                  <button type="button" class="btn btn-outline btn-sm" id="bp-zoom-btn" data-i18n="viewBoard">放大看板卡</button>
+                  <button type="button" class="btn btn-ink btn-sm" id="bp-pick-btn" data-i18n="addBoard">选此板卡</button>
+                </div>
+              </div>
+            </aside>
+          </div>
         </div>
       </div>
     </section>
@@ -363,6 +443,12 @@
               六步标准化定制工作流配合四级品控核验，每一批大货都以客户签字确认样作为唯一执行基准。
             </p>
           </div>
+        </div>
+
+        <div class="process-rail-wrap" aria-hidden="true">
+          <div class="process-rail-bg"></div>
+          <div class="process-rail-fill" id="process-rail-fill"></div>
+          <span class="process-rail-caption tabular" id="process-rail-caption">FLOW // 01 → 06</span>
         </div>
 
         <div class="process-list" id="process-list">
@@ -507,6 +593,7 @@
           <div class="about-stage-col about-stagger">
             <div class="studio-stage-box img-shell dark-shell" id="about-studio-stage">
               <img id="about-stage-img" src="assets/img/craft_atelier_street.jpg" alt="BUNKEY 研发打样台" decoding="async">
+              <img id="about-stage-wipe" class="wipe-overlay-img" src="assets/img/craft_atelier_street.jpg" alt="" aria-hidden="true" decoding="async">
               <div class="studio-stage-hud">
                 <span class="hud-index tabular" id="about-hud-idx">SCENE 01 / 03</span>
                 <p id="about-hud-cap" data-i18n="galCap1">研发打样台 · 潮牌织唛标、3D 绣花章与丝光绣线配色打样</p>
@@ -618,7 +705,7 @@
         </div>
       </div>
       <div class="board-lb-stage" id="lb-stage">
-        <img id="lb-img" src="assets/catalog/cord_01.jpg" alt="原厂电子档案板卡高清预览" decoding="async">
+        <img id="lb-img" src="assets/catalog/cord_01.jpg" alt="原厂电子档案板卡高清预览" draggable="false" decoding="async">
       </div>
       <div class="board-lb-foot">
         <div style="display:flex; gap:8px; align-items:center;">

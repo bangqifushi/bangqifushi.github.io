@@ -78,17 +78,25 @@
       bfIp: '文娱 IP 与主理',
       brandsDisclaimer: '注：以上展示为本公司过往通过直接合作或授权成衣工厂 / 贸易供应链参与辅料打样与配套服务的代表品牌；相关商标版权归原品牌方所有，本公司仅承接正规授权定制，绝不对外售卖任何品牌现货。',
       wovenTitle: '主打核心一 · 织唛牌与织章中心',
-      wovenDesc: '从领口暗花提花主唛、梯形斜角折边、外露大背标到分体双段旗标与反光丝织唛——把光标或手指移到大图上即可用玻璃放大镜逐根查验纱线密度。',
+      wovenDesc: '精密材质检视台：右侧扫过工艺目录触发斜切转场，左侧支持 3D 正反翻转（查验背面锁底织线与热熔/魔术贴背衬）、2.4× 玻璃放大镜与闪光灯反光丝测试。',
       wovenCta: '咨询织唛牌定制打样',
-      loupeHint: '移动光标 / 手指按住拖动，开启 2.4× 玻璃放大镜看纱线',
+      loupeHint: '移动光标 / 手指拖动开启 2.4× 放大镜看纱线',
+      loupeHintBack: '背面锁底与背衬实拍 · 点「回到正面」继续放大检视',
+      flipBackBtn: '翻转看背面',
+      flipFrontBtn: '回到正面',
+      backSpecTitle: '背面锁底 & 背衬结构',
+      bs1: '细密锁底防松脱',
+      bs2: '热熔熨烫背胶',
+      bs3: '魔术贴公母贴',
+      bs4: '超声波软边不扎颈',
       flashBtn: '闪光灯看反光丝',
       flashBtnOn: '退出闪光灯模式',
       embTitle: '主打核心二 · 绣花标与裁片直绣中心',
-      embDesc: '覆盖多色渐变动漫人物满针直绣、3D 发泡立体绣、毛巾雪尼尔、锁链盘带、印绣结合与魔术贴可拆卸异形章。划过左侧雾面玻璃亲手拭开看针脚细节。',
+      embDesc: '潮流绣章陈列馆：全彩立体原图无遮挡弧形排开——左右拖拽或点击两侧卡片即可转正放大查看细节；右上角织章挂件也支持直接抓拽甩动。',
       embCta: '咨询绣花章 / 直绣打版',
-      frostHint: '在雾面玻璃上滑动擦除，实时揭示底层立体针脚',
-      frostClear: '全部揭开',
-      frostReset: '重新起雾',
+      charmHint: 'DRAG 拽一拽',
+      c3dPick: '加入此绣花工艺打版',
+      c3dPicked: '已加入清单 ✓',
       wsTitle: '进口 Barudan 巴鲁丹多头精密绣花产线实拍',
       wsDesc: '稳定支撑高密平绣、多色渐变人物大幅直绣与批次返单一致性',
       barudanWatchBtn: '观看车间作业实拍',
@@ -119,10 +127,12 @@
       bfBPlastic: '塑胶配件 (2)',
       bfBButton: '纽扣 (6)',
       bfBBuckle: '腰带/牛角扣 (7)',
+      bvGrid: '网格视图',
+      bvList: '清单速查',
       viewBoard: '放大看板卡',
       addBoard: '选此板卡',
       pickedBoard: '已选 ✓',
-      lbZoom: '放大 2×',
+      lbZoom: '放大 2×（可拖拽）',
       lbZoomReset: '还原 1×',
       searchPlaceholder: '搜编号或品类，如 SL-001、四合扣',
       viewsUnit: '个视角',
@@ -271,17 +281,25 @@
       bfIp: 'IP & Independent',
       brandsDisclaimer: 'Note: Brands shown represent past sampling and supply engagements via direct or authorized apparel supply chains. All trademarks belong to their respective owners; authorized custom orders only.',
       wovenTitle: 'Core Pillar 01 · Woven Labels & Patches',
-      wovenDesc: 'From tonal damask neck tags, trapezoid mitre folds, and exposed back patches to split pocket flags and reflective lurex—hover or drag across the image to inspect yarn density at 2.4×.',
+      wovenDesc: 'Precision material bench: hover rows to wipe-switch weaves, flip in 3D to inspect reverse bobbin threads & backings, magnify yarn at 2.4×, or fire the reflective flash test.',
       wovenCta: 'Inquire on Woven Labels',
       loupeHint: 'Hover or drag to inspect warp/weft yarn at 2.4×',
+      loupeHintBack: 'Reverse weave & backing view · Flip front for 2.4× loupe',
+      flipBackBtn: 'Flip to Back',
+      flipFrontBtn: 'Back to Front',
+      backSpecTitle: 'Reverse Bobbin & Backing Options',
+      bs1: 'Tight bobbin lock',
+      bs2: 'Heat-seal adhesive',
+      bs3: 'Velcro hook & loop',
+      bs4: 'Soft ultrasonic edge',
       flashBtn: 'Flash Test · Reflective',
       flashBtnOn: 'Exit Flash Mode',
       embTitle: 'Core Pillar 02 · Embroidery & Direct Panel',
-      embDesc: 'Oversized multi-color gradient panel embroidery, 3D foam puff, chenille, chain-stitch, sublimation hybrid patches, and modular Velcro badges. Swipe across the frosted glass to reveal stitches.',
+      embDesc: 'Curved 3D Patch Gallery: full-color crisp embroidery cards in orbital perspective—drag or tap side cards to center. Pull the hanging woven charm for spring physics!',
       embCta: 'Inquire on Embroidery',
-      frostHint: 'Swipe across the frosted glass to reveal stitch relief',
-      frostClear: 'Reveal All',
-      frostReset: 'Re-Frost',
+      charmHint: 'DRAG ME',
+      c3dPick: 'Add This Stitch Craft',
+      c3dPicked: 'Shortlisted ✓',
       wsTitle: 'Imported Barudan Multi-Head Embroidery Line',
       wsDesc: 'Built for dense satin stitch, multi-color gradient backs, and consistent repeat drops',
       barudanWatchBtn: 'Watch Workshop Clip',
@@ -312,10 +330,12 @@
       bfBPlastic: 'Plastic (2)',
       bfBButton: 'Buttons (6)',
       bfBBuckle: 'Buckles & Toggles (7)',
+      bvGrid: 'Grid',
+      bvList: 'Quick List',
       viewBoard: 'Zoom Board',
       addBoard: 'Add Board',
       pickedBoard: 'Added ✓',
-      lbZoom: 'Zoom 2×',
+      lbZoom: 'Zoom 2× (Pan)',
       lbZoomReset: 'Fit 1×',
       searchPlaceholder: 'Search code or trim, e.g. SL-001, snap...',
       viewsUnit: ' Views',
@@ -430,17 +450,87 @@
   let activeFilter = 'all';
   let activeCatMode = 'suites';
   let activeBoardFilter = 'all';
+  let activeBoardView = 'grid';
+  let activeListBoardId = 'AR-601-01';
   let currentBoardIdx = 0;
   let searchQuery = '';
   let picked = new Map();
   let currentModalSample = null;
   let currentModalAngleIdx = 0;
   let wovenActiveIdx = 0;
+  let wovenFlipped = false;
   let flashOn = false;
   let embDeckIdx = 0;
   let heroUserPaused = false;
   let anatPaused = false;
-  let frostCleared = false;
+  let sfxEnabled = false;
+  let audioCtx = null;
+
+  /* ================= #8 SUBTLE WEB AUDIO SFX (OPT-IN, MUTED BY DEFAULT) ================= */
+  function ensureAudio() {
+    if (!audioCtx) {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) audioCtx = new AC();
+    }
+    if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+  }
+  const SFX = {
+    tick() {
+      if (!sfxEnabled) return;
+      ensureAudio(); if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = 'triangle'; o.frequency.setValueAtTime(680, now); o.frequency.exponentialRampToValueAtTime(220, now + 0.035);
+      g.gain.setValueAtTime(0.035, now); g.gain.exponentialRampToValueAtTime(0.0001, now + 0.04);
+      o.connect(g); g.connect(audioCtx.destination); o.start(now); o.stop(now + 0.045);
+    },
+    flip() {
+      if (!sfxEnabled) return;
+      ensureAudio(); if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(190, now); o.frequency.exponentialRampToValueAtTime(420, now + 0.09);
+      g.gain.setValueAtTime(0.045, now); g.gain.exponentialRampToValueAtTime(0.0001, now + 0.11);
+      o.connect(g); g.connect(audioCtx.destination); o.start(now); o.stop(now + 0.12);
+    },
+    shutter() {
+      if (!sfxEnabled) return;
+      ensureAudio(); if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      const buf = audioCtx.createBuffer(1, audioCtx.sampleRate * 0.045, audioCtx.sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (data.length * 0.25));
+      const src = audioCtx.createBufferSource(), g = audioCtx.createGain();
+      src.buffer = buf; g.gain.setValueAtTime(0.075, now);
+      src.connect(g); g.connect(audioCtx.destination); src.start(now);
+    },
+    pop() {
+      if (!sfxEnabled) return;
+      ensureAudio(); if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(520, now); o.frequency.exponentialRampToValueAtTime(880, now + 0.075);
+      g.gain.setValueAtTime(0.045, now); g.gain.exponentialRampToValueAtTime(0.0001, now + 0.095);
+      o.connect(g); g.connect(audioCtx.destination); o.start(now); o.stop(now + 0.1);
+    },
+  };
+
+  /* Diagonal Clip-Path Wipe Helper (shared by #woven and #about) */
+  function wipeSwapImage(baseEl, wipeEl, rawPath, tier = 'hd') {
+    const nextSrc = imgTier(rawPath, tier);
+    if (!baseEl || !wipeEl) return;
+    if (baseEl.dataset.curRaw === rawPath) return;
+    baseEl.dataset.curRaw = rawPath;
+    wipeEl.src = nextSrc;
+    wipeEl.classList.remove('is-wiping');
+    void wipeEl.offsetWidth;
+    wipeEl.classList.add('is-wiping');
+    clearTimeout(wipeEl._wt);
+    wipeEl._wt = setTimeout(() => {
+      applyImgSrc(baseEl, rawPath, tier);
+      wipeEl.classList.remove('is-wiping');
+    }, 460);
+  }
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
@@ -563,64 +653,120 @@
     $('#brand-wall-grid').innerHTML = filtered.map(brandCardHtml).join('');
   }
 
-  /* ================= 4. CORE PILLAR 01: WOVEN LABELS (GLASS LOUPE + FLASH + STACK) ================= */
-  function syncLoupeImage() {
+  /* ================= 4. CORE PILLAR 01: WOVEN LABELS (3D FLIP + WIPE + LOUPE + #10 HOVER INDEX) ================= */
+  let lastWovenRaw = 'assets/street/woven_macro_damask.jpg';
+
+  function syncLoupeImage(useWipe = true) {
     const p = DATA.wovenPillars[wovenActiveIdx] || DATA.wovenPillars[0];
     const baseImg = $('#loupe-base-img');
+    const wipeImg = $('#loupe-wipe-img');
     const lens = $('#loupe-lens');
     const stage = $('#loupe-stage');
+    const badge = $('#woven-side-badge');
 
     const showFlash = flashOn && wovenActiveIdx === 0;
     const rawTarget = showFlash ? 'assets/street/woven_reflective_flash.jpg' : p.img;
+    if (badge) badge.textContent = showFlash ? 'FLASH · REFLECTIVE' : `FRONT · ${p.id}`;
     stage.classList.toggle('is-flash', showFlash);
-    applyImgSrc(baseImg, rawTarget, isMobileViewport() ? 'card' : 'hd');
+
+    const tier = isMobileViewport() ? 'card' : 'hd';
+    if (useWipe && lastWovenRaw !== rawTarget) {
+      wipeSwapImage(baseImg, wipeImg, rawTarget, tier);
+    } else {
+      baseImg.dataset.curRaw = rawTarget;
+      applyImgSrc(baseImg, rawTarget, tier);
+    }
+    lastWovenRaw = rawTarget;
     lens.style.backgroundImage = `url("${imgTier(rawTarget, 'hd')}")`;
   }
 
   function renderWovenStack() {
-    const wrap = $('#woven-stack-list');
+    const wrap = $('#woven-index-list');
     wrap.innerHTML = DATA.wovenPillars
       .map(
         (p, i) => `
-      <article class="stack-card ${i === wovenActiveIdx ? 'is-active' : ''}" data-woven-idx="${i}" tabindex="0">
-        <div class="stack-card-head">
-          <h3>${lang === 'zh' ? p.titleCn : p.titleEn}</h3>
-          <span class="stack-code tabular">${p.id}</span>
+      <div class="woven-row ${i === wovenActiveIdx ? 'is-active' : ''}" data-woven-idx="${i}" role="option" aria-selected="${i === wovenActiveIdx}" tabindex="0">
+        <div class="wrow-head">
+          <div class="wrow-left">
+            <span class="wrow-num tabular">0${i + 1}</span>
+            <h3>${lang === 'zh' ? p.titleCn : p.titleEn}</h3>
+          </div>
+          <span class="wrow-arrow" aria-hidden="true">→</span>
         </div>
-        <p>${lang === 'zh' ? p.descCn : p.descEn}</p>
-        <div class="chip-row">
-          ${(lang === 'zh' ? p.chipsCn : p.chipsEn).map((c) => `<span class="dark-chip">${c}</span>`).join('')}
+        <div class="wrow-expand">
+          <div class="wrow-expand-inner">
+            <p>${lang === 'zh' ? p.descCn : p.descEn}</p>
+            <div class="chip-row">
+              ${(lang === 'zh' ? p.chipsCn : p.chipsEn).map((c) => `<span class="dark-chip">${c}</span>`).join('')}
+            </div>
+          </div>
         </div>
-      </article>`
+      </div>`
       )
       .join('');
 
-    $$('.stack-card', wrap).forEach((card) => {
+    const peek = $('#woven-hover-peek');
+    const peekImg = $('#woven-peek-img');
+    const peekCode = $('#woven-peek-code');
+
+    $$('.woven-row', wrap).forEach((row) => {
       const activate = () => {
-        const idx = Number(card.dataset.wovenIdx);
+        const idx = Number(row.dataset.wovenIdx);
         if (idx !== wovenActiveIdx) {
           wovenActiveIdx = idx;
+          SFX.tick();
+          if (wovenFlipped) {
+            wovenFlipped = false;
+            $('#woven-flip-card').classList.remove('is-flipped');
+            const fb = $('#woven-flip-btn');
+            fb.setAttribute('aria-pressed', 'false');
+            fb.querySelector('span').textContent = t('flipBackBtn');
+          }
           if (idx !== 0 && flashOn) {
             flashOn = false;
             $('#flash-toggle').setAttribute('aria-pressed', 'false');
             $('#flash-toggle span').textContent = t('flashBtn');
           }
-          $$('.stack-card', wrap).forEach((c) => c.classList.toggle('is-active', Number(c.dataset.wovenIdx) === idx));
-          syncLoupeImage();
+          $$('.woven-row', wrap).forEach((r) => {
+            const act = Number(r.dataset.wovenIdx) === idx;
+            r.classList.toggle('is-active', act);
+            r.setAttribute('aria-selected', String(act));
+          });
+          syncLoupeImage(true);
         }
       };
-      card.addEventListener('click', activate);
-      card.addEventListener('pointerenter', () => { if (!isMobileViewport()) activate(); });
+      row.addEventListener('click', activate);
+      row.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activate(); } });
+      row.addEventListener('pointerenter', () => {
+        if (isMobileViewport()) return;
+        activate();
+        const p = DATA.wovenPillars[Number(row.dataset.wovenIdx)];
+        if (p && peek) {
+          peekImg.src = imgTier(p.img, 'thumb');
+          peekCode.textContent = p.id;
+          peek.classList.add('is-visible');
+        }
+      });
+      row.addEventListener('pointermove', (e) => {
+        if (isMobileViewport() || !peek) return;
+        peek.style.transform = `translate(${e.clientX + 20}px, ${e.clientY - 56}px) scale(1)`;
+      });
+      row.addEventListener('pointerleave', () => {
+        if (peek) peek.classList.remove('is-visible');
+      });
     });
-    syncLoupeImage();
+    syncLoupeImage(false);
   }
 
   function initGlassLoupe() {
     const stage = $('#loupe-stage');
     const lens = $('#loupe-lens');
+    const flipCard = $('#woven-flip-card');
+    const flipBtn = $('#woven-flip-btn');
     const zoom = 2.4;
 
     const moveLens = (clientX, clientY) => {
+      if (wovenFlipped) return;
       const rect = stage.getBoundingClientRect();
       const x = Math.max(0, Math.min(rect.width, clientX - rect.left));
       const y = Math.max(0, Math.min(rect.height, clientY - rect.top));
@@ -635,158 +781,228 @@
     stage.addEventListener('pointerdown', (e) => moveLens(e.clientX, e.clientY));
     stage.addEventListener('pointerleave', () => stage.classList.remove('is-inspecting'));
 
+    // #1 3D Product Flip toggle
+    flipBtn.addEventListener('click', () => {
+      wovenFlipped = !wovenFlipped;
+      SFX.flip();
+      stage.classList.remove('is-inspecting');
+      flipCard.classList.toggle('is-flipped', wovenFlipped);
+      flipBtn.setAttribute('aria-pressed', String(wovenFlipped));
+      flipBtn.querySelector('span').textContent = wovenFlipped ? t('flipFrontBtn') : t('flipBackBtn');
+      $('#loupe-hint').textContent = wovenFlipped ? t('loupeHintBack') : t('loupeHint');
+    });
+
+    // Flash test toggle
     const fBtn = $('#flash-toggle');
     fBtn.addEventListener('click', () => {
+      if (wovenFlipped) {
+        wovenFlipped = false;
+        flipCard.classList.remove('is-flipped');
+        flipBtn.setAttribute('aria-pressed', 'false');
+        flipBtn.querySelector('span').textContent = t('flipBackBtn');
+      }
       if (wovenActiveIdx !== 0) {
         wovenActiveIdx = 0;
-        $$('.stack-card', $('#woven-stack-list')).forEach((c) => c.classList.toggle('is-active', Number(c.dataset.wovenIdx) === 0));
+        $$('.woven-row', $('#woven-index-list')).forEach((r) => {
+          const act = Number(r.dataset.wovenIdx) === 0;
+          r.classList.toggle('is-active', act);
+          r.setAttribute('aria-selected', String(act));
+        });
       }
       flashOn = !flashOn;
+      SFX.shutter();
       fBtn.setAttribute('aria-pressed', String(flashOn));
       fBtn.querySelector('span').textContent = flashOn ? t('flashBtnOn') : t('flashBtn');
       stage.classList.remove('flash-firing');
       void stage.offsetWidth;
       if (flashOn) stage.classList.add('flash-firing');
-      syncLoupeImage();
+      syncLoupeImage(false);
     });
   }
 
-  /* ================= 5. CORE PILLAR 02: EMBROIDERY (CANVASUI FROST + CARD STACK) ================= */
-  let frostCtx = null;
+  /* ================= 5. CORE PILLAR 02: #6 3D CURVED PATCH CAROUSEL + #9 PHYSICS HANGING CHARM ================= */
+  function positionCarouselSlides() {
+    const slides = $$('.c3d-slide', $('#emb-carousel-track'));
+    const total = slides.length;
+    if (!total) return;
+    const mob = isMobileViewport();
+    const xStep = mob ? 175 : 290;
+    const zStep = mob ? 110 : 165;
 
-  function paintFrostOverlay() {
-    const stage = $('#frost-stage');
-    const canvas = $('#frost-canvas');
-    if (!stage || !canvas) return;
-    const rect = stage.getBoundingClientRect();
-    const w = Math.max(1, Math.round(rect.width));
-    const h = Math.max(1, Math.round(rect.height));
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = Math.round(w * dpr);
-    canvas.height = Math.round(h * dpr);
-    frostCtx = canvas.getContext('2d');
-    frostCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    slides.forEach((sl, i) => {
+      let diff = i - embDeckIdx;
+      if (diff > total / 2) diff -= total;
+      if (diff < -total / 2) diff += total;
+      const abs = Math.abs(diff);
 
-    // Clean translucent frosted glass veil (still lets silhouette peek through!)
-    frostCtx.globalCompositeOperation = 'source-over';
-    frostCtx.clearRect(0, 0, w, h);
-    const grad = frostCtx.createLinearGradient(0, 0, w, h);
-    grad.addColorStop(0, 'rgba(218, 224, 234, 0.72)');
-    grad.addColorStop(0.5, 'rgba(182, 192, 208, 0.68)');
-    grad.addColorStop(1, 'rgba(155, 166, 185, 0.72)');
-    frostCtx.fillStyle = grad;
-    frostCtx.fillRect(0, 0, w, h);
+      const tx = diff * xStep * (abs > 1 ? 0.86 : 1);
+      const tz = -abs * zStep;
+      const ry = Math.max(-44, Math.min(44, diff * -26));
+      const sc = abs === 0 ? 1 : abs === 1 ? 0.82 : 0.66;
+      const op = abs === 0 ? 1 : abs === 1 ? 0.72 : abs === 2 ? 0.34 : 0;
+      const blur = abs === 0 ? 0 : abs === 1 ? 0.6 : 2;
 
-    // Crisp Retina frosted pill label
-    frostCtx.fillStyle = 'rgba(14, 16, 20, 0.78)';
-    const pillW = Math.min(252, w * 0.7);
-    const pillH = 38;
-    const px = (w - pillW) / 2;
-    const py = (h - pillH) / 2;
-    frostCtx.beginPath();
-    frostCtx.roundRect(px, py, pillW, pillH, 19);
-    frostCtx.fill();
-    frostCtx.fillStyle = '#FFFFFF';
-    frostCtx.font = '700 13px "PingFang SC","Microsoft YaHei UI",sans-serif';
-    frostCtx.textAlign = 'center';
-    frostCtx.textBaseline = 'middle';
-    frostCtx.fillText(lang === 'zh' ? '滑动拭开雾面 · 看立体针脚' : 'Swipe to clear frost & inspect', w / 2, h / 2 + 0.5);
-
-    frostCleared = false;
-    stage.classList.remove('is-cleared');
-  }
-
-  function wipeFrost(clientX, clientY) {
-    if (!frostCtx || frostCleared) return;
-    const canvas = $('#frost-canvas');
-    const rect = canvas.getBoundingClientRect();
-    const x = clientX - rect.left;
-    const y = clientY - rect.top;
-    frostCtx.globalCompositeOperation = 'destination-out';
-    const r = 68;
-    const rg = frostCtx.createRadialGradient(x, y, 8, x, y, r);
-    rg.addColorStop(0, 'rgba(0,0,0,1)');
-    rg.addColorStop(0.65, 'rgba(0,0,0,0.85)');
-    rg.addColorStop(1, 'rgba(0,0,0,0)');
-    frostCtx.fillStyle = rg;
-    frostCtx.beginPath();
-    frostCtx.arc(x, y, r, 0, Math.PI * 2);
-    frostCtx.fill();
-  }
-
-  function initFrostStage() {
-    const stage = $('#frost-stage');
-    paintFrostOverlay();
-    stage.addEventListener('pointermove', (e) => wipeFrost(e.clientX, e.clientY));
-    stage.addEventListener('pointerdown', (e) => wipeFrost(e.clientX, e.clientY));
-    $('#frost-clear-btn').addEventListener('click', () => {
-      frostCleared = true;
-      stage.classList.add('is-cleared');
+      sl.style.transform = `translate3d(${tx}px, 0, ${tz}px) rotateY(${ry}deg) scale(${sc})`;
+      sl.style.opacity = String(op);
+      sl.style.filter = blur ? `blur(${blur}px) brightness(0.75)` : 'none';
+      sl.style.zIndex = String(20 - abs);
+      sl.classList.toggle('is-center', abs === 0);
+      sl.style.pointerEvents = abs <= 2 ? 'auto' : 'none';
     });
-    $('#frost-reset-btn').addEventListener('click', () => paintFrostOverlay());
-    window.addEventListener('resize', () => {
-      if (!frostCleared) paintFrostOverlay();
-    });
+
+    const cur = DATA.embDeck[embDeckIdx];
+    if (cur) {
+      $('#c3d-code').textContent = cur.id;
+      $('#c3d-title').textContent = lang === 'zh' ? cur.titleCn : cur.titleEn;
+      $('#c3d-desc').textContent = lang === 'zh' ? cur.descCn : cur.descEn;
+      $('#c3d-spec').textContent = lang === 'zh' ? cur.specCn : cur.specEn;
+      const pickBtn = $('#c3d-pick-btn');
+      if (pickBtn) {
+        const isP = picked.has(cur.id);
+        pickBtn.textContent = isP ? t('c3dPicked') : t('c3dPick');
+        pickBtn.classList.toggle('btn-ink', isP);
+      }
+    }
+    $$('.deck-dot', $('#emb-deck-pills')).forEach((d) => d.classList.toggle('active', Number(d.dataset.dot) === embDeckIdx));
   }
 
   function renderEmbDeck() {
-    const deck = $('#emb-card-deck');
+    const track = $('#emb-carousel-track');
     const pills = $('#emb-deck-pills');
     const total = DATA.embDeck.length;
 
-    deck.innerHTML = DATA.embDeck
-      .map((item, i) => {
-        const diff = (i - embDeckIdx + total) % total;
-        const cls = diff === 0 ? 'is-front' : diff === 1 ? 'is-next-1' : diff === 2 ? 'is-next-2' : 'is-hidden';
-        return `<article class="deck-card ${cls}" data-deck-idx="${i}">
-          <div>
-            <div class="deck-thumb"><img src="${imgTier(item.img, 'card')}" alt="${lang === 'zh' ? item.titleCn : item.titleEn}" decoding="async"></div>
-            <div style="display:flex; justify-content:space-between; align-items:baseline; gap:8px;">
-              <h3>${lang === 'zh' ? item.titleCn : item.titleEn}</h3>
-              <span style="font-size:0.74rem; font-weight:700; color:#7FB0FF;" class="tabular">${item.id}</span>
-            </div>
-            <p>${lang === 'zh' ? item.descCn : item.descEn}</p>
-          </div>
-          <div class="deck-spec">${lang === 'zh' ? item.specCn : item.specEn}</div>
-        </article>`;
-      })
+    track.innerHTML = DATA.embDeck
+      .map(
+        (item, i) => `<article class="c3d-slide" data-c3d-idx="${i}">
+          <img src="${imgTier(item.img, isMobileViewport() ? 'card' : 'hd')}" alt="${lang === 'zh' ? item.titleCn : item.titleEn}" draggable="false" loading="lazy" decoding="async">
+          <span class="c3d-slide-tag tabular">${item.id} · ${lang === 'zh' ? item.titleCn.split('&')[0].trim() : item.titleEn.split('&')[0].trim()}</span>
+        </article>`
+      )
       .join('');
 
     pills.innerHTML = DATA.embDeck
       .map((_, i) => `<button type="button" class="deck-dot tabular ${i === embDeckIdx ? 'active' : ''}" data-dot="${i}">${i + 1}</button>`)
       .join('');
 
-    $$('.deck-dot', pills).forEach((b) => b.addEventListener('click', () => {
-      embDeckIdx = Number(b.dataset.dot);
-      syncEmbDeck();
-    }));
-
-    $$('.deck-card.is-front', deck).forEach((c) => {
-      let sx = 0;
-      c.addEventListener('touchstart', (e) => { if (e.touches[0]) sx = e.touches[0].clientX; }, { passive: true });
-      c.addEventListener('touchend', (e) => {
-        if (!e.changedTouches[0]) return;
-        const dx = e.changedTouches[0].clientX - sx;
-        if (Math.abs(dx) > 40) {
-          embDeckIdx = dx < 0 ? (embDeckIdx + 1) % total : (embDeckIdx - 1 + total) % total;
-          syncEmbDeck();
+    $$('.c3d-slide', track).forEach((sl) => {
+      sl.addEventListener('click', () => {
+        if (window._c3dMoved) return;
+        const idx = Number(sl.dataset.c3dIdx);
+        if (idx !== embDeckIdx) {
+          embDeckIdx = idx;
+          SFX.flip();
+          positionCarouselSlides();
         }
-      }, { passive: true });
-      c.addEventListener('click', () => {
-        embDeckIdx = (embDeckIdx + 1) % total;
-        syncEmbDeck();
       });
     });
 
-    const active = DATA.embDeck[embDeckIdx];
-    applyImgSrc($('#frost-base-img'), active.img, isMobileViewport() ? 'card' : 'hd');
+    $$('.deck-dot', pills).forEach((b) => {
+      b.addEventListener('click', () => {
+        embDeckIdx = Number(b.dataset.dot);
+        SFX.flip();
+        positionCarouselSlides();
+      });
+    });
+
+    positionCarouselSlides();
+    void total;
+  }
+
+  function initCarouselDrag() {
+    const stage = $('#emb-carousel-stage');
+    if (!stage) return;
+    let dragging = false, sx = 0;
+    stage.addEventListener('pointerdown', (e) => {
+      dragging = true; sx = e.clientX; window._c3dMoved = false;
+    });
+    window.addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      if (Math.abs(e.clientX - sx) > 12) window._c3dMoved = true;
+    });
+    window.addEventListener('pointerup', (e) => {
+      if (!dragging) return;
+      dragging = false;
+      const dx = e.clientX - sx;
+      if (Math.abs(dx) > 48) {
+        const n = DATA.embDeck.length;
+        embDeckIdx = dx < 0 ? (embDeckIdx + 1) % n : (embDeckIdx - 1 + n) % n;
+        SFX.flip();
+        positionCarouselSlides();
+      }
+      setTimeout(() => { window._c3dMoved = false; }, 30);
+    });
+    window.addEventListener('resize', positionCarouselSlides);
+  }
+
+  /* #9 Physics Spring Draggable Hanging Charm */
+  function initPhysicsCharm() {
+    const swing = $('#charm-swing');
+    const body = $('#charm-body');
+    const cord = $('#charm-cord');
+    if (!swing || !body || !cord) return;
+
+    let angle = 0, vel = 0, stretch = 0, stretchVel = 0;
+    let dragging = false, startX = 0, startY = 0, rafId = 0;
+
+    // Gentle initial greeting sway on first view
+    setTimeout(() => { vel = 0.085; startLoop(); }, 600);
+
+    function step() {
+      if (!dragging) {
+        // Damped harmonic pendulum spring
+        const stiffness = 0.085, damping = 0.92;
+        vel += -stiffness * angle;
+        vel *= damping;
+        angle += vel;
+
+        stretchVel += -0.18 * stretch;
+        stretchVel *= 0.84;
+        stretch += stretchVel;
+      }
+      swing.style.transform = `rotate(${angle * (180 / Math.PI)}deg)`;
+      cord.style.height = `${Math.max(38, 54 + stretch)}px`;
+
+      if (dragging || Math.abs(angle) > 0.001 || Math.abs(vel) > 0.001 || Math.abs(stretch) > 0.2) {
+        rafId = requestAnimationFrame(step);
+      } else {
+        rafId = 0;
+        angle = 0; vel = 0; stretch = 0;
+        swing.style.transform = 'rotate(0deg)';
+        cord.style.height = '54px';
+      }
+    }
+    function startLoop() { if (!rafId) rafId = requestAnimationFrame(step); }
+
+    body.addEventListener('pointerdown', (e) => {
+      e.preventDefault();
+      dragging = true;
+      startX = e.clientX;
+      startY = e.clientY;
+      body.setPointerCapture(e.pointerId);
+      SFX.tick();
+      startLoop();
+    });
+    body.addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+      const targetAngle = Math.max(-0.92, Math.min(0.92, -dx / 130));
+      vel = (targetAngle - angle) * 0.6;
+      angle = targetAngle;
+      stretch = Math.max(-14, Math.min(72, dy * 0.65));
+    });
+    const endDrag = () => {
+      if (!dragging) return;
+      dragging = false;
+      SFX.flip();
+      startLoop();
+    };
+    body.addEventListener('pointerup', endDrag);
+    body.addEventListener('pointercancel', endDrag);
   }
 
   function syncEmbDeck() {
-    renderEmbDeck();
-    if (frostCleared) {
-      $('#frost-stage').classList.add('is-cleared');
-    }
+    positionCarouselSlides();
   }
 
   /* ================= 6. AUTO-SCROLLING GARMENT ANATOMY MARQUEE ================= */
@@ -945,31 +1161,91 @@
     $$('[data-open-board]', fan).forEach((btn) => btn.addEventListener('click', () => openBoardLightbox(btn.dataset.openBoard)));
   }
 
+  function getFilteredBoards() {
+    return activeBoardFilter === 'all' ? DATA.archiveBoards : DATA.archiveBoards.filter((b) => b.cat === activeBoardFilter);
+  }
+
+  function syncBoardPreview(id) {
+    const b = (DATA.archiveBoards || []).find((x) => x.id === id) || getFilteredBoards()[0];
+    if (!b) return;
+    activeListBoardId = b.id;
+    $('#bp-code').textContent = b.code;
+    $('#bp-title').textContent = lang === 'zh' ? b.titleCn : b.titleEn;
+    $('#bp-sub').textContent = lang === 'zh' ? b.subCn : b.subEn;
+    applyImgSrc($('#bp-img'), b.img, 'hd');
+    const bpPick = $('#bp-pick-btn');
+    bpPick.textContent = picked.has(b.id) ? t('pickedBoard') : t('addBoard');
+    bpPick.classList.toggle('btn-blue', picked.has(b.id));
+    $$('.bidx-row', $('#boards-index-col')).forEach((r) => r.classList.toggle('is-active', r.dataset.bid === b.id));
+  }
+
   function renderBoardsGrid() {
     const grid = $('#boards-grid');
+    const listWrap = $('#boards-list-layout');
+    const indexCol = $('#boards-index-col');
     if (!grid || !DATA.archiveBoards) return;
-    const list = activeBoardFilter === 'all' ? DATA.archiveBoards : DATA.archiveBoards.filter((b) => b.cat === activeBoardFilter);
-    grid.innerHTML = list
-      .map((b) => {
-        const isPicked = picked.has(b.id);
-        return `<article class="board-card">
-          <button type="button" class="board-thumb" data-open-board="${b.id}" aria-label="${b.code} ${lang === 'zh' ? b.titleCn : b.titleEn}">
-            <img src="${imgTier(b.img, 'card')}" alt="${b.code}" loading="lazy" decoding="async">
-            <span class="board-badge tabular">${b.code}</span>
-          </button>
-          <div class="board-body">
-            <div class="board-title">${lang === 'zh' ? b.titleCn : b.titleEn}</div>
-            <div class="board-sub tabular">${lang === 'zh' ? b.subCn : b.subEn}</div>
-            <div class="board-actions">
-              <button type="button" class="btn btn-outline btn-sm" data-open-board="${b.id}">${t('viewBoard')}</button>
-              <button type="button" class="sample-pick-btn ${isPicked ? 'picked' : ''}" data-pick-board="${b.id}">${isPicked ? t('pickedBoard') : t('addBoard')}</button>
+    const list = getFilteredBoards();
+
+    grid.hidden = activeBoardView !== 'grid';
+    listWrap.hidden = activeBoardView !== 'list';
+
+    if (activeBoardView === 'grid') {
+      grid.innerHTML = list
+        .map((b) => {
+          const isPicked = picked.has(b.id);
+          return `<article class="board-card">
+            <button type="button" class="board-thumb" data-open-board="${b.id}" aria-label="${b.code} ${lang === 'zh' ? b.titleCn : b.titleEn}">
+              <img src="${imgTier(b.img, 'card')}" alt="${b.code}" loading="lazy" decoding="async">
+              <span class="board-badge tabular">${b.code}</span>
+            </button>
+            <div class="board-body">
+              <div class="board-title">${lang === 'zh' ? b.titleCn : b.titleEn}</div>
+              <div class="board-sub tabular">${lang === 'zh' ? b.subCn : b.subEn}</div>
+              <div class="board-actions">
+                <button type="button" class="btn btn-outline btn-sm" data-open-board="${b.id}">${t('viewBoard')}</button>
+                <button type="button" class="sample-pick-btn ${isPicked ? 'picked' : ''}" data-pick-board="${b.id}">${isPicked ? t('pickedBoard') : t('addBoard')}</button>
+              </div>
             </div>
-          </div>
-        </article>`;
-      })
-      .join('');
-    $$('[data-open-board]', grid).forEach((btn) => btn.addEventListener('click', () => openBoardLightbox(btn.dataset.openBoard)));
-    $$('[data-pick-board]', grid).forEach((btn) => btn.addEventListener('click', () => togglePickBoard(btn.dataset.pickBoard)));
+          </article>`;
+        })
+        .join('');
+      $$('[data-open-board]', grid).forEach((btn) => btn.addEventListener('click', () => openBoardLightbox(btn.dataset.openBoard)));
+      $$('[data-pick-board]', grid).forEach((btn) => btn.addEventListener('click', () => togglePickBoard(btn.dataset.pickBoard)));
+    } else {
+      indexCol.innerHTML = list
+        .map((b) => {
+          const isPicked = picked.has(b.id);
+          return `<div class="bidx-row ${b.id === activeListBoardId ? 'is-active' : ''}" data-bid="${b.id}">
+            <div class="bidx-left">
+              <span class="bidx-code tabular">${b.code}</span>
+              <span class="bidx-title">${lang === 'zh' ? b.titleCn : b.titleEn}</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:10px;">
+              <span class="bidx-sub tabular">${lang === 'zh' ? b.subCn : b.subEn}</span>
+              <button type="button" class="bidx-pick ${isPicked ? 'picked' : ''}" data-pick-board="${b.id}">${isPicked ? t('pickedBoard') : '+'}</button>
+            </div>
+          </div>`;
+        })
+        .join('');
+      $$('.bidx-row', indexCol).forEach((row) => {
+        row.addEventListener('pointerenter', () => {
+          if (!isMobileViewport() && row.dataset.bid !== activeListBoardId) {
+            SFX.tick();
+            syncBoardPreview(row.dataset.bid);
+          }
+        });
+        row.addEventListener('click', (e) => {
+          if (e.target.closest('[data-pick-board]')) return;
+          if (isMobileViewport()) openBoardLightbox(row.dataset.bid);
+          else { SFX.tick(); syncBoardPreview(row.dataset.bid); }
+        });
+      });
+      $$('[data-pick-board]', indexCol).forEach((btn) => btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        togglePickBoard(btn.dataset.pickBoard);
+      }));
+      syncBoardPreview(activeListBoardId);
+    }
   }
 
   function togglePickBoard(id) {
@@ -980,6 +1256,7 @@
       showToast(`${t('toastRemoved')} (${b.code})`);
     } else {
       picked.set(id, `原厂板卡 ${b.code} ${lang === 'zh' ? b.titleCn : b.titleEn}`);
+      SFX.pop();
       showToast(`${t('toastAdded')} (${b.code})`);
     }
     syncPickedUI();
@@ -995,12 +1272,21 @@
     document.body.style.overflow = 'hidden';
   }
 
+  /* #9 Lightbox 2x Drag-to-Pan State */
+  let lbZoomed = false, lbPanX = 0, lbPanY = 0;
+  function applyLbTransform() {
+    const img = $('#lb-img');
+    const stage = $('#lb-stage');
+    stage.classList.toggle('is-zoomed', lbZoomed);
+    img.style.transform = lbZoomed ? `translate3d(${lbPanX}px, ${lbPanY}px, 0) scale(2.1)` : 'translate3d(0,0,0) scale(1)';
+  }
+
   function renderBoardLightbox() {
     const list = DATA.archiveBoards || [];
     const b = list[currentBoardIdx];
     if (!b) return;
-    const stage = $('#lb-stage');
-    stage.classList.remove('is-zoomed');
+    lbZoomed = false; lbPanX = 0; lbPanY = 0;
+    applyLbTransform();
     $('#lb-zoom-btn').textContent = t('lbZoom');
     $('#lb-code').textContent = `${b.code} · ${lang === 'zh' ? b.subCn : b.subEn}`;
     $('#lb-title').textContent = lang === 'zh' ? b.titleCn : b.titleEn;
@@ -1011,8 +1297,38 @@
 
   function closeBoardLightbox() {
     $('#board-lightbox').classList.remove('open');
-    $('#lb-stage').classList.remove('is-zoomed');
+    lbZoomed = false; lbPanX = 0; lbPanY = 0;
+    applyLbTransform();
     document.body.style.overflow = '';
+  }
+
+  function initLightboxPan() {
+    const stage = $('#lb-stage');
+    let dragging = false, sx = 0, sy = 0, ox = 0, oy = 0, moved = false;
+    stage.addEventListener('pointerdown', (e) => {
+      if (!lbZoomed) return;
+      dragging = true; moved = false;
+      sx = e.clientX; sy = e.clientY; ox = lbPanX; oy = lbPanY;
+      stage.classList.add('is-dragging');
+      stage.setPointerCapture(e.pointerId);
+    });
+    stage.addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      if (Math.abs(dx) > 4 || Math.abs(dy) > 4) moved = true;
+      lbPanX = Math.max(-520, Math.min(520, ox + dx));
+      lbPanY = Math.max(-440, Math.min(440, oy + dy));
+      applyLbTransform();
+    });
+    const endPan = () => {
+      if (!dragging) return;
+      dragging = false;
+      stage.classList.remove('is-dragging');
+      if (moved) window._lbPanned = true;
+      setTimeout(() => { window._lbPanned = false; }, 30);
+    };
+    stage.addEventListener('pointerup', endPan);
+    stage.addEventListener('pointercancel', endPan);
   }
 
   function setCatalogMode(mode) {
@@ -1087,6 +1403,7 @@
       showToast(`${t('toastRemoved')} (${item.id})`);
     } else {
       picked.set(id, `${item.id} ${lang === 'zh' ? item.titleCn : item.titleEn}`);
+      SFX.pop();
       showToast(`${t('toastAdded')} (${item.id})`);
     }
     syncPickedUI();
@@ -1118,6 +1435,7 @@
     renderAnatomy();
     renderCatalog();
     renderArchiveFan();
+    positionCarouselSlides();
     if (activeCatMode === 'boards') renderBoardsGrid();
     if (currentModalSample && $('#sample-modal').classList.contains('open')) renderSampleModal();
     if ($('#board-lightbox').classList.contains('open')) renderBoardLightbox();
@@ -1149,12 +1467,65 @@
       });
     }
     const steps = $$('.process-step');
+    let userHoveredProcess = false;
     steps.forEach((s) => {
-      const act = () => steps.forEach((x) => x.classList.toggle('is-active', x === s));
+      const act = () => {
+        userHoveredProcess = true;
+        const idx = steps.indexOf(s);
+        steps.forEach((x) => x.classList.toggle('is-active', x === s));
+        const fill = $('#process-rail-fill');
+        const cap = $('#process-rail-caption');
+        if (fill) fill.style.width = `${((idx + 1) / steps.length) * 100}%`;
+        if (cap) cap.textContent = `FLOW // 0${idx + 1} / 0${steps.length}`;
+      };
       s.addEventListener('pointerenter', act);
       s.addEventListener('focus', act);
       s.addEventListener('click', act);
     });
+
+    // #3 Scrollytelling Auto-Lit Flow Rail
+    const procSec = $('#process');
+    const railFill = $('#process-rail-fill');
+    const railCap = $('#process-rail-caption');
+    const onProcScroll = () => {
+      if (userHoveredProcess || !procSec || !railFill) return;
+      const r = procSec.getBoundingClientRect();
+      const vh = window.innerHeight;
+      const p = Math.max(0, Math.min(1, (vh * 0.72 - r.top) / (r.height * 0.72)));
+      if (r.top < vh && r.bottom > 0) {
+        const idx = Math.min(steps.length - 1, Math.floor(p * steps.length));
+        steps.forEach((x, i) => x.classList.toggle('is-active', i === idx));
+        railFill.style.width = `${Math.max(16.6, ((idx + 1) / steps.length) * 100)}%`;
+        if (railCap) railCap.textContent = `FLOW // 0${idx + 1} / 0${steps.length}`;
+      }
+    };
+    window.addEventListener('scroll', onProcScroll, { passive: true });
+    onProcScroll();
+  }
+
+  /* #5 Hero Scroll-Zoom Parallax Exit */
+  function initHeroScrollZoom() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const hero = $('#hero');
+    const media = $('.hero-media', hero);
+    const body = $('.hero-body', hero);
+    const scrim = $('.hero-scrim', hero);
+    if (!hero || !media || !body || !scrim) return;
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const y = window.scrollY;
+      const h = hero.offsetHeight || 860;
+      if (y > h + 80) return;
+      const p = Math.max(0, Math.min(1, y / h));
+      media.style.transform = `scale(${(1 + p * 0.08).toFixed(3)})`;
+      body.style.transform = `translate3d(0, ${(-p * 32).toFixed(1)}px, 0)`;
+      body.style.opacity = String((1 - p * 0.88).toFixed(2));
+      scrim.style.setProperty('--hero-dim', (p * 0.55).toFixed(2));
+    };
+    window.addEventListener('scroll', () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
   }
 
   let activeAboutTab = 'story';
@@ -1201,7 +1572,13 @@
     activeAboutScene = ((idx % ABOUT_SCENES.length) + ABOUT_SCENES.length) % ABOUT_SCENES.length;
     const sc = ABOUT_SCENES[activeAboutScene];
     const img = $('#about-stage-img');
-    if (img) applyImgSrc(img, sc.img, isMobileViewport() ? 'card' : 'hd');
+    const wipe = $('#about-stage-wipe');
+    if (img && wipe && img.dataset.curRaw && img.dataset.curRaw !== sc.img) {
+      wipeSwapImage(img, wipe, sc.img, isMobileViewport() ? 'card' : 'hd');
+    } else if (img) {
+      img.dataset.curRaw = sc.img;
+      applyImgSrc(img, sc.img, isMobileViewport() ? 'card' : 'hd');
+    }
     const hudIdx = $('#about-hud-idx');
     if (hudIdx) hudIdx.textContent = `SCENE 0${activeAboutScene + 1} / 0${ABOUT_SCENES.length}`;
     const hudCap = $('#about-hud-cap');
@@ -1350,13 +1727,23 @@
     renderEmbDeck();
     renderAboutTab();
     setAboutScene(activeAboutScene);
-    if (!frostCleared) paintFrostOverlay();
+    const wb = $('#woven-flip-btn span');
+    if (wb) wb.textContent = wovenFlipped ? t('flipFrontBtn') : t('flipBackBtn');
+    $('#loupe-hint').textContent = wovenFlipped ? t('loupeHintBack') : t('loupeHint');
     syncPickedUI();
   }
 
   function bindEvents() {
     $('#lang-zh').addEventListener('click', () => applyLanguage('zh'));
     $('#lang-en').addEventListener('click', () => applyLanguage('en'));
+    const sfxBtn = $('#sfx-toggle');
+    if (sfxBtn) {
+      sfxBtn.addEventListener('click', () => {
+        sfxEnabled = !sfxEnabled;
+        sfxBtn.setAttribute('aria-pressed', String(sfxEnabled));
+        if (sfxEnabled) SFX.pop();
+      });
+    }
 
     // Brand Marquee <-> Bento expand toggle
     $('#toggle-brand-view').addEventListener('click', () => {
@@ -1383,9 +1770,22 @@
       openDrawer();
     });
 
-    // Embroidery Deck arrows
-    $('#emb-prev').addEventListener('click', () => { embDeckIdx = (embDeckIdx - 1 + DATA.embDeck.length) % DATA.embDeck.length; syncEmbDeck(); });
-    $('#emb-next').addEventListener('click', () => { embDeckIdx = (embDeckIdx + 1) % DATA.embDeck.length; syncEmbDeck(); });
+    // Embroidery 3D Carousel arrows & direct shortlist button
+    $('#emb-prev').addEventListener('click', () => { embDeckIdx = (embDeckIdx - 1 + DATA.embDeck.length) % DATA.embDeck.length; SFX.flip(); syncEmbDeck(); });
+    $('#emb-next').addEventListener('click', () => { embDeckIdx = (embDeckIdx + 1) % DATA.embDeck.length; SFX.flip(); syncEmbDeck(); });
+    $('#c3d-pick-btn').addEventListener('click', () => {
+      const cur = DATA.embDeck[embDeckIdx];
+      if (!cur) return;
+      if (picked.has(cur.id)) {
+        picked.delete(cur.id);
+        showToast(`${t('toastRemoved')} (${cur.id})`);
+      } else {
+        picked.set(cur.id, `${cur.id} ${lang === 'zh' ? cur.titleCn : cur.titleEn}`);
+        SFX.pop();
+        showToast(`${t('toastAdded')} (${cur.id})`);
+      }
+      syncPickedUI();
+    });
 
     // Workshop video modal
     $$('[data-open-film]').forEach((b) => b.addEventListener('click', () => {
@@ -1409,16 +1809,30 @@
     $$('.filter-pill', $('#board-filter-pills')).forEach((b) => b.addEventListener('click', () => {
       activeBoardFilter = b.dataset.bfilter;
       $$('.filter-pill', $('#board-filter-pills')).forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.bfilter === activeBoardFilter)));
+      const filtered = getFilteredBoards();
+      if (filtered.length) activeListBoardId = filtered[0].id;
       renderBoardsGrid();
     }));
+    $$('.bview-btn', $('.board-view-switch')).forEach((b) => b.addEventListener('click', () => {
+      activeBoardView = b.dataset.bview;
+      $$('.bview-btn', $('.board-view-switch')).forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.bview === activeBoardView)));
+      SFX.tick();
+      renderBoardsGrid();
+    }));
+    $('#bp-frame-trigger')?.addEventListener('click', () => openBoardLightbox(activeListBoardId));
+    $('.bp-frame')?.addEventListener('click', () => openBoardLightbox(activeListBoardId));
+    $('#bp-zoom-btn')?.addEventListener('click', () => openBoardLightbox(activeListBoardId));
+    $('#bp-pick-btn')?.addEventListener('click', () => togglePickBoard(activeListBoardId));
     $('#close-lb-modal').addEventListener('click', closeBoardLightbox);
     $('#board-lightbox').addEventListener('click', (e) => { if (e.target.id === 'board-lightbox') closeBoardLightbox(); });
     const toggleZoom = () => {
-      const z = $('#lb-stage').classList.toggle('is-zoomed');
-      $('#lb-zoom-btn').textContent = z ? t('lbZoomReset') : t('lbZoom');
+      lbZoomed = !lbZoomed;
+      if (!lbZoomed) { lbPanX = 0; lbPanY = 0; }
+      applyLbTransform();
+      $('#lb-zoom-btn').textContent = lbZoomed ? t('lbZoomReset') : t('lbZoom');
     };
     $('#lb-zoom-btn').addEventListener('click', toggleZoom);
-    $('#lb-stage').addEventListener('click', toggleZoom);
+    $('#lb-stage').addEventListener('click', () => { if (!window._lbPanned) toggleZoom(); });
     $('#lb-prev').addEventListener('click', () => { currentBoardIdx = (currentBoardIdx - 1 + DATA.archiveBoards.length) % DATA.archiveBoards.length; renderBoardLightbox(); });
     $('#lb-next').addEventListener('click', () => { currentBoardIdx = (currentBoardIdx + 1) % DATA.archiveBoards.length; renderBoardLightbox(); });
     $('#lb-pick-btn').addEventListener('click', () => {
@@ -1469,12 +1883,15 @@
 
   initDynamicIsland();
   initGlassLoupe();
-  initFrostStage();
+  initCarouselDrag();
+  initPhysicsCharm();
+  initLightboxPan();
   bindFluidGlow();
   bindModalSwipe();
   bindEvents();
   initAboutInteractive();
   applyLanguage('zh');
   initHorizontalScrollAnatomy();
+  initHeroScrollZoom();
   initHeroVideo();
 })();
